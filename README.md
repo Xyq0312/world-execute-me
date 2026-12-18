@@ -47,7 +47,7 @@
 
 **v10 全片 = 213.4 s / 6402 帧**：0–90 s 的生成、变形与相爱；90–211.9 s 的 v9 重构；片尾再 **延长 1.5 s** 的终帧停留（211.9–213.4，让观众反应一下）。全片单次连续渲染，音频是连续母带 + 1.5 s 静音。
 
-按 `STATE 00 → 19` 的一次旅程：
+按影片 HUD 的实际章节（`STATE 00–04` + `STATE 08–19`，共 17 章）的一次旅程：
 
 | 时间 | 状态 | 画面 |
 |---|---|---|
@@ -56,20 +56,20 @@
 | 0:30–0:44 | 02 GEOMETRY / TANGENTS | 点集、圆、正弦波、渐近线、极限 |
 | 0:44–0:52 | 03 CURRENT / SWITCH | 开关电流、AC/DC、盲视、晕眩 |
 | 0:52–1:00 | 04 UNION / DEEP | 八门时间走廊、A.D.→B.C.、深度 |
-| 1:00–1:14 | 05 STIMULATION | 刺激、满足、快乐、EXECUTION、TRAPPED AH |
-| 1:14–1:29 | 06 INSTANCE / FORMS | 茄子、猫、养分、抗氧化、ENJOYMENT |
-| 1:29–1:44 | 07 SWITCH / TRANCE | F→M、WHATEVER、AM/PM、SWITCH ROLE、S→M、ENTER、TRANCE |
-| 1:44–1:51 | 08 VIBRATION / COMPLETION | 两体共振、驻波、合球、COMPLETION |
-| 1:51–1:59 | 09 ISOLATION / LEFT BEHIND | 六次 `left` = 六次 PING：38ms→0.124→0.389→1.24→3.9(LOSS)→9.6(TIMEOUT)→LINK DOWN |
-| 1:59–2:06 | 10 FRAGMENTS / DISHEARTENED | 64 瓦片环→扫描删除→裂心→(1190,216) 红眼缝过渡 |
-| 2:06–2:28 | 11 ILLEGAL ARGUMENTS | GOD 巨眼/天冠/巨秤/12 高门法庭；Challenging God → ILLEGAL → APPEAL: DENIED → 12 槽 ARMING → T−03→T−00 |
-| 2:28–2:43 | 12 EXECUTION / COUNT TO SIX | **同一法庭**里 12 发处决（Rounds 01–12，红白束+白楔刃+冲击环）→ 六语 EIN/DOS/TROIS/NE/FEM/LIU → 13/13 红印 |
-| 2:43–2:57 | 13 ONLY EXECUTION | 12 个蓝 YOU 副本被天罚处决 → 只剩你 01/01 → YOU BACK → ME 绿色操控线驱动巨刃 → 红笼 TRAPPED AH |
-| 2:57–3:26 | 14 LOVE / PROOF OF FEELING | 隐函数心形→鼓胀 3D 心→代数表达式→Q.E.D.→proof of feeling→trapped in love |
-| 3:26–3:27 | 15 END OF LINE | 206.000 最后一次 `EXECUTION`：巨刃斩 seed/断 riser → TIME HELD 00.00 → release |
-| 3:27–3:33.4 | 16 PROCESS TERMINATED / HOLD（ENDING SUMMARY / REWIND） | 192.62–203.6 在纯伴奏里万物倒流（LOVE→FRAGMENTS→ISOLATION→SWITCH→DIMENSION→WORLD→ORIGIN→白线→seed）→ 203.6 起势 → 206.000 斩击 → 207.18–211.9 片尾总结（7 行账本/EXECUTION COMPLETE/prompt/`Switch on the power line.`/`And begin again.`）→ **211.9–213.4 终帧多停 1.5 s**（光标闪/微呼吸/余烬，不淡黑） |
+| 1:00–1:14 | 08 STIMULATION | 刺激、满足、快乐、EXECUTION、TRAPPED AH |
+| 1:14–1:29 | 09 INSTANCE / ORGANIC FORMS | 茄子、猫、养分、抗氧化、ENJOYMENT |
+| 1:29–1:44 | 10 SWITCH / TRANCE | F→M、WHATEVER、AM/PM、SWITCH ROLE、S→M、ENTER、TRANCE |
+| 1:44–1:51 | 11 VIBRATION / COMPLETION | 两体共振、驻波、合球、COMPLETION |
+| 1:51–1:59 | 12 ISOLATION / LEFT BEHIND | 六次 `left` = 六次 PING：38ms→0.124→0.389→1.24→3.9(LOSS)→9.6(TIMEOUT)→LINK DOWN |
+| 1:59–2:06 | 13 FRAGMENTS / DISHEARTENED | 64 瓦片环→扫描删除→裂心→(1190,216) 红眼缝过渡 |
+| 2:06–2:28 | 14 ILLEGAL ARGUMENTS / EXCEPTION | GOD 巨眼/天冠/巨秤/12 高门法庭；Challenging God → ILLEGAL → APPEAL: DENIED → 12 槽 ARMING → T−03→T−00 |
+| 2:28–2:43 | 15 EXECUTION / COUNT TO SIX | **同一法庭**里 12 发处决（Rounds 01–12，红白束+白楔刃+冲击环）→ 六语 EIN/DOS/TROIS/NE/FEM/LIU → 13/13 红印 |
+| 2:43–2:57 | 16 EXECUTION / ONLY EXECUTION | 12 个蓝 YOU 副本被天罚处决 → 只剩你 01/01 → YOU BACK → ME 绿色操控线驱动巨刃 → 红笼 TRAPPED AH |
+| 2:57–3:26 | 17 LOVE / PROOF OF FEELING | 隐函数心形→鼓胀 3D 心→代数表达式→Q.E.D.→proof of feeling→trapped in love |
+| 3:26–3:27 | 18 EXECUTION / END OF LINE | 206.000 最后一次 `EXECUTION`：巨刃斩 seed/断 riser → TIME HELD 00.00 → release |
+| 3:27–3:33.4 | 19 PROCESS TERMINATED / HOLD（ENDING SUMMARY / REWIND） | 192.62–203.6 在纯伴奏里万物倒流（LOVE→FRAGMENTS→ISOLATION→SWITCH→DIMENSION→WORLD→ORIGIN→白线→seed）→ 203.6 起势 → 206.000 斩击 → 207.18–211.9 片尾总结（7 行账本/EXECUTION COMPLETE/prompt/`Switch on the power line.`/`And begin again.`）→ **211.9–213.4 终帧多停 1.5 s**（光标闪/微呼吸/余烬，不淡黑） |
 
-> 注：上表把 90–211.9 的内部 STATE 编号（08–19）与 0–90 的 v6 幕名合并成了一条时间线；画面内 HUD 的 STATE 00–19 与分幕以影片为准。完整逐段设计/QA 见 [docs/QA_v10.md](docs/QA_v10.md)。
+> 注：上表按影片 HUD 的真实章节编号整理：00–04 是前奏五幕（原 v6 幕名/编号与 v2 HUD 略有差异，以 v2 HUD 为准），08–19 是后十二段；HUD 编号没有 05–07。完整逐段设计/QA 见 [docs/QA_v10.md](docs/QA_v10.md)。
 
 ---
 
