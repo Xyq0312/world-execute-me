@@ -54,7 +54,7 @@
 
 ### 快速抽帧
 ```powershell
-Set-Location 'C:\Users\Administrator\Desktop\项目\worldExecute（me）'
+Set-Location '<repo-root>'
 $env:OUT='work/review/v2/<your-name>'; $env:QUALITY='jpg'
 node work\render\stills_v2.mjs 61.0 62.0 63.3 65.9 66.5 69.8 70.5 73.3
 ```
