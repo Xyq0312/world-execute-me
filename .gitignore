@@ -11,6 +11,9 @@ Thumbs.db
 __pycache__/
 *.pyc
 
+# local scratch / test artifacts
+work/
+
 # local test artifacts
 _smoke*.mp4
 _test*.mp4
