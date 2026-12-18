@@ -157,10 +157,12 @@ a:hover { color: var(--green-hot); border-color: var(--green-hot); }
   font-size: 8.5px; letter-spacing: .22em; text-transform: uppercase; color: rgba(200, 197, 186, .34);
   white-space: nowrap; transition: opacity .3s;
 }
-.corner.tl { left: 18px; top: 12px; }
-.corner.tr { right: 18px; top: 12px; }
-.corner.bl { left: 18px; bottom: 10px; }
-.corner.br { right: 18px; bottom: 10px; }
+.corner.tl { left: 13px; top: 11px; }
+.corner.tr { right: 13px; top: 11px; }
+.corner.bl { left: 13px; bottom: 9px; }
+.corner.br { right: 13px; bottom: 9px; }
+/* when the side bars get narrow (landscape windows ≤ ~1220 px) the corner telemetry would sit on the film → hide it */
+@media (max-width: 1220px) and (min-aspect-ratio: 1/1) { .corner { display: none; } }
 .corner b { font-weight: 500; color: rgba(200, 197, 186, .56); }
 .corner .g { color: var(--green-mid); }
 
@@ -338,7 +340,7 @@ body.preview #hud { display: block; }
 .metaRow b { color: var(--text-dim); font-weight: 500; }
 .metaRow em { font-style: normal; color: rgba(139, 240, 174, .66); }
 .metaRow .dotSep { color: var(--green-dim); margin: 0 2px; }
-.metaRow a { border-bottom: none; color: rgba(139, 240, 174, .74); }
+.metaRow a { border-bottom: none; color: rgba(139, 240, 174, .74); text-transform: none; letter-spacing: .02em; }
 .metaRow a:hover { color: var(--green-hot); }
 .metaRow .metaL { font-family: var(--sans); font-size: 9.5px; letter-spacing: .03em; text-transform: none; color: rgba(200, 197, 186, .46); }
 .metaRow .metaL b { color: rgba(200, 197, 186, .7); font-family: var(--mono); font-size: 8.5px; letter-spacing: .08em; }

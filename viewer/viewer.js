@@ -377,6 +377,32 @@
     playing = false; stopLoop(); setPlayLabels(false);
   }
 
+  // Find the local master without noisy failed requests where we can:
+  //  · npm run view (localhost) exposes /health { film: { exists } } → ask it, no 404s;
+  //  · GitHub Pages can never host film/*.mp4 (git-ignored) → go straight to the Release stream;
+  //  · any other static host → probe /film.mp4, film/film.mp4, film.mp4.
+  async function findLocal() {
+    const host = location.hostname;
+    if (host === '127.0.0.1' || host === 'localhost' || host === '[::1]') {
+      try {
+        const r = await fetch(new URL('/health', location.href).href, { cache: 'no-store' });
+        if (r.ok) {
+          const j = await r.json().catch(() => null);
+          if (j && j.film != null) {
+            const exists = typeof j.film === 'object' ? !!j.film.exists : !!j.film;
+            if (exists) return { url: new URL('/film.mp4', location.href).href, name: '/film.mp4' };
+            return null;
+          }
+        }
+      } catch (e) { /* not the viewer server — fall through to probing */ }
+    }
+    if (/\.github\.io$/i.test(host)) return null;
+    for (const c of localCandidates()) {
+      if (await probeLocal(c.url)) return c;
+    }
+    return null;
+  }
+
   async function initSource() {
     const my = ++srcToken;
     srcKind = 'probing';
@@ -384,12 +410,10 @@
     setSourceLine('probing', '正在检查本地成片 film/film.mp4 \u2026');
     stageErr.hidden = true;
     stopVideo();
-    for (const c of localCandidates()) {
-      const ok = await probeLocal(c.url);
-      if (my !== srcToken) return;
-      if (ok) { useLocal(c); return; }
-    }
+    let local = null;
+    try { local = await findLocal(); } catch (e) { local = null; }
     if (my !== srcToken) return;
+    if (local) { useLocal(local); return; }
     useRemote();
   }
 

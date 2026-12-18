@@ -62,7 +62,7 @@ const qs = new URLSearchParams(location.search);
 const ui = {
   started: false, detectionDone: false, ended: false,
   ema: 0, last: 0, lastDom: 0, curChapter: -1, curSection: -1,
-  helpOpen: false, dragTip: false, prog: false, mode: '', mu: null,
+  helpOpen: false, dragTip: false, prog: false, mode: '', mu: null, ready: false, readyAt: 0,
 };
 
 const clamp = (v, a, b) => Math.max(a, Math.min(b, v));
@@ -283,15 +283,16 @@ function syncUI(t, force) {
     ui.curSection = si;
   }
 
-  // transport / mode
-  playWrap.classList.toggle('is-playing', isP);
-  const mode = isP ? (ui.started || ui.detectionDone ? 'live' : 'starting') : (ui.ended ? 'replay' : 'paused');
+  // transport / mode — "live" only once the user has actually started it (or autoplay really began with sound)
+  const live = isP && ui.started;
+  playWrap.classList.toggle('is-playing', live);
+  const mode = live ? 'live' : (ui.ended ? 'replay' : 'paused');
   if (ui.mode !== mode) {
     ui.mode = mode;
     statusPill.classList.toggle('is-live', mode === 'live');
-    statusPill.classList.toggle('is-paused', mode === 'paused' || mode === 'starting');
+    statusPill.classList.toggle('is-paused', mode === 'paused');
     statusPill.classList.toggle('is-replay', mode === 'replay');
-    statusText.textContent = mode === 'live' ? 'RENDERING LIVE' : mode === 'replay' ? 'REPLAY READY' : mode === 'starting' ? 'STARTING…' : 'PAUSED';
+    statusText.textContent = mode === 'live' ? 'RENDERING LIVE' : mode === 'replay' ? 'REPLAY READY' : 'PAUSED';
   }
   // mute
   const mu = isMuted();
@@ -308,14 +309,14 @@ function syncUI(t, force) {
   if (startOverlay.classList.contains('hidden') === showStart) startOverlay.classList.toggle('hidden', !showStart);
   if (replayOverlay.classList.contains('hidden') === showReplay) replayOverlay.classList.toggle('hidden', !showReplay);
   if (pauseGhost.classList.contains('hidden') === showGhost) pauseGhost.classList.toggle('hidden', !showGhost);
-  const pl = isP ? 'Pause (Space)' : (ui.ended ? 'Replay (Space)' : 'Play (Space)');
+  const pl = live ? 'Pause (Space)' : (ui.ended ? 'Replay (Space)' : 'Play (Space)');
   if (play.getAttribute('aria-label') !== pl) play.setAttribute('aria-label', pl);
 }
 
 /* ─────────────────────────────────────────────────────────── main loop: read main.js's clock, drive the shell */
 function tick(now) {
   requestAnimationFrame(tick);
-  if (ui.last) { const dt = Math.min(120, now - ui.last); ui.ema = ui.ema ? ui.ema * 0.88 + dt * 0.12 : dt; }
+  if (ui.ready && ui.last) { const dt = Math.min(120, now - ui.last); ui.ema = ui.ema ? ui.ema * 0.88 + dt * 0.12 : dt; }
   ui.last = now;
 
   const t = currentT();
@@ -324,14 +325,16 @@ function tick(now) {
   if (now - ui.lastDom > 240) {
     ui.lastDom = now;
     const fps = ui.ema ? 1000 / ui.ema : 0;
-    fpsVal.textContent = String(Math.round(fps));
-    msVal.textContent = (ui.ema || 0).toFixed(1);
+    const settled = ui.ready && now - ui.readyAt > 750 && ui.ema > 0;
+    fpsVal.textContent = settled ? String(Math.round(fps)) : '–';
+    msVal.textContent = settled ? ui.ema.toFixed(1) : '–';
   }
 }
 requestAnimationFrame(tick);
 
 /* ─────────────────────────────────────────────────────────── main.js readiness / autoplay probe */
 function onReady() {
+  ui.ready = true; ui.readyAt = performance.now(); ui.ema = 0; ui.last = 0; ui.lastDom = 0;   // start the fps EMA fresh (ignore boot spikes)
   try { readyBody(); } catch (e) { console.error('studio onReady failed', e); onBootError(e && e.message || e); }
 }
 function readyBody() {

@@ -27,7 +27,7 @@
       <nav class="topnav" aria-label="页面目录">
         <a href="#player">PLAY</a>
         <a href="#chapters">CHAPTERS</a>
-        <a href="#film">THE FILM</a>
+        <a href="#filmstrip">THE FILM</a>
         <a href="#run">RUN / DOWNLOAD</a>
       </nav>
       <span class="topver" aria-label="版本">v10.0 <i aria-hidden="true">/</i> 2026-12-18</span>
@@ -92,7 +92,7 @@
                 <p class="err-t">本地 <code>film/film.mp4</code> 不存在，GitHub Release 在线流也不可用。</p>
                 <ol class="err-steps">
                   <li>在仓库根目录运行 <code>npm run fetch</code>，把 406.7 MB 的成片下载到 <code>film/film.mp4</code>。</li>
-                  <li>或直接到 Release 下载 <code>world.execute.me._v10_full_213s_1080p30.mp4</code>，放进 <code>film/</code>。</li>
+                  <li>或直接到 Release 下载 MP4 成片，放进 <code>film/film.mp4</code>（本地会自动识别）。</li>
                   <li>或者 <code>git clone</code> 后本地 <code>npm install &amp;&amp; npm run view</code>。</li>
                 </ol>
                 <div class="err-actions">
@@ -180,7 +180,7 @@
     <hr class="rule">
 
     <!-- ───────────────────────────── 03 · film strip ───────────────────────────── -->
-    <section class="film" id="film" aria-labelledby="film-h">
+    <section class="film" id="filmstrip" aria-labelledby="film-h">
       <div class="wrap">
         <header class="sec-head sec-head-row">
           <div>
@@ -261,7 +261,7 @@
             <div class="run-actions">
               <a class="btn btn-play" href="https://github.com/Xyq0312/world-execute-me/releases/tag/v10.0" target="_blank" rel="noopener">
                 <svg viewBox="0 0 24 24" width="15" height="15" aria-hidden="true"><path d="M12 3v11m0 0l-4.2-4.2M12 14l4.2-4.2M4.5 17.5v2.2h15v-2.2" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="square"/></svg>
-                <span>DOWNLOAD RELEASE \u00b7 MP4</span>
+                <span>DOWNLOAD RELEASE · MP4</span>
               </a>
               <a class="btn btn-ghost" href="https://github.com/Xyq0312/world-execute-me" target="_blank" rel="noopener">SOURCE ON GITHUB <span aria-hidden="true">↗</span></a>
             </div>

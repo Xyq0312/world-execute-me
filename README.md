@@ -16,9 +16,13 @@
 
 ## 直接看 / Watch
 
+> **▶ 在线影院（无需 clone、手机也能看）**：[**xyq0312.github.io/world-execute-me**](https://xyq0312.github.io/world-execute-me/) — GitHub Pages 上的本地影院页，直接在线流 Release 成片（含章节/进度/全屏/下载）；打开就是页面，不用装任何东西。离线/本地版见下表。
+
+
 | 方式 | 适合 | 怎么做 |
 |---|---|---|
-| **① GitHub Release 成片** | 最快、手机上也能看 | [**打开 Release v10.0**](https://github.com/Xyq0312/world-execute-me/releases/tag/v10.0) → 下载 `world.execute.me._v10_full_213s_1080p30.mp4`（Release 资产名把空格/括号规整为点；406.7 MiB，213.4 s，1080p30，H.264/AAC，faststart） |
+| **⓪ 在线影院（GitHub Pages）** | 最快，手机/别人直接打开链接 | [**xyq0312.github.io/world-execute-me**](https://xyq0312.github.io/world-execute-me/) — 页面内直接流 Release 成片 |
+| **① GitHub Release 成片** | 下载到本地 | [**打开 Release v10.0**](https://github.com/Xyq0312/world-execute-me/releases/tag/v10.0) → 下载 `world.execute.me._v10_full_213s_1080p30.mp4`（Release 资产名把空格/括号规整为点；406.7 MiB，213.4 s，1080p30，H.264/AAC，faststart） |
 | **② 本地影院（推荐 clone 后）** | 想离线看、看起来像一个小影院 | `npm install` → `npm run view`（未下载成片时会直接在线流 Release；`npm run fetch` 可存到本地离线看） |
 | **③ 源码实时渲染器** | 不下载 400 MB 也想“直接看”，想拖时间轴 | `npm install` → `npm run studio` → 浏览器里**实时运行整部片的源码**（不是放视频），可播放/暂停/拖动/章节跳转；需要一次点击启用声音 |
 | **④ 重新渲染 MP4** | 想改参数/重出片 | `npm run render`（默认整片 6402 帧 → `out/…mp4`；约 10–15 分钟，2 workers；先看 [依赖](#重新渲染-mp4--render)） |
