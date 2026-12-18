@@ -1,0 +1,204 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>world.execute(me); — LIVE RENDERER · source playback (0–213.4 s)</title>
+<meta name="description" content="world.execute(me); — live source renderer. Every frame is drawn in your browser by the film's own JavaScript source, not a video. 0–213.4 s · 1920×1080 @ 30 fps · 6402 frames.">
+<meta name="color-scheme" content="dark">
+<meta name="theme-color" content="#050A08">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 32 32%27%3E%3Crect width=%2732%27 height=%2732%27 rx=%276%27 fill=%27%23050A08%27/%3E%3Ccircle cx=%2716%27 cy=%2716%27 r=%275%27 fill=%27%238BF0AE%27/%3E%3Ccircle cx=%2716%27 cy=%2716%27 r=%2711%27 fill=%27none%27 stroke=%27%238BF0AE%27 stroke-opacity=%27.5%27/%3E%3C/svg%3E">
+<link rel="stylesheet" href="studio.css">
+<script>
+  // studio.html is the live source player and needs the preview runtime of js/v2/main.js.
+  // If it was opened without ?preview=1 (e.g. typed by hand), reload in preview mode once.
+  (function () {
+    try {
+      var u = new URL(location.href);
+      if (u.searchParams.get('preview') !== '1') {
+        u.searchParams.set('preview', '1');
+        if (!u.searchParams.has('play')) u.searchParams.set('play', '1');
+        location.replace(u.toString());
+      }
+    } catch (e) {}
+  })();
+</script>
+</head>
+<body class="preview">
+<div id="app">
+
+  <!-- ── top bar ─────────────────────────────────────────────────────────── -->
+  <header class="topbar">
+    <div class="brand">
+      <span class="brandMark" aria-hidden="true"></span>
+      <div class="brandText">
+        <div class="brandTitle">
+          <span class="bt-name">world.execute(me);</span>
+          <span class="bt-dash" aria-hidden="true">—</span>
+          <span class="bt-live">LIVE RENDERER</span>
+        </div>
+        <div class="brandSub">
+          <span class="mono">SOURCE PLAYBACK · 0–213.4 s · 1920×1080 @ 30</span>
+          <span class="sep" aria-hidden="true">·</span>
+          <span class="zh">实时在浏览器里运行完整 3D 源码（不是视频）</span>
+        </div>
+      </div>
+    </div>
+    <div class="topRight">
+      <div class="pill statusPill is-paused" id="statusPill" role="status" aria-live="polite"><i class="sdot" aria-hidden="true"></i><span id="statusText">PAUSED</span></div>
+      <div class="pill perfPill" title="Main-thread frame time (EMA of requestAnimationFrame delta)">
+        <span class="pf-k">FPS</span><b id="fpsVal">–</b><span class="pf-k">·</span><span class="pf-k">FRAME</span><b id="msVal">–</b><span class="pf-k">MS</span>
+      </div>
+      <div class="pill verPill">v10.0 · 213.4 s / 6402 frames</div>
+      <button type="button" class="iconBtn" id="helpBtn" aria-label="Shortcuts and info" aria-expanded="false" aria-controls="helpPanel" title="Shortcuts &amp; info (?)">?</button>
+    </div>
+  </header>
+
+  <!-- ── stage: the film is rendered live into #src → post → #out ────────── -->
+  <main id="stage" aria-label="Live film canvas — world.execute(me);">
+    <div id="wrap">
+      <canvas id="src" width="1920" height="1080" aria-hidden="true"></canvas>
+      <canvas id="out" width="1920" height="1080" role="img" aria-label="world.execute(me); — live procedural 3D film, all frames rendered from source in the browser"></canvas>
+    </div>
+
+    <!-- telemetry sits in the letterbox bars around the 16:9 canvas -->
+    <div class="corner tl" aria-hidden="true"><span class="g">◈</span> LIVE SOURCE · <b>NO VIDEO FILE</b></div>
+    <div class="corner tr" aria-hidden="true">THREAD 011 <span class="g">/</span> <b>RENDERED IN-BROWSER</b></div>
+    <div class="corner bl" aria-hidden="true">CANVAS <b>1920 × 1080</b> <span class="g">/</span> 30 FPS</div>
+    <div class="corner br" aria-hidden="true">FRAME <b id="frameVal">0000</b> <span class="g">/</span> 6402</div>
+
+    <!-- resume button shown only when paused mid-film -->
+    <button type="button" class="ghost hidden" id="pauseGhost" aria-label="Resume playback" title="Resume (Space)">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.2v13.6L19.4 12z"/></svg>
+    </button>
+
+    <!-- first-click overlay: audio needs one gesture; nothing plays silently by itself -->
+    <div class="overlay" id="startOverlay" role="button" tabindex="0" aria-label="Play the live source render (click or press Space)">
+      <div class="ovInner">
+        <div class="ovTop"><span class="ovMark">◀◀</span>&nbsp; LIVE SOURCE RENDER &nbsp;·&nbsp; WORLD.EXECUTE(ME);</div>
+        <div class="ovPlay" aria-hidden="true">
+          <svg class="i-tri" viewBox="0 0 24 24"><path d="M8 5.2v13.6L19.4 12z"/></svg>
+        </div>
+        <div class="ovTitle">Play live</div>
+        <div class="ovSub">点击开始播放 — 音频需要一次点击才能启动</div>
+        <div class="ovHint" id="ovHint"><i class="lock" aria-hidden="true"></i> AUDIO LOCKED · CLICK TO UNLOCK SOUND</div>
+        <div class="ovKeys"><kbd>SPACE</kbd> play / pause &nbsp;·&nbsp; <kbd>←</kbd> <kbd>→</kbd> ±5 s &nbsp;·&nbsp; <kbd>F</kbd> fullscreen &nbsp;·&nbsp; <kbd>M</kbd> mute &nbsp;·&nbsp; <kbd>?</kbd> help</div>
+      </div>
+    </div>
+
+    <!-- replay overlay: shown when the last frame (213.4 s / 6402) has been reached -->
+    <div class="overlay hidden" id="replayOverlay" role="button" tabindex="0" aria-label="Replay from the beginning (click or press Space)">
+      <div class="ovInner">
+        <div class="ovTop"><span class="ovMark">◀◀</span>&nbsp; END OF FILM &nbsp;·&nbsp; 03:33.4 &nbsp;·&nbsp; 6402 FRAMES &nbsp;·&nbsp; AND BEGIN AGAIN</div>
+        <div class="ovPlay" aria-hidden="true">
+          <svg class="i-replay" viewBox="0 0 24 24"><path d="M4.2 12a7.8 7.8 0 1 0 2.3-5.5"/><path d="M4.2 4.4v4.2h4.2"/><path d="M10.2 8.6v6.8l5.8-3.4z" fill="currentColor" stroke="none"/></svg>
+        </div>
+        <div class="ovTitle">Replay</div>
+        <div class="ovSub">再次播放 — 从第一根线开始 · from the first line</div>
+        <div class="ovHint ok"><i class="lock" aria-hidden="true"></i> CLICK / SPACE TO REPLAY</div>
+        <div class="ovKeys"><kbd>SPACE</kbd> replay &nbsp;·&nbsp; or drag the timeline back &nbsp;·&nbsp; <kbd>←</kbd> <kbd>→</kbd> ±5 s</div>
+      </div>
+    </div>
+  </main>
+
+  <!-- ── control bar (this is #hud: main.js drives #play / #scrub / #mute / #tc / #state / #meta) ── -->
+  <footer id="hud">
+    <div class="transport">
+      <div class="playWrap" id="playWrap">
+        <button type="button" id="play" class="playBtn" aria-label="Play / pause (Space)">▶</button>
+        <span class="playIco" aria-hidden="true">
+          <svg class="i-tri" viewBox="0 0 24 24"><path d="M8 5.2v13.6L19.4 12z"/></svg>
+          <svg class="i-pause" viewBox="0 0 24 24"><rect x="6.8" y="5.2" width="3.8" height="13.6" rx="1"/><rect x="13.4" y="5.2" width="3.8" height="13.6" rx="1"/></svg>
+        </span>
+      </div>
+
+      <div class="clock" aria-hidden="true"><span id="clock">00:00.0</span><span class="clockTot" id="clockTot">/ 03:33.4</span></div>
+
+      <div class="scrubWrap" id="scrubWrap">
+        <div class="rail" aria-hidden="true"><i class="fill" id="railFill"></i><span class="ticks" id="railTicks"></span></div>
+        <input id="scrub" type="range" min="0" max="213.3667" step="any" value="0" aria-label="Seek the film (seconds)">
+        <div class="tip" id="scrubTip"></div>
+      </div>
+
+      <span class="tcWrap"><span class="tcK">TC</span><span id="tc">0000.000 s</span></span>
+
+      <div class="ctlGroup">
+        <span class="mutewrap" id="muteWrap">
+          <button type="button" id="mute" aria-label="Mute / unmute (M)">audio off</button>
+          <span class="muteIco" aria-hidden="true">
+            <svg viewBox="0 0 24 24"><path d="M4.6 9.4h3.2L11.6 6v12l-3.8-3.4H4.6z" fill="currentColor"/><path class="wave" d="M14.4 8.7a4.6 4.6 0 0 1 0 6.6"/><path class="wave" d="M16.7 6.6a7.7 7.7 0 0 1 0 10.8"/><path class="slash" d="M4.8 4.8l14.4 14.4"/></svg>
+          </span>
+          <span class="ctrlLabel" id="muteLabel">SOUND ON</span>
+        </span>
+        <button type="button" class="iconBtn" id="fsBtn" aria-label="Fullscreen (F)" title="Fullscreen (F)">
+          <svg class="i-enter" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5"/></svg>
+          <svg class="i-exit" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 4v5H4M15 4v5h5M9 20v-5H4M15 20v-5h5"/></svg>
+        </button>
+      </div>
+    </div>
+
+    <div class="chapters" id="chapters" role="group" aria-label="Jump to chapter"></div>
+
+    <div class="metaRow">
+      <div class="keys mono"><kbd>SPACE</kbd> play / pause <span class="dotSep">·</span> <kbd>←</kbd> <kbd>→</kbd> ±5 s <span class="dotSep">·</span> <kbd>F</kbd> fullscreen <span class="dotSep">·</span> <kbd>M</kbd> mute <span class="dotSep">·</span> <kbd>?</kbd> help</div>
+      <div class="metaR mono"><b>v10.0</b> · 213.4 s / 6402 frames · audio AAC 320k · <b>rendered live, not played back</b></div>
+    </div>
+    <div class="metaRow">
+      <div class="metaL">实时源码渲染（不是视频）— every frame is computed &amp; drawn by the film's own source · 成片：<b>npm run view</b> / Release · render this to MP4: <b>npm run render</b></div>
+      <div class="metaR mono"><a href="https://github.com/Xyq0312/world-execute-me" target="_blank" rel="noopener noreferrer">GitHub: Xyq0312/world-execute-me ↗</a></div>
+    </div>
+
+    <!-- engine readouts (written by js/v2/main.js every frame; kept for the runtime, hidden visually) -->
+    <span id="state" hidden>–</span><span id="meta" hidden>–</span>
+  </footer>
+
+  <!-- ── help / shortcuts / about ────────────────────────────────────────── -->
+  <aside id="helpPanel" class="hidden" role="dialog" aria-label="Live renderer — shortcuts and help">
+    <div class="helpHead">
+      <span class="hh"><b>◀◀</b> LIVE RENDERER — FIELD NOTES</span>
+      <button type="button" class="iconBtn" id="helpClose" aria-label="Close help">✕</button>
+    </div>
+    <div class="helpSec">
+      <h4>Shortcuts</h4>
+      <dl class="kv">
+        <dt>Space</dt><dd>Play / pause · replay at the end</dd>
+        <dt>← / →</dt><dd>Seek −5 s / +5 s</dd>
+        <dt>F</dt><dd>Fullscreen</dd>
+        <dt>M</dt><dd>Mute / unmute</dd>
+        <dt>Home / End</dt><dd>First frame / last frame</dd>
+        <dt>?</dt><dd>This panel · <kbd>Esc</kbd> closes</dd>
+      </dl>
+    </div>
+    <div class="helpSec">
+      <h4>What you are watching</h4>
+      <p><b>Not a video.</b> Every frame of the 3:33.4 film is computed and painted live, in your browser, by the same JavaScript source that rendered the MP4 — 1920×1080, 30 fps, 6402 frames. Drag the timeline to any second and the scene is rebuilt from the source at that exact time.</p>
+      <p class="zh">这不是视频：整部片的每一帧，都是你的浏览器用同一份源码实时算出来的。拖动时间轴，画面会在该时刻被重新构建。</p>
+    </div>
+    <div class="helpSec">
+      <h4>The film</h4>
+      <p><b>world.execute(me);</b> — a fan-made procedural 3D film · 0:00 → 3:33.4 · 213.4 s · 6402 frames · 1920×1080 @ 30 fps · audio AAC 320 kbps · v10.0.</p>
+    </div>
+    <div class="helpSec">
+      <h4>Sound &amp; performance</h4>
+      <p>Browsers need <b>one click</b> before audio may start — that is what the opening overlay is for. After that, sound and picture stay in sync via the audio clock. This is a live render: speed depends on your machine (hardware acceleration helps). If it stutters, close other tabs or use the MP4 — the finished film is always smooth.</p>
+    </div>
+    <div class="helpSec">
+      <h4>Take it further</h4>
+      <p><b>npm run render</b> — render all 6402 frames to MP4 again (~10–15 min).<br><b>npm run view</b> — the finished film in a local cinema page (or grab the Release).<br>Source, cues &amp; audio: <a href="https://github.com/Xyq0312/world-execute-me" target="_blank" rel="noopener noreferrer">github.com/Xyq0312/world-execute-me ↗</a></p>
+    </div>
+    <div class="helpFoot">
+      <span>MIT (code) · fan-made · not affiliated with Mili</span>
+      <span>world.execute(me); — v10.0</span>
+    </div>
+  </aside>
+
+</div>
+<noscript>
+  <div style="position:fixed;inset:0;display:flex;align-items:center;justify-content:center;background:#030605;color:#F4F0E4;font:16px/1.6 monospace;padding:24px;text-align:center;z-index:99">
+    world.execute(me); — LIVE RENDERER needs JavaScript. The whole film is rendered live by the source code, so there is nothing to show without it.<br>Please enable JavaScript, or watch the finished film (<code>npm run view</code> / Release).
+  </div>
+</noscript>
+<script type="module" src="js/v2/main.js"></script>
+<script type="module" src="studio.js"></script>
+</body>
+</html>

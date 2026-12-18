@@ -18,7 +18,7 @@
 
 | 方式 | 适合 | 怎么做 |
 |---|---|---|
-| **① GitHub Release 成片** | 最快、手机上也能看 | [**打开 Release v10.0**](https://github.com/Xyq0312/world-execute-me/releases/tag/v10.0) → 下载 `world.execute(me)_v10_full_213s_1080p30.mp4`（406.7 MiB，213.4 s，1080p30，H.264/AAC，faststart） |
+| **① GitHub Release 成片** | 最快、手机上也能看 | [**打开 Release v10.0**](https://github.com/Xyq0312/world-execute-me/releases/tag/v10.0) → 下载 `world.execute.me._v10_full_213s_1080p30.mp4`（Release 资产名把空格/括号规整为点；406.7 MiB，213.4 s，1080p30，H.264/AAC，faststart） |
 | **② 本地影院（推荐 clone 后）** | 想离线看、看起来像一个小影院 | `npm install` → `npm run view`（未下载成片时会直接在线流 Release；`npm run fetch` 可存到本地离线看） |
 | **③ 源码实时渲染器** | 不下载 400 MB 也想“直接看”，想拖时间轴 | `npm install` → `npm run studio` → 浏览器里**实时运行整部片的源码**（不是放视频），可播放/暂停/拖动/章节跳转；需要一次点击启用声音 |
 | **④ 重新渲染 MP4** | 想改参数/重出片 | `npm run render`（默认整片 6402 帧 → `out/…mp4`；约 10–15 分钟，2 workers；先看 [依赖](#重新渲染-mp4--render)） |
@@ -77,7 +77,7 @@ npm run view       # 起本地播放器（默认 http://127.0.0.1:4173），自�
 ```
 
 - 播放器会先找本地 `/film.mp4`（由 `npm run fetch` 下载）；**没有本地成片时自动回退到 GitHub Release 在线流**（需要联网）。
-- 想离线看：`npm run fetch`（下载 406.7 MiB 到 `film/film.mp4`，SHA-256 校验 `8aca5cfb…ea100f`），之后断网也能看。
+- 想离线看：`npm run fetch`（下载 406.7 MiB 到 `film/film.mp4`，SHA-256 校验 `8aca5cfb…ea100f`），之后断网也能看。Release 资产实际文件名为 `world.execute.me._v10_full_213s_1080p30.mp4`（GitHub 会把空格/括号替换为点）；本地保存统一叫 `film/film.mp4`。
 - 功能：播放/暂停、拖动进度、章节跳转、音量/静音、全屏；键盘 `Space` 播放/暂停、`←/→` ±5 s、`F` 全屏、`M` 静音。
 - 也可以直接把 Release 的 MP4 下载下来用任意播放器看；或直接打开 Release 页面。
 

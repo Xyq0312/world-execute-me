@@ -1,0 +1,319 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>world.execute(me); — Local Cinema · v10.0</title>
+  <meta name="description" content="world.execute(me); — Mili 同人程序化 3D 影片 v10 全片（213.4 s / 6402 帧 / 1920×1080 / 30 fps）。本地影院页：播放、章节、胶片带与离线成片。">
+  <meta name="color-scheme" content="dark">
+  <meta name="theme-color" content="#050A08">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="../src/fonts/InstrumentSerif-Italic.ttf" as="font" type="font/ttf" crossorigin>
+  <link rel="preload" href="../src/fonts/IBMPlexMono-Regular.ttf" as="font" type="font/ttf" crossorigin>
+  <link rel="stylesheet" href="viewer.css">
+</head>
+<body>
+  <a class="skip" href="#player">跳到播放器 / Skip to player</a>
+  <div class="grain" aria-hidden="true"></div>
+
+  <!-- ───────────────────────────── header ───────────────────────────── -->
+  <header class="topbar" id="top">
+    <div class="topbar-in">
+      <a class="brand" href="#top" aria-label="world.execute(me); — top">
+        <span class="brand-dot" aria-hidden="true"></span>
+        <span class="brand-name">world.execute(me);</span>
+        <span class="brand-sub">LOCAL CINEMA</span>
+      </a>
+      <nav class="topnav" aria-label="页面目录">
+        <a href="#player">PLAY</a>
+        <a href="#chapters">CHAPTERS</a>
+        <a href="#film">THE FILM</a>
+        <a href="#run">RUN / DOWNLOAD</a>
+      </nav>
+      <span class="topver" aria-label="版本">v10.0 <i aria-hidden="true">/</i> 2026-12-18</span>
+    </div>
+  </header>
+
+  <main>
+    <!-- ───────────────────────────── 01 · hero ───────────────────────────── -->
+    <section class="hero" aria-labelledby="film-title">
+      <div class="wrap">
+        <p class="kicker"><span class="dot" aria-hidden="true"></span> PROCESS 011 <span class="sep">/</span> FEATURE PRESENTATION <span class="sep">/</span> FAN-MADE, NOT AFFILIATED WITH MILI</p>
+
+        <div class="hero-grid">
+          <div class="hero-copy">
+            <h1 id="film-title" class="title">
+              <span class="t-line">world.execute</span>
+              <span class="t-line t-line2">(me);<span class="caret" aria-hidden="true"></span></span>
+            </h1>
+            <p class="sub">Mili <span class="dash">—</span> fan-made procedural 3D film</p>
+            <p class="meta-line">0–213.4 s <i aria-hidden="true">·</i> 1920×1080 <i aria-hidden="true">·</i> 30 fps <i aria-hidden="true">·</i> H.264 / AAC</p>
+
+            <div class="cta">
+              <button class="btn btn-play hero-play" id="playHero" type="button" aria-label="播放影片（带声）" aria-keyshortcuts="Space">
+                <svg class="ic-play" viewBox="0 0 24 24" width="15" height="15" aria-hidden="true"><path d="M6 3.6v16.8L21 12z" fill="currentColor"/></svg>
+                <svg class="ic-pause" viewBox="0 0 24 24" width="15" height="15" aria-hidden="true"><rect x="5.5" y="4" width="4.6" height="16" fill="currentColor"/><rect x="13.9" y="4" width="4.6" height="16" fill="currentColor"/></svg>
+                <span id="playHeroLabel">PLAY FILM</span>
+              </button>
+              <a class="btn btn-ghost" href="#chapters">Chapters <span aria-hidden="true">↓</span></a>
+              <a class="btn btn-ghost" href="https://github.com/Xyq0312/world-execute-me/releases/tag/v10.0" target="_blank" rel="noopener">Release v10.0 <span aria-hidden="true">↗</span></a>
+            </div>
+
+            <p class="hero-note">Sound on — 建议戴耳机。 <span>17 chapters · 213.4 s · one continuous render.</span></p>
+          </div>
+
+          <!-- video + transport -------------------------------------------------- -->
+          <div class="screen" id="screen">
+            <figure class="stage" id="stage" aria-label="影片画面">
+              <video id="film" poster="poster.jpg" playsinline preload="metadata" aria-label="world.execute(me); v10 全片"></video>
+
+              <div class="stage-top" aria-hidden="true">
+                <span class="stage-reel">REEL 01 <i>/</i> 01</span>
+                <span class="stage-badge" id="sourceBadge" data-state="probing">… PROBING</span>
+              </div>
+
+              <div class="stage-center">
+                <button class="stage-play" id="bigPlay" type="button" aria-label="播放影片">
+                  <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M6.5 3.8v16.4L20.6 12z" fill="currentColor"/></svg>
+                  <span>PLAY FILM</span>
+                </button>
+              </div>
+
+              <div class="stage-bottom" aria-hidden="true">
+                <span id="tcBig">T+ 00:00.000</span>
+                <span id="frameBig">FR 0000 / 6402</span>
+              </div>
+
+              <p class="stage-buffering" id="buffering" hidden>BUFFERING…</p>
+
+              <!-- both-sources-missing panel -->
+              <div class="stage-err" id="stageErr" role="alert" hidden>
+                <p class="err-k">NO SIGNAL <i>/</i> 未找到成片</p>
+                <p class="err-t">本地 <code>film/film.mp4</code> 不存在，GitHub Release 在线流也不可用。</p>
+                <ol class="err-steps">
+                  <li>在仓库根目录运行 <code>npm run fetch</code>，把 406.7 MB 的成片下载到 <code>film/film.mp4</code>。</li>
+                  <li>或直接到 Release 下载 <code>world.execute.me._v10_full_213s_1080p30.mp4</code>，放进 <code>film/</code>。</li>
+                  <li>或者 <code>git clone</code> 后本地 <code>npm install &amp;&amp; npm run view</code>。</li>
+                </ol>
+                <div class="err-actions">
+                  <button class="btn btn-mini" id="retryBtn" type="button">RETRY <span aria-hidden="true">↻</span></button>
+                  <a class="btn btn-mini" href="https://github.com/Xyq0312/world-execute-me/releases/tag/v10.0" target="_blank" rel="noopener">OPEN RELEASE <span aria-hidden="true">↗</span></a>
+                </div>
+              </div>
+            </figure>
+
+            <div class="player" id="player" aria-label="播放控制">
+              <div class="progress-wrap">
+                <div class="ticks" id="ticks" aria-hidden="true"></div>
+                <input class="range seek" id="seek" type="range" min="0" max="213.4" step="0.01" value="0" aria-label="进度 / Seek">
+              </div>
+
+              <div class="transport">
+                <button class="tbtn tbtn-play" id="playBtn" type="button" aria-label="播放" aria-keyshortcuts="Space">
+                  <svg class="ic-play" viewBox="0 0 24 24" width="17" height="17" aria-hidden="true"><path d="M6.5 3.8v16.4L20.6 12z" fill="currentColor"/></svg>
+                  <svg class="ic-pause" viewBox="0 0 24 24" width="17" height="17" aria-hidden="true"><rect x="5.5" y="4" width="4.6" height="16" fill="currentColor"/><rect x="13.9" y="4" width="4.6" height="16" fill="currentColor"/></svg>
+                </button>
+
+                <span class="time"><b id="cur">00:00</b><span class="slash" aria-hidden="true">/</span><span id="dur">03:33</span></span>
+
+                <span class="ch-now" id="chNow" aria-live="off"><i aria-hidden="true">◆</i> 00 · BOOT</span>
+
+                <span class="spacer" aria-hidden="true"></span>
+
+                <button class="tbtn" id="muteBtn" type="button" aria-label="静音" aria-pressed="false" aria-keyshortcuts="M">
+                  <svg class="ic-vol" viewBox="0 0 24 24" width="17" height="17" aria-hidden="true"><path d="M4 9.2v5.6h3.7L12.6 19V5L7.7 9.2z" fill="currentColor"/><path d="M15.2 8.6a5 5 0 0 1 0 6.8M17.9 6.2a8.6 8.6 0 0 1 0 11.6" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+                  <svg class="ic-mute" viewBox="0 0 24 24" width="17" height="17" aria-hidden="true"><path d="M4 9.2v5.6h3.7L12.6 19V5L7.7 9.2z" fill="currentColor"/><path d="M15.6 9.4l5 5.2M20.6 9.4l-5 5.2" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+                </button>
+                <input class="range vol" id="vol" type="range" min="0" max="1" step="0.01" value="0.9" aria-label="音量 / Volume">
+
+                <button class="tbtn" id="fsBtn" type="button" aria-label="全屏" aria-keyshortcuts="F">
+                  <svg viewBox="0 0 24 24" width="17" height="17" aria-hidden="true"><path d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="square"/></svg>
+                </button>
+              </div>
+
+              <div class="player-foot">
+                <p class="source-line" id="sourceLine" aria-live="polite"><span class="src-dot" aria-hidden="true"></span><span id="sourceText">正在检查本地成片…</span></p>
+                <p class="keys" aria-hidden="true"><kbd>Space</kbd> 播放/暂停 <kbd>←</kbd><kbd>→</kbd> ±5 s <kbd>F</kbd> 全屏 <kbd>M</kbd> 静音</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <hr class="rule">
+
+    <!-- ───────────────────────────── 02 · chapters ───────────────────────────── -->
+    <section class="chapters" id="chapters" aria-labelledby="chapters-h">
+      <div class="wrap">
+        <header class="sec-head">
+          <p class="sec-kicker"><span class="dot" aria-hidden="true"></span> 02 <span class="sep">/</span> RUNNING ORDER</p>
+          <h2 id="chapters-h" class="sec-title">Seventeen rooms, <em>one take.</em></h2>
+          <p class="sec-lede">章节只是这卷胶片的刻度：点一下，放映机就跳过去。当前段落会一直亮在时间轴和列表里。</p>
+        </header>
+
+        <div class="chapters-grid">
+          <ol class="chapters-list" id="chaptersList" aria-label="章节列表"></ol>
+
+          <div class="chapters-side">
+            <div class="prose">
+              <p class="lead">一首歌，一整个被造出来、又被收回去的世界。</p>
+              <p>v10 全片 213.4 s：<b>0–90</b> 的生成与变形 → p3 法庭 / 同场景处决 → p5 ONLY EXECUTION → p6 ping → 片尾 <b>192.56–206.0</b> 伴奏段倒流 + <b>206.000</b> 斩击 / TIME HELD → <b>207.18–213.4</b> 片尾总结、终帧延长 1.5 s。</p>
+              <p>这是 <b>12 个状态 00–19 的一次连续渲染</b>：同一台相机、同一套 chrome、同一条连续母带——0–90 由冻结的 v6/v7 源码重渲，90–213.4 为 v9 加新增的 1.5 s 尾声，全程无拼接、无接缝。</p>
+            </div>
+
+            <dl class="stats" aria-label="v10 关键数据">
+              <div class="stat stat-wide"><dt>RUNTIME</dt><dd><span class="v">213.4</span><span class="u">s</span></dd><dd class="n">0.000 – 213.400 s · 6402 帧 @30 fps</dd></div>
+              <div class="stat"><dt>PICTURE</dt><dd><span class="v">1080</span><span class="u">p30</span></dd><dd class="n">1920×1080 · H.264 High@4.2</dd></div>
+              <div class="stat"><dt>MASTER</dt><dd><span class="v">406.7</span><span class="u">MiB</span></dd><dd class="n">426,452,495 B · AAC 48 kHz stereo · faststart</dd></div>
+              <div class="stat"><dt>AUDIO SYNC</dt><dd><span class="v">r 0.999503</span></dd><dd class="n">lag 0 · 10,243,200 samples = 213.400 s</dd></div>
+              <div class="stat"><dt>LYRIC QA</dt><dd><span class="v">122 / 0</span></dd><dd class="n">122 行歌词 · 0 行偏移 &gt; 1 帧</dd></div>
+              <div class="stat"><dt>DECODE</dt><dd><span class="v">0</span><span class="u">err</span></dd><dd class="n">逐帧解码 0 错 · QQ 前后连续</dd></div>
+            </dl>
+
+            <p class="qa-line"><span class="qa-badge">QA PASS</span> 122 行歌词 0 行 &gt;1 帧 · 音频 r 0.999503 · faststart · 解码 0 错</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <hr class="rule">
+
+    <!-- ───────────────────────────── 03 · film strip ───────────────────────────── -->
+    <section class="film" id="film" aria-labelledby="film-h">
+      <div class="wrap">
+        <header class="sec-head sec-head-row">
+          <div>
+            <p class="sec-kicker"><span class="dot" aria-hidden="true"></span> 03 <span class="sep">/</span> THE FILM, FRAME BY FRAME</p>
+            <h2 id="film-h" class="sec-title">Contact sheet, <em>still warm.</em></h2>
+          </div>
+          <p class="sec-lede sec-lede-right">v10 全片联系表：354 帧的取样——从第一束光到最后一帧的余光。滚动查看，点击放大。</p>
+        </header>
+
+        <figure class="contact" id="contactFig">
+          <button class="contact-btn" id="contactOpen" type="button" aria-label="放大查看全片联系表">
+            <span class="contact-scroll" id="contactScroll">
+              <img src="contact.jpg" alt="world.execute(me); v10 全片联系表：按时间顺序排列的 354 帧影片取样" loading="lazy" width="1400" height="3455">
+            </span>
+            <span class="contact-fade" aria-hidden="true"></span>
+            <span class="contact-zoom" aria-hidden="true">CLICK TO ENLARGE <i>↗</i></span>
+          </button>
+          <figcaption class="contact-cap">
+            <span>CONTACT.JPG <i>/</i> 1400 × 3455 <i>/</i> 354 frames</span>
+            <span>v10 FULL FILM <i>/</i> 0–213.4 s</span>
+          </figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <hr class="rule">
+
+    <!-- ───────────────────────────── 04 · run / download ───────────────────────────── -->
+    <section class="run" id="run" aria-labelledby="run-h">
+      <div class="wrap">
+        <header class="sec-head">
+          <p class="sec-kicker"><span class="dot" aria-hidden="true"></span> 04 <span class="sep">/</span> RUN IT LOCALLY</p>
+          <h2 id="run-h" class="sec-title">Take it home, <em>press play.</em></h2>
+          <p class="sec-lede">整部片子、渲染器、成片都在一个仓库里。克隆下来，一条命令就能在这台机器上放映。</p>
+        </header>
+
+        <div class="run-grid">
+          <div class="term" aria-label="终端命令">
+            <div class="term-bar">
+              <span class="term-lights" aria-hidden="true"><i></i><i></i><i></i></span>
+              <span class="term-title">bash <i>—</i> world-execute-me</span>
+              <button class="copy" id="copyAll" type="button" data-copy="git clone https://github.com/Xyq0312/world-execute-me.git&#10;cd world-execute-me&#10;npm install&#10;&#10;npm run view      # 本地影院 — 就是这一页&#10;npm run fetch     # 下载离线成片 406.7 MB → film/film.mp4&#10;npm run studio    # 源码实时渲染器：浏览器里直接跑程序，不是放视频&#10;npm run render    # 重新渲染 1080p MP4（约 12 分钟）" aria-label="复制全部命令">COPY ALL</button>
+            </div>
+            <pre class="term-body" id="termBody"><code><span class="c-com"># 1 · clone &amp; install</span>
+<span class="c-p">$</span> git clone https://github.com/Xyq0312/world-execute-me.git
+<span class="c-p">$</span> cd world-execute-me
+<span class="c-p">$</span> npm install
+
+<span class="c-com"># 2 · watch it here — the local cinema (this page)</span>
+<span class="c-p">$</span> npm run view
+
+<span class="c-com"># 3 · download the 406.7 MB master for offline playback</span>
+<span class="c-p">$</span> npm run fetch        <span class="c-com"># → film/film.mp4</span>
+
+<span class="c-com"># 4 · the live source renderer — the program itself, not a video</span>
+<span class="c-p">$</span> npm run studio
+
+<span class="c-com"># 5 · re-render the 1080p MP4 from source (≈ 12 min)</span>
+<span class="c-p">$</span> npm run render</code></pre>
+            <div class="term-foot">
+              <span class="term-note">Node ≥ 18 · Chromium / Edge · ffmpeg（仅 render 需要）</span>
+              <button class="copy copy-inline" id="copyClone" type="button" data-copy="git clone https://github.com/Xyq0312/world-execute-me.git" aria-label="复制 git clone 命令">COPY CLONE</button>
+            </div>
+          </div>
+
+          <div class="run-side">
+            <ul class="steps">
+              <li><span class="st-idx">01</span><div><h3><code>npm run view</code> <span>本地影院</span></h3><p>起一个本地服务器并打开本页。<code>viewer/</code> 里的播放器与章节表都是手写的，没有外部 CDN、没有跟踪脚本。</p></div></li>
+              <li><span class="st-idx">02</span><div><h3><code>npm run fetch</code> <span>离线成片</span></h3><p>把 406.7 MB 的 v10 全片下载到 <code>film/film.mp4</code>。之后断网也能播放、可拖进度（Range）。</p></div></li>
+              <li><span class="st-idx">03</span><div><h3><code>npm run studio</code> <span>源码实时渲染器</span></h3><p>浏览器里直接实时跑完整的 Canvas 程序——可播放、可拖时间，不是放视频，是程序本身在画。</p></div></li>
+              <li><span class="st-idx">04</span><div><h3><code>npm run render</code> <span>重新渲染</span></h3><p>从源码重新渲染 1080p30 MP4（Canvas → PNG → ffmpeg，约 12 分钟）。</p></div></li>
+            </ul>
+
+            <div class="note">
+              <p><span class="note-k">SOURCE ORDER</span> 播放器先找本地 <code>/film.mp4</code>（即 <code>film/film.mp4</code>）；若未下载本地成片，会直接在线流 <b>GitHub Release</b> 的成片；下载后可完全离线。</p>
+            </div>
+
+            <div class="run-actions">
+              <a class="btn btn-play" href="https://github.com/Xyq0312/world-execute-me/releases/tag/v10.0" target="_blank" rel="noopener">
+                <svg viewBox="0 0 24 24" width="15" height="15" aria-hidden="true"><path d="M12 3v11m0 0l-4.2-4.2M12 14l4.2-4.2M4.5 17.5v2.2h15v-2.2" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="square"/></svg>
+                <span>DOWNLOAD RELEASE \u00b7 MP4</span>
+              </a>
+              <a class="btn btn-ghost" href="https://github.com/Xyq0312/world-execute-me" target="_blank" rel="noopener">SOURCE ON GITHUB <span aria-hidden="true">↗</span></a>
+            </div>
+            <p class="run-meta">Clone: <code>git clone https://github.com/Xyq0312/world-execute-me.git</code></p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ───────────────────────────── footer ───────────────────────────── -->
+  <footer class="foot" id="about">
+    <div class="wrap">
+      <div class="foot-grid">
+        <div class="foot-brand">
+          <p class="foot-logo">world.execute(me);</p>
+          <p class="foot-tag">LOCAL CINEMA <i>/</i> v10.0 <i>/</i> 2026-12-18</p>
+        </div>
+        <div class="foot-copy">
+          <p><b>Fan-made.</b> Original song “world.execute(me);” by <b>Mili</b>. This is an unofficial fan work — not affiliated with, sponsored or endorsed by Mili or its rights holders.</p>
+          <p>代码以 <b>MIT</b> 许可发布（见仓库 <code>LICENSE</code>）；音频 / 视频仅作粉丝作品，版权归 Mili / rights holders 所有。如权利人要求，我们会下架相关内容。</p>
+          <p class="foot-small">v10.0 · 2026-12-18 · 213.4 s / 6402 frames / 406.7 MiB · 本地优先，Release 在线流回退 · 无外部 CDN、无分析、无跟踪。</p>
+        </div>
+        <nav class="foot-links" aria-label="链接">
+          <a href="https://github.com/Xyq0312/world-execute-me" target="_blank" rel="noopener">GitHub <span aria-hidden="true">↗</span></a>
+          <a href="https://github.com/Xyq0312/world-execute-me/releases/tag/v10.0" target="_blank" rel="noopener">Release v10.0 <span aria-hidden="true">↗</span></a>
+          <a href="https://github.com/Xyq0312/world-execute-me/blob/main/LICENSE" target="_blank" rel="noopener">LICENSE <span aria-hidden="true">↗</span></a>
+          <a href="https://github.com/Xyq0312/world-execute-me/issues" target="_blank" rel="noopener">Issues / 联系 <span aria-hidden="true">↗</span></a>
+          <a href="#top">Back to top <span aria-hidden="true">↑</span></a>
+        </nav>
+      </div>
+      <p class="foot-hint">按 <kbd>Space</kbd> 开始或暂停 · <kbd>←</kbd><kbd>→</kbd> 跳 5 秒 · <kbd>F</kbd> 全屏 · <kbd>M</kbd> 静音</p>
+    </div>
+  </footer>
+
+  <!-- ───────────────────────────── lightbox ───────────────────────────── -->
+  <dialog class="zoom" id="zoom" aria-labelledby="zoomTitle">
+    <div class="zoom-bar">
+      <p id="zoomTitle" class="zoom-title">CONTACT SHEET <i>/</i> v10 FULL FILM <i>/</i> 0–213.4 s</p>
+      <button class="zoom-close" id="zoomClose" type="button" aria-label="关闭放大视图">CLOSE <span aria-hidden="true">✕</span></button>
+    </div>
+    <div class="zoom-body" id="zoomBody">
+      <img src="contact.jpg" alt="world.execute(me); v10 全片联系表（放大）" width="1400" height="3455">
+    </div>
+  </dialog>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <noscript>
+    <div class="noscript">这个影院需要 JavaScript 才能播放。请启用 JavaScript，或到 <a href="https://github.com/Xyq0312/world-execute-me/releases/tag/v10.0">Release v10.0</a> 直接下载成片。</div>
+  </noscript>
+
+  <script src="viewer.js" defer></script>
+</body>
+</html>
