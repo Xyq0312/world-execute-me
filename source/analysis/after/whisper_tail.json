@@ -1,0 +1,458 @@
+{
+ "model": "small.en",
+ "audio": "master16k_mono.wav",
+ "offset": 102.0,
+ "duration": 211.9066875,
+ "segments": [
+  {
+   "id": 1,
+   "start": 130.14,
+   "end": 155.06,
+   "text": " Make some ILLEGAL ARGUMENTS. EXECUTION. EXECUTION. EXECUTION. EXECUTION. EXECUTION. EXECUTION.",
+   "avg_logprob": -0.2091,
+   "no_speech_prob": 0.1406,
+   "words": [
+    {
+     "word": " Make",
+     "start": 130.14,
+     "end": 130.36,
+     "prob": 0.032
+    },
+    {
+     "word": " some",
+     "start": 130.36,
+     "end": 130.92,
+     "prob": 0.952
+    },
+    {
+     "word": " ILLEGAL",
+     "start": 130.92,
+     "end": 132.54,
+     "prob": 0.211
+    },
+    {
+     "word": " ARGUMENTS.",
+     "start": 132.54,
+     "end": 133.84,
+     "prob": 0.273
+    },
+    {
+     "word": " EXECUTION.",
+     "start": 147.52,
+     "end": 148.64,
+     "prob": 0.303
+    },
+    {
+     "word": " EXECUTION.",
+     "start": 149.04,
+     "end": 149.52,
+     "prob": 0.948
+    },
+    {
+     "word": " EXECUTION.",
+     "start": 149.88,
+     "end": 150.34,
+     "prob": 0.973
+    },
+    {
+     "word": " EXECUTION.",
+     "start": 150.6,
+     "end": 151.38,
+     "prob": 0.974
+    },
+    {
+     "word": " EXECUTION.",
+     "start": 152.96,
+     "end": 154.08,
+     "prob": 0.967
+    },
+    {
+     "word": " EXECUTION.",
+     "start": 154.56,
+     "end": 155.06,
+     "prob": 0.958
+    }
+   ]
+  },
+  {
+   "id": 2,
+   "start": 181.1,
+   "end": 185.04,
+   "text": " EXECUTION. EXECUTION. EXECUTION. EXECUTION.",
+   "avg_logprob": -0.2233,
+   "no_speech_prob": 0.1587,
+   "words": [
+    {
+     "word": " EXECUTION.",
+     "start": 181.1,
+     "end": 181.94,
+     "prob": 0.441
+    },
+    {
+     "word": " EXECUTION.",
+     "start": 182.74,
+     "end": 183.58,
+     "prob": 0.926
+    },
+    {
+     "word": " EXECUTION.",
+     "start": 183.62,
+     "end": 184.04,
+     "prob": 0.973
+    },
+    {
+     "word": " EXECUTION.",
+     "start": 184.2,
+     "end": 185.04,
+     "prob": 0.965
+    }
+   ]
+  },
+  {
+   "id": 3,
+   "start": 185.04,
+   "end": 211.88,
+   "text": " EXECUTION. EXECUTION. EXECUTION. EXECUTION. EXECUTION. EXECUTION. EXECUTION. EXECUTION. EXECUTION. EXECUTION. EXECUTION. EXECUTION. EXECUTION. EXECUTION. EXECUTION. EXECUTION. EXECUTION. EXECUTION. EXECUTION. EXECUTION. EXECUTION. EXECUTION. EXECUTION. EXECUTION. EXECUTION. EXECUTION. EXECUTION. EXECUTION. EXECUTION. EXECUTION. EXECUTION. EXECUTION. EXECUTION. EXECUTION. EXECUTION. EXECUTION. EXECUTION. EXECUTION. EXECUTION. EXECUTION. EXECUTION. EXECUTION. EXECUTION. EXECUTION. EXECUTION. EXECUTION. EXECUTION. EXECUTION. EXECUTION. EXECUTION. EXECUTION. EXECUTION. EXECUTION. EXECUTION. EXECUTION. EXECUTION",
+   "avg_logprob": -0.0463,
+   "no_speech_prob": 0.0551,
+   "words": [
+    {
+     "word": " EXECUTION.",
+     "start": 185.04,
+     "end": 187.6,
+     "prob": 0.073
+    },
+    {
+     "word": " EXECUTION.",
+     "start": 198.82,
+     "end": 200.22,
+     "prob": 0.681
+    },
+    {
+     "word": " EXECUTION.",
+     "start": 204.08,
+     "end": 205.48,
+     "prob": 0.896
+    },
+    {
+     "word": " EXECUTION.",
+     "start": 205.5,
+     "end": 206.66,
+     "prob": 0.947
+    },
+    {
+     "word": " EXECUTION.",
+     "start": 206.66,
+     "end": 206.66,
+     "prob": 0.957
+    },
+    {
+     "word": " EXECUTION.",
+     "start": 206.66,
+     "end": 206.66,
+     "prob": 0.955
+    },
+    {
+     "word": " EXECUTION.",
+     "start": 206.66,
+     "end": 206.66,
+     "prob": 0.954
+    },
+    {
+     "word": " EXECUTION.",
+     "start": 206.66,
+     "end": 206.66,
+     "prob": 0.953
+    },
+    {
+     "word": " EXECUTION.",
+     "start": 206.66,
+     "end": 206.66,
+     "prob": 0.947
+    },
+    {
+     "word": " EXECUTION.",
+     "start": 206.66,
+     "end": 206.66,
+     "prob": 0.949
+    },
+    {
+     "word": " EXECUTION.",
+     "start": 206.66,
+     "end": 206.66,
+     "prob": 0.95
+    },
+    {
+     "word": " EXECUTION.",
+     "start": 206.66,
+     "end": 206.66,
+     "prob": 0.949
+    },
+    {
+     "word": " EXECUTION.",
+     "start": 206.66,
+     "end": 206.66,
+     "prob": 0.948
+    },
+    {
+     "word": " EXECUTION.",
+     "start": 206.66,
+     "end": 206.66,
+     "prob": 0.948
+    },
+    {
+     "word": " EXECUTION.",
+     "start": 206.66,
+     "end": 206.66,
+     "prob": 0.951
+    },
+    {
+     "word": " EXECUTION.",
+     "start": 206.66,
+     "end": 206.66,
+     "prob": 0.952
+    },
+    {
+     "word": " EXECUTION.",
+     "start": 206.66,
+     "end": 206.66,
+     "prob": 0.947
+    },
+    {
+     "word": " EXECUTION.",
+     "start": 206.66,
+     "end": 206.66,
+     "prob": 0.949
+    },
+    {
+     "word": " EXECUTION.",
+     "start": 206.66,
+     "end": 206.66,
+     "prob": 0.951
+    },
+    {
+     "word": " EXECUTION.",
+     "start": 206.66,
+     "end": 206.66,
+     "prob": 0.952
+    },
+    {
+     "word": " EXECUTION.",
+     "start": 206.66,
+     "end": 206.66,
+     "prob": 0.953
+    },
+    {
+     "word": " EXECUTION.",
+     "start": 206.66,
+     "end": 206.66,
+     "prob": 0.948
+    },
+    {
+     "word": " EXECUTION.",
+     "start": 206.66,
+     "end": 206.66,
+     "prob": 0.95
+    },
+    {
+     "word": " EXECUTION.",
+     "start": 206.66,
+     "end": 206.66,
+     "prob": 0.95
+    },
+    {
+     "word": " EXECUTION.",
+     "start": 206.66,
+     "end": 206.66,
+     "prob": 0.949
+    },
+    {
+     "word": " EXECUTION.",
+     "start": 206.66,
+     "end": 206.66,
+     "prob": 0.948
+    },
+    {
+     "word": " EXECUTION.",
+     "start": 206.66,
+     "end": 206.66,
+     "prob": 0.951
+    },
+    {
+     "word": " EXECUTION.",
+     "start": 206.66,
+     "end": 206.66,
+     "prob": 0.947
+    },
+    {
+     "word": " EXECUTION.",
+     "start": 206.66,
+     "end": 206.66,
+     "prob": 0.947
+    },
+    {
+     "word": " EXECUTION.",
+     "start": 206.66,
+     "end": 206.66,
+     "prob": 0.949
+    },
+    {
+     "word": " EXECUTION.",
+     "start": 206.66,
+     "end": 206.66,
+     "prob": 0.946
+    },
+    {
+     "word": " EXECUTION.",
+     "start": 206.66,
+     "end": 206.66,
+     "prob": 0.951
+    },
+    {
+     "word": " EXECUTION.",
+     "start": 206.66,
+     "end": 206.66,
+     "prob": 0.959
+    },
+    {
+     "word": " EXECUTION.",
+     "start": 206.92,
+     "end": 206.92,
+     "prob": 0.947
+    },
+    {
+     "word": " EXECUTION.",
+     "start": 206.92,
+     "end": 206.92,
+     "prob": 0.95
+    },
+    {
+     "word": " EXECUTION.",
+     "start": 208.36,
+     "end": 208.36,
+     "prob": 0.949
+    },
+    {
+     "word": " EXECUTION.",
+     "start": 208.38,
+     "end": 208.38,
+     "prob": 0.945
+    },
+    {
+     "word": " EXECUTION.",
+     "start": 208.38,
+     "end": 208.38,
+     "prob": 0.948
+    },
+    {
+     "word": " EXECUTION.",
+     "start": 208.38,
+     "end": 208.38,
+     "prob": 0.945
+    },
+    {
+     "word": " EXECUTION.",
+     "start": 208.38,
+     "end": 208.38,
+     "prob": 0.944
+    },
+    {
+     "word": " EXECUTION.",
+     "start": 208.38,
+     "end": 208.38,
+     "prob": 0.936
+    },
+    {
+     "word": " EXECUTION.",
+     "start": 208.38,
+     "end": 208.38,
+     "prob": 0.935
+    },
+    {
+     "word": " EXECUTION.",
+     "start": 208.38,
+     "end": 208.38,
+     "prob": 0.948
+    },
+    {
+     "word": " EXECUTION.",
+     "start": 209.24,
+     "end": 210.64,
+     "prob": 0.943
+    },
+    {
+     "word": " EXECUTION.",
+     "start": 210.64,
+     "end": 210.64,
+     "prob": 0.939
+    },
+    {
+     "word": " EXECUTION.",
+     "start": 210.64,
+     "end": 210.64,
+     "prob": 0.941
+    },
+    {
+     "word": " EXECUTION.",
+     "start": 210.64,
+     "end": 210.64,
+     "prob": 0.934
+    },
+    {
+     "word": " EXECUTION.",
+     "start": 210.64,
+     "end": 210.64,
+     "prob": 0.937
+    },
+    {
+     "word": " EXECUTION.",
+     "start": 210.64,
+     "end": 210.64,
+     "prob": 0.936
+    },
+    {
+     "word": " EXECUTION.",
+     "start": 210.64,
+     "end": 210.64,
+     "prob": 0.933
+    },
+    {
+     "word": " EXECUTION.",
+     "start": 210.64,
+     "end": 210.64,
+     "prob": 0.936
+    },
+    {
+     "word": " EXECUTION.",
+     "start": 210.64,
+     "end": 210.64,
+     "prob": 0.937
+    },
+    {
+     "word": " EXECUTION.",
+     "start": 210.64,
+     "end": 210.64,
+     "prob": 0.921
+    },
+    {
+     "word": " EXECUTION.",
+     "start": 210.64,
+     "end": 210.64,
+     "prob": 0.921
+    },
+    {
+     "word": " EXECUTION.",
+     "start": 210.64,
+     "end": 211.5,
+     "prob": 0.918
+    },
+    {
+     "word": " EXECUTION",
+     "start": 211.58,
+     "end": 211.88,
+     "prob": 0.909
+    }
+   ]
+  }
+ ]
+}

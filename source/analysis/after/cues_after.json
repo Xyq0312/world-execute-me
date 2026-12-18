@@ -1,0 +1,2074 @@
+{
+ "fps": 30,
+ "duration": 211.9,
+ "frames": 6357,
+ "handoff": 60.0,
+ "note": "Compact picture-facing cues for 60.0-211.9 s. Same ids/times as timeline_after.json lines (L25 included as the 60 s handoff line). Display-line structure = cues.js LINES (L26-L123); times refined. key_moments uses the same keys as work/render/js/after/cues.js CUE.",
+ "lines": [
+  {
+   "id": "L25",
+   "start": 59.39,
+   "end": 60.3,
+   "text": "If I can",
+   "keywords": [
+    {
+     "text": "If I can",
+     "start": 59.39,
+     "end": 60.3
+    }
+   ],
+   "confidence": 0.8
+  },
+  {
+   "id": "L26",
+   "start": 60.33,
+   "end": 61.21,
+   "text": "If I can",
+   "keywords": [
+    {
+     "text": "I",
+     "start": 60.77,
+     "end": 60.95
+    }
+   ],
+   "confidence": 0.86
+  },
+  {
+   "id": "L27",
+   "start": 61.21,
+   "end": 61.62,
+   "text": "I can give you",
+   "keywords": [
+    {
+     "text": "give",
+     "start": 61.21,
+     "end": 61.42
+    }
+   ],
+   "confidence": 0.86
+  },
+  {
+   "id": "L28",
+   "start": 61.62,
+   "end": 61.86,
+   "text": "all the",
+   "keywords": [
+    {
+     "text": "all",
+     "start": 61.62,
+     "end": 61.76
+    }
+   ],
+   "confidence": 0.86
+  },
+  {
+   "id": "L29",
+   "start": 61.86,
+   "end": 63.05,
+   "text": "STIMULATIONS",
+   "keywords": [
+    {
+     "text": "STIMULATIONS",
+     "start": 61.86,
+     "end": 63.04
+    }
+   ],
+   "confidence": 0.86
+  },
+  {
+   "id": "L30",
+   "start": 63.05,
+   "end": 63.76,
+   "text": "Then I can",
+   "keywords": [
+    {
+     "text": "I",
+     "start": 63.4,
+     "end": 63.58
+    }
+   ],
+   "confidence": 0.68
+  },
+  {
+   "id": "L31",
+   "start": 63.76,
+   "end": 65.78,
+   "text": "Then I can be your only",
+   "keywords": [
+    {
+     "text": "I",
+     "start": 63.94,
+     "end": 64.06
+    }
+   ],
+   "confidence": 0.66
+  },
+  {
+   "id": "L32",
+   "start": 65.78,
+   "end": 66.42,
+   "text": "SATISFACTION",
+   "keywords": [
+    {
+     "text": "SATISFACTION",
+     "start": 65.78,
+     "end": 66.4
+    }
+   ],
+   "confidence": 0.66
+  },
+  {
+   "id": "L33",
+   "start": 66.42,
+   "end": 68.68,
+   "text": "If I can make you happy",
+   "keywords": [
+    {
+     "text": "I",
+     "start": 66.89,
+     "end": 67.41
+    }
+   ],
+   "confidence": 0.62
+  },
+  {
+   "id": "L34",
+   "start": 68.68,
+   "end": 69.65,
+   "text": "I will run the",
+   "keywords": [
+    {
+     "text": "I",
+     "start": 68.68,
+     "end": 68.85
+    }
+   ],
+   "confidence": 0.8
+  },
+  {
+   "id": "L35",
+   "start": 69.65,
+   "end": 70.42,
+   "text": "EXECUTION",
+   "keywords": [
+    {
+     "text": "EXECUTION",
+     "start": 69.65,
+     "end": 70.38
+    }
+   ],
+   "confidence": 0.8
+  },
+  {
+   "id": "L36",
+   "start": 70.42,
+   "end": 71.94,
+   "text": "Though we are trapped",
+   "keywords": [
+    {
+     "text": "Though",
+     "start": 70.42,
+     "end": 70.95
+    }
+   ],
+   "confidence": 0.74
+  },
+  {
+   "id": "L37",
+   "start": 71.94,
+   "end": 73.18,
+   "text": "In this strange strange",
+   "keywords": [
+    {
+     "text": "In",
+     "start": 71.94,
+     "end": 72.1
+    }
+   ],
+   "confidence": 0.82
+  },
+  {
+   "id": "L38",
+   "start": 73.18,
+   "end": 74.15,
+   "text": "SIMULATION",
+   "keywords": [
+    {
+     "text": "SIMULATION",
+     "start": 73.18,
+     "end": 74.1
+    }
+   ],
+   "confidence": 0.82
+  },
+  {
+   "id": "L39",
+   "start": 74.15,
+   "end": 75.72,
+   "text": "If I'm an eggplant",
+   "keywords": [
+    {
+     "text": "If",
+     "start": 74.15,
+     "end": 74.691
+    }
+   ],
+   "confidence": 0.86
+  },
+  {
+   "id": "L40",
+   "start": 75.72,
+   "end": 77.13,
+   "text": "Then I will give you my",
+   "keywords": [
+    {
+     "text": "I",
+     "start": 76.11,
+     "end": 76.23
+    }
+   ],
+   "confidence": 0.85
+  },
+  {
+   "id": "L41",
+   "start": 77.13,
+   "end": 77.955,
+   "text": "NUTRIENTS",
+   "keywords": [
+    {
+     "text": "NUTRIENTS",
+     "start": 77.13,
+     "end": 77.88
+    }
+   ],
+   "confidence": 0.85
+  },
+  {
+   "id": "L42",
+   "start": 77.955,
+   "end": 79.43,
+   "text": "If I'm a tomato",
+   "keywords": [
+    {
+     "text": "If",
+     "start": 77.955,
+     "end": 78.376
+    }
+   ],
+   "confidence": 0.86
+  },
+  {
+   "id": "L43",
+   "start": 79.43,
+   "end": 80.68,
+   "text": "Then I will give you",
+   "keywords": [
+    {
+     "text": "I",
+     "start": 79.8,
+     "end": 79.94
+    }
+   ],
+   "confidence": 0.85
+  },
+  {
+   "id": "L44",
+   "start": 80.68,
+   "end": 81.6,
+   "text": "ANTIOXIDANTS",
+   "keywords": [
+    {
+     "text": "ANTIOXIDANTS",
+     "start": 80.68,
+     "end": 81.56
+    }
+   ],
+   "confidence": 0.85
+  },
+  {
+   "id": "L45",
+   "start": 81.6,
+   "end": 83.03,
+   "text": "If I'm a tabby cat",
+   "keywords": [
+    {
+     "text": "If",
+     "start": 81.6,
+     "end": 82.04
+    }
+   ],
+   "confidence": 0.82
+  },
+  {
+   "id": "L46",
+   "start": 83.03,
+   "end": 84.58,
+   "text": "Then I will purr for your",
+   "keywords": [
+    {
+     "text": "I",
+     "start": 83.5,
+     "end": 83.64
+    }
+   ],
+   "confidence": 0.86
+  },
+  {
+   "id": "L47",
+   "start": 84.58,
+   "end": 85.345,
+   "text": "ENJOYMENT",
+   "keywords": [
+    {
+     "text": "ENJOYMENT",
+     "start": 84.58,
+     "end": 85.2
+    }
+   ],
+   "confidence": 0.86
+  },
+  {
+   "id": "L48",
+   "start": 85.345,
+   "end": 86.76,
+   "text": "If I'm the only god",
+   "keywords": [
+    {
+     "text": "If",
+     "start": 85.345,
+     "end": 85.806
+    }
+   ],
+   "confidence": 0.86
+  },
+  {
+   "id": "L49",
+   "start": 86.76,
+   "end": 88.35,
+   "text": "Then you're the proof of my",
+   "keywords": [
+    {
+     "text": "Then",
+     "start": 86.76,
+     "end": 87.07
+    }
+   ],
+   "confidence": 0.86
+  },
+  {
+   "id": "L50",
+   "start": 88.35,
+   "end": 88.86,
+   "text": "EXISTENCE",
+   "keywords": [
+    {
+     "text": "EXISTENCE",
+     "start": 88.35,
+     "end": 88.86
+    }
+   ],
+   "confidence": 0.86
+  },
+  {
+   "id": "L51",
+   "start": 88.86,
+   "end": 90.45,
+   "text": "Switch my gender",
+   "keywords": [
+    {
+     "text": "Switch",
+     "start": 88.86,
+     "end": 89.4
+    }
+   ],
+   "confidence": 0.82
+  },
+  {
+   "id": "L52",
+   "start": 90.45,
+   "end": 92.202,
+   "text": "To F to M",
+   "keywords": [
+    {
+     "text": "F",
+     "start": 90.72,
+     "end": 91.46
+    },
+    {
+     "text": "M",
+     "start": 91.74,
+     "end": 92.16
+    }
+   ],
+   "confidence": 0.72
+  },
+  {
+   "id": "L53",
+   "start": 92.202,
+   "end": 94.1,
+   "text": "And then do whatever",
+   "keywords": [
+    {
+     "text": "And",
+     "start": 92.202,
+     "end": 92.382
+    }
+   ],
+   "confidence": 0.82
+  },
+  {
+   "id": "L54",
+   "start": 94.1,
+   "end": 95.72,
+   "text": "From AM to PM",
+   "keywords": [
+    {
+     "text": "AM",
+     "start": 94.66,
+     "end": 95.14
+    },
+    {
+     "text": "PM",
+     "start": 95.38,
+     "end": 95.68
+    }
+   ],
+   "confidence": 0.8
+  },
+  {
+   "id": "L55",
+   "start": 95.72,
+   "end": 97.93,
+   "text": "Oh my switch role",
+   "keywords": [
+    {
+     "text": "Oh",
+     "start": 95.72,
+     "end": 95.91
+    }
+   ],
+   "confidence": 0.68
+  },
+  {
+   "id": "L56",
+   "start": 97.93,
+   "end": 99.45,
+   "text": "To S to M",
+   "keywords": [
+    {
+     "text": "S",
+     "start": 98.65,
+     "end": 98.85
+    },
+    {
+     "text": "M",
+     "start": 99.28,
+     "end": 99.42
+    }
+   ],
+   "confidence": 0.78
+  },
+  {
+   "id": "L57",
+   "start": 99.45,
+   "end": 101.589,
+   "text": "So we can enter",
+   "keywords": [
+    {
+     "text": "So",
+     "start": 99.45,
+     "end": 100.01
+    }
+   ],
+   "confidence": 0.82
+  },
+  {
+   "id": "L58",
+   "start": 101.589,
+   "end": 103.68,
+   "text": "The trance, the trance",
+   "keywords": [
+    {
+     "text": "The",
+     "start": 101.589,
+     "end": 101.789
+    }
+   ],
+   "confidence": 0.84
+  },
+  {
+   "id": "L59",
+   "start": 103.68,
+   "end": 104.39,
+   "text": "If I can",
+   "keywords": [
+    {
+     "text": "I",
+     "start": 104.03,
+     "end": 104.2
+    }
+   ],
+   "confidence": 0.68
+  },
+  {
+   "id": "L60",
+   "start": 104.39,
+   "end": 106.06,
+   "text": "If I can feel your",
+   "keywords": [
+    {
+     "text": "I",
+     "start": 105.12,
+     "end": 105.28
+    }
+   ],
+   "confidence": 0.74
+  },
+  {
+   "id": "L61",
+   "start": 106.06,
+   "end": 107.41,
+   "text": "VIBRATIONS",
+   "keywords": [
+    {
+     "text": "VIBRATIONS",
+     "start": 106.06,
+     "end": 107.36
+    }
+   ],
+   "confidence": 0.74
+  },
+  {
+   "id": "L62",
+   "start": 107.41,
+   "end": 108.367,
+   "text": "Then I can",
+   "keywords": [
+    {
+     "text": "I",
+     "start": 107.93,
+     "end": 108.07
+    }
+   ],
+   "confidence": 0.7
+  },
+  {
+   "id": "L63",
+   "start": 108.367,
+   "end": 110.389,
+   "text": "Then I can finally be",
+   "keywords": [
+    {
+     "text": "I",
+     "start": 108.867,
+     "end": 109.007
+    }
+   ],
+   "confidence": 0.78
+  },
+  {
+   "id": "L64",
+   "start": 110.389,
+   "end": 111.07,
+   "text": "COMPLETION",
+   "keywords": [
+    {
+     "text": "COMPLETION",
+     "start": 110.389,
+     "end": 110.97
+    }
+   ],
+   "confidence": 0.78
+  },
+  {
+   "id": "L65",
+   "start": 111.07,
+   "end": 112.49,
+   "text": "Though you have left",
+   "keywords": [
+    {
+     "text": "Though",
+     "start": 111.07,
+     "end": 111.57
+    }
+   ],
+   "confidence": 0.82
+  },
+  {
+   "id": "L66",
+   "start": 112.49,
+   "end": 113.43,
+   "text": "You have left",
+   "keywords": [
+    {
+     "text": "You",
+     "start": 112.49,
+     "end": 112.69
+    }
+   ],
+   "confidence": 0.8
+  },
+  {
+   "id": "L67",
+   "start": 113.43,
+   "end": 114.36,
+   "text": "You have left",
+   "keywords": [
+    {
+     "text": "You",
+     "start": 113.43,
+     "end": 113.59
+    }
+   ],
+   "confidence": 0.8
+  },
+  {
+   "id": "L68",
+   "start": 114.36,
+   "end": 115.26,
+   "text": "You have left",
+   "keywords": [
+    {
+     "text": "You",
+     "start": 114.36,
+     "end": 114.53
+    }
+   ],
+   "confidence": 0.8
+  },
+  {
+   "id": "L69",
+   "start": 115.26,
+   "end": 116.2,
+   "text": "You have left",
+   "keywords": [
+    {
+     "text": "You",
+     "start": 115.26,
+     "end": 115.46
+    }
+   ],
+   "confidence": 0.8
+  },
+  {
+   "id": "L70",
+   "start": 116.2,
+   "end": 117.64,
+   "text": "You have left me in",
+   "keywords": [
+    {
+     "text": "You",
+     "start": 116.2,
+     "end": 116.4
+    }
+   ],
+   "confidence": 0.82
+  },
+  {
+   "id": "L71",
+   "start": 117.64,
+   "end": 118.56,
+   "text": "ISOLATION",
+   "keywords": [
+    {
+     "text": "ISOLATION",
+     "start": 117.64,
+     "end": 118.34
+    }
+   ],
+   "confidence": 0.82
+  },
+  {
+   "id": "L72",
+   "start": 118.56,
+   "end": 119.5,
+   "text": "If I can",
+   "keywords": [
+    {
+     "text": "I",
+     "start": 119.0,
+     "end": 119.16
+    }
+   ],
+   "confidence": 0.78
+  },
+  {
+   "id": "L73",
+   "start": 119.5,
+   "end": 121.66,
+   "text": "If I can erase all the pointless",
+   "keywords": [
+    {
+     "text": "I",
+     "start": 119.92,
+     "end": 120.08
+    }
+   ],
+   "confidence": 0.82
+  },
+  {
+   "id": "L74",
+   "start": 121.66,
+   "end": 122.2,
+   "text": "FRAGMENTS",
+   "keywords": [
+    {
+     "text": "FRAGMENTS",
+     "start": 121.66,
+     "end": 122.14
+    }
+   ],
+   "confidence": 0.82
+  },
+  {
+   "id": "L75",
+   "start": 122.2,
+   "end": 123.11,
+   "text": "Then maybe",
+   "keywords": [
+    {
+     "text": "Then",
+     "start": 122.2,
+     "end": 122.65
+    }
+   ],
+   "confidence": 0.8
+  },
+  {
+   "id": "L76",
+   "start": 123.11,
+   "end": 125.15,
+   "text": "Then maybe you won't leave me so",
+   "keywords": [
+    {
+     "text": "Then",
+     "start": 123.11,
+     "end": 123.55
+    }
+   ],
+   "confidence": 0.74
+  },
+  {
+   "id": "L77",
+   "start": 125.15,
+   "end": 125.89,
+   "text": "DISHEARTENED",
+   "keywords": [
+    {
+     "text": "DISHEARTENED",
+     "start": 125.15,
+     "end": 125.84
+    }
+   ],
+   "confidence": 0.74
+  },
+  {
+   "id": "L78",
+   "start": 125.89,
+   "end": 129.08,
+   "text": "Challenging your God",
+   "keywords": [
+    {
+     "text": "Challenging",
+     "start": 125.89,
+     "end": 127.27
+    }
+   ],
+   "confidence": 0.72
+  },
+  {
+   "id": "L79",
+   "start": 129.08,
+   "end": 131.5,
+   "text": "You have made some",
+   "keywords": [
+    {
+     "text": "You",
+     "start": 129.08,
+     "end": 129.33
+    }
+   ],
+   "confidence": 0.72
+  },
+  {
+   "id": "L80",
+   "start": 131.5,
+   "end": 133.62,
+   "text": "ILLEGAL ARGUMENTS",
+   "keywords": [
+    {
+     "text": "ILLEGAL",
+     "start": 131.5,
+     "end": 132.64
+    },
+    {
+     "text": "ARGUMENTS",
+     "start": 132.64,
+     "end": 133.56
+    }
+   ],
+   "confidence": 0.72
+  },
+  {
+   "id": "L81",
+   "start": 147.66,
+   "end": 149.0,
+   "text": "EXECUTION",
+   "keywords": [
+    {
+     "text": "EXECUTION",
+     "start": 147.66,
+     "end": 149.0
+    }
+   ],
+   "confidence": 0.86
+  },
+  {
+   "id": "L82",
+   "start": 149.0,
+   "end": 149.92,
+   "text": "EXECUTION",
+   "keywords": [
+    {
+     "text": "EXECUTION",
+     "start": 149.0,
+     "end": 149.92
+    }
+   ],
+   "confidence": 0.86
+  },
+  {
+   "id": "L83",
+   "start": 149.92,
+   "end": 150.84,
+   "text": "EXECUTION",
+   "keywords": [
+    {
+     "text": "EXECUTION",
+     "start": 149.92,
+     "end": 150.84
+    }
+   ],
+   "confidence": 0.86
+  },
+  {
+   "id": "L84",
+   "start": 150.84,
+   "end": 151.76,
+   "text": "EXECUTION",
+   "keywords": [
+    {
+     "text": "EXECUTION",
+     "start": 150.84,
+     "end": 151.76
+    }
+   ],
+   "confidence": 0.86
+  },
+  {
+   "id": "L85",
+   "start": 151.76,
+   "end": 152.7,
+   "text": "EXECUTION",
+   "keywords": [
+    {
+     "text": "EXECUTION",
+     "start": 151.76,
+     "end": 152.7
+    }
+   ],
+   "confidence": 0.86
+  },
+  {
+   "id": "L86",
+   "start": 152.7,
+   "end": 153.62,
+   "text": "EXECUTION",
+   "keywords": [
+    {
+     "text": "EXECUTION",
+     "start": 152.7,
+     "end": 153.62
+    }
+   ],
+   "confidence": 0.86
+  },
+  {
+   "id": "L87",
+   "start": 153.62,
+   "end": 154.53,
+   "text": "EXECUTION",
+   "keywords": [
+    {
+     "text": "EXECUTION",
+     "start": 153.62,
+     "end": 154.53
+    }
+   ],
+   "confidence": 0.86
+  },
+  {
+   "id": "L88",
+   "start": 154.53,
+   "end": 155.47,
+   "text": "EXECUTION",
+   "keywords": [
+    {
+     "text": "EXECUTION",
+     "start": 154.53,
+     "end": 155.47
+    }
+   ],
+   "confidence": 0.86
+  },
+  {
+   "id": "L89",
+   "start": 155.47,
+   "end": 156.39,
+   "text": "EXECUTION",
+   "keywords": [
+    {
+     "text": "EXECUTION",
+     "start": 155.47,
+     "end": 156.39
+    }
+   ],
+   "confidence": 0.86
+  },
+  {
+   "id": "L90",
+   "start": 156.39,
+   "end": 157.31,
+   "text": "EXECUTION",
+   "keywords": [
+    {
+     "text": "EXECUTION",
+     "start": 156.39,
+     "end": 157.31
+    }
+   ],
+   "confidence": 0.86
+  },
+  {
+   "id": "L91",
+   "start": 157.31,
+   "end": 158.23,
+   "text": "EXECUTION",
+   "keywords": [
+    {
+     "text": "EXECUTION",
+     "start": 157.31,
+     "end": 158.23
+    }
+   ],
+   "confidence": 0.86
+  },
+  {
+   "id": "L92",
+   "start": 158.23,
+   "end": 159.08,
+   "text": "EXECUTION",
+   "keywords": [
+    {
+     "text": "EXECUTION",
+     "start": 158.23,
+     "end": 159.04
+    }
+   ],
+   "confidence": 0.86
+  },
+  {
+   "id": "L93",
+   "start": 159.08,
+   "end": 159.58,
+   "text": "EIN",
+   "keywords": [
+    {
+     "text": "EIN",
+     "start": 159.08,
+     "end": 159.58
+    }
+   ],
+   "confidence": 0.7
+  },
+  {
+   "id": "L94",
+   "start": 159.58,
+   "end": 159.98,
+   "text": "DOS",
+   "keywords": [
+    {
+     "text": "DOS",
+     "start": 159.58,
+     "end": 159.98
+    }
+   ],
+   "confidence": 0.7
+  },
+  {
+   "id": "L95",
+   "start": 159.98,
+   "end": 160.42,
+   "text": "TROIS",
+   "keywords": [
+    {
+     "text": "TROIS",
+     "start": 159.98,
+     "end": 160.42
+    }
+   ],
+   "confidence": 0.7
+  },
+  {
+   "id": "L96",
+   "start": 160.42,
+   "end": 160.9,
+   "text": "NE",
+   "keywords": [
+    {
+     "text": "NE",
+     "start": 160.42,
+     "end": 160.9
+    }
+   ],
+   "confidence": 0.7
+  },
+  {
+   "id": "L97",
+   "start": 160.9,
+   "end": 161.22,
+   "text": "FEM",
+   "keywords": [
+    {
+     "text": "FEM",
+     "start": 160.9,
+     "end": 161.22
+    }
+   ],
+   "confidence": 0.7
+  },
+  {
+   "id": "L98",
+   "start": 161.22,
+   "end": 161.82,
+   "text": "LIU",
+   "keywords": [
+    {
+     "text": "LIU",
+     "start": 161.22,
+     "end": 161.82
+    }
+   ],
+   "confidence": 0.7
+  },
+  {
+   "id": "L99",
+   "start": 161.82,
+   "end": 162.8,
+   "text": "EXECUTION",
+   "keywords": [
+    {
+     "text": "EXECUTION",
+     "start": 161.82,
+     "end": 162.76
+    }
+   ],
+   "confidence": 0.7
+  },
+  {
+   "id": "L100",
+   "start": 162.8,
+   "end": 163.78,
+   "text": "If I can",
+   "keywords": [
+    {
+     "text": "I",
+     "start": 163.3,
+     "end": 163.46
+    }
+   ],
+   "confidence": 0.72
+  },
+  {
+   "id": "L101",
+   "start": 163.78,
+   "end": 165.61,
+   "text": "If I can give them all the",
+   "keywords": [
+    {
+     "text": "I",
+     "start": 164.21,
+     "end": 164.36
+    }
+   ],
+   "confidence": 0.72
+  },
+  {
+   "id": "L102",
+   "start": 165.61,
+   "end": 166.2,
+   "text": "EXECUTION",
+   "keywords": [
+    {
+     "text": "EXECUTION",
+     "start": 165.61,
+     "end": 166.15
+    }
+   ],
+   "confidence": 0.72
+  },
+  {
+   "id": "L103",
+   "start": 166.2,
+   "end": 167.4,
+   "text": "Then I can",
+   "keywords": [
+    {
+     "text": "I",
+     "start": 167.0,
+     "end": 167.12
+    }
+   ],
+   "confidence": 0.68
+  },
+  {
+   "id": "L104",
+   "start": 167.4,
+   "end": 169.32,
+   "text": "Then I can be your only",
+   "keywords": [
+    {
+     "text": "I",
+     "start": 167.68,
+     "end": 167.78
+    }
+   ],
+   "confidence": 0.68
+  },
+  {
+   "id": "L105",
+   "start": 169.32,
+   "end": 170.25,
+   "text": "EXECUTION",
+   "keywords": [
+    {
+     "text": "EXECUTION",
+     "start": 169.32,
+     "end": 170.12
+    }
+   ],
+   "confidence": 0.68
+  },
+  {
+   "id": "L106",
+   "start": 170.25,
+   "end": 172.03,
+   "text": "If I can have you back",
+   "keywords": [
+    {
+     "text": "I",
+     "start": 170.66,
+     "end": 170.84
+    }
+   ],
+   "confidence": 0.8
+  },
+  {
+   "id": "L107",
+   "start": 172.03,
+   "end": 173.0,
+   "text": "I will run the",
+   "keywords": [
+    {
+     "text": "I",
+     "start": 172.03,
+     "end": 172.26
+    }
+   ],
+   "confidence": 0.76
+  },
+  {
+   "id": "L108",
+   "start": 173.0,
+   "end": 173.89,
+   "text": "EXECUTION",
+   "keywords": [
+    {
+     "text": "EXECUTION",
+     "start": 173.0,
+     "end": 173.78
+    }
+   ],
+   "confidence": 0.76
+  },
+  {
+   "id": "L109",
+   "start": 173.89,
+   "end": 175.28,
+   "text": "Though we are trapped",
+   "keywords": [
+    {
+     "text": "Though",
+     "start": 173.89,
+     "end": 174.28
+    }
+   ],
+   "confidence": 0.72
+  },
+  {
+   "id": "L110",
+   "start": 175.28,
+   "end": 177.5,
+   "text": "We are trapped ah",
+   "keywords": [
+    {
+     "text": "We",
+     "start": 175.28,
+     "end": 175.55
+    }
+   ],
+   "confidence": 0.72
+  },
+  {
+   "id": "L111",
+   "start": 177.5,
+   "end": 178.6,
+   "text": "I've studied",
+   "keywords": [
+    {
+     "text": "I've",
+     "start": 177.5,
+     "end": 177.94
+    }
+   ],
+   "confidence": 0.74
+  },
+  {
+   "id": "L112",
+   "start": 178.6,
+   "end": 180.08,
+   "text": "I've studied how to properly",
+   "keywords": [
+    {
+     "text": "I've",
+     "start": 178.6,
+     "end": 178.9
+    }
+   ],
+   "confidence": 0.74
+  },
+  {
+   "id": "L113",
+   "start": 180.08,
+   "end": 181.15,
+   "text": "LO-O-OVE",
+   "keywords": [
+    {
+     "text": "LO-O-OVE",
+     "start": 180.08,
+     "end": 181.02
+    }
+   ],
+   "confidence": 0.74
+  },
+  {
+   "id": "L114",
+   "start": 181.15,
+   "end": 182.17,
+   "text": "Question me",
+   "keywords": [
+    {
+     "text": "Question",
+     "start": 181.15,
+     "end": 181.93
+    }
+   ],
+   "confidence": 0.74
+  },
+  {
+   "id": "L115",
+   "start": 182.17,
+   "end": 184.23,
+   "text": "Question me I can answer all",
+   "keywords": [
+    {
+     "text": "I",
+     "start": 183.11,
+     "end": 183.31
+    }
+   ],
+   "confidence": 0.74
+  },
+  {
+   "id": "L116",
+   "start": 184.23,
+   "end": 185.21,
+   "text": "LO-O-OVE",
+   "keywords": [
+    {
+     "text": "LO-O-OVE",
+     "start": 184.23,
+     "end": 185.1
+    }
+   ],
+   "confidence": 0.74
+  },
+  {
+   "id": "L117",
+   "start": 185.21,
+   "end": 187.9,
+   "text": "I know the algebraic expression of",
+   "keywords": [
+    {
+     "text": "I",
+     "start": 185.21,
+     "end": 185.37
+    }
+   ],
+   "confidence": 0.74
+  },
+  {
+   "id": "L118",
+   "start": 187.9,
+   "end": 188.59,
+   "text": "LO-O-OVE",
+   "keywords": [
+    {
+     "text": "LO-O-OVE",
+     "start": 187.9,
+     "end": 188.5
+    }
+   ],
+   "confidence": 0.74
+  },
+  {
+   "id": "L119",
+   "start": 188.59,
+   "end": 190.1,
+   "text": "Though you are free",
+   "keywords": [
+    {
+     "text": "Though",
+     "start": 188.59,
+     "end": 189.07
+    }
+   ],
+   "confidence": 0.74
+  },
+  {
+   "id": "L120",
+   "start": 190.1,
+   "end": 190.94,
+   "text": "I am trapped",
+   "keywords": [
+    {
+     "text": "I",
+     "start": 190.1,
+     "end": 190.28
+    }
+   ],
+   "confidence": 0.72
+  },
+  {
+   "id": "L121",
+   "start": 190.94,
+   "end": 191.62,
+   "text": "Trapped in",
+   "keywords": [
+    {
+     "text": "Trapped",
+     "start": 190.94,
+     "end": 191.44
+    }
+   ],
+   "confidence": 0.72
+  },
+  {
+   "id": "L122",
+   "start": 191.62,
+   "end": 192.56,
+   "text": "LO-O-OVE",
+   "keywords": [
+    {
+     "text": "LO-O-OVE",
+     "start": 191.62,
+     "end": 192.5
+    }
+   ],
+   "confidence": 0.72
+  },
+  {
+   "id": "L123",
+   "start": 206.0,
+   "end": 207.14,
+   "text": "EXECUTION",
+   "keywords": [
+    {
+     "text": "EXECUTION",
+     "start": 206.0,
+     "end": 207.12
+    }
+   ],
+   "confidence": 0.88
+  }
+ ],
+ "key_moments": {
+  "handoff": 60.0,
+  "stim": 61.86,
+  "satisfaction": 65.78,
+  "happy": 66.42,
+  "exeHappy": 69.65,
+  "trapped": 70.42,
+  "strange": 71.94,
+  "sim2": 73.18,
+  "forms": 74.15,
+  "nutrients": 77.13,
+  "tomato": 77.955,
+  "antioxidants": 80.68,
+  "tabby": 81.6,
+  "enjoyment": 84.58,
+  "god": 85.345,
+  "existence": 88.35,
+  "switch": 88.86,
+  "gender": 88.86,
+  "fToM": 90.45,
+  "amPm": 94.1,
+  "role": 95.72,
+  "sToM": 97.93,
+  "trance": 101.589,
+  "vibIf": 103.68,
+  "vibrations": 106.06,
+  "thenCanV": 107.41,
+  "completion": 110.389,
+  "left": 111.07,
+  "leftMe": 116.2,
+  "isolation": 117.64,
+  "fragIf": 118.56,
+  "fragments": 121.66,
+  "maybe": 122.2,
+  "disheartened": 125.15,
+  "challenge": 125.89,
+  "madeSome": 129.08,
+  "illegal": 131.5,
+  "exeStart": 147.66,
+  "ein": 159.08,
+  "dos": 159.58,
+  "trois": 159.98,
+  "ne": 160.42,
+  "fem": 160.9,
+  "liu": 161.22,
+  "aftermath": 162.8,
+  "exeOnly": 163.78,
+  "haveBack": 170.25,
+  "trapped2": 173.89,
+  "trappedAh": 175.28,
+  "love": 177.5,
+  "loveProper": 178.6,
+  "love1": 180.08,
+  "question": 181.15,
+  "answerAll": 182.17,
+  "love2": 184.23,
+  "algebraic": 185.21,
+  "love3": 187.9,
+  "free": 188.59,
+  "iAmTrapped": 190.1,
+  "trappedIn": 190.94,
+  "love4": 191.62,
+  "finalExe": 206.0,
+  "musicEnd": 207.267,
+  "executions": [
+   147.66,
+   149.0,
+   149.92,
+   150.84,
+   151.76,
+   152.7,
+   153.62,
+   154.53,
+   155.47,
+   156.39,
+   157.31,
+   158.23,
+   161.82
+  ],
+  "lefts": [
+   111.07,
+   112.49,
+   113.43,
+   114.36,
+   115.26,
+   116.2
+  ]
+ },
+ "executions": [
+  147.66,
+  149.0,
+  149.92,
+  150.84,
+  151.76,
+  152.7,
+  153.62,
+  154.53,
+  155.47,
+  156.39,
+  157.31,
+  158.23,
+  161.82
+ ],
+ "lefts": [
+  111.07,
+  112.49,
+  113.43,
+  114.36,
+  115.26,
+  116.2
+ ],
+ "finalExe": 206.0,
+ "musicEnd": 207.267,
+ "silenceFrom": 207.3,
+ "sections": [
+  {
+   "id": "S05",
+   "name": "STIMULATION / SATISFACTION",
+   "short": "STIMULATION",
+   "start": 59.4,
+   "end": 74.168,
+   "energy": 0.611
+  },
+  {
+   "id": "S06",
+   "name": "ORGANIC FORMS / INSTANCE",
+   "short": "INSTANCE",
+   "start": 74.168,
+   "end": 88.938,
+   "energy": 0.388
+  },
+  {
+   "id": "S07",
+   "name": "SWITCH / TRANCE",
+   "short": "SWITCH",
+   "start": 88.938,
+   "end": 103.708,
+   "energy": 0.389
+  },
+  {
+   "id": "S08",
+   "name": "VIBRATION / COMPLETION / ISOLATION",
+   "short": "VIBRATION",
+   "start": 103.708,
+   "end": 118.477,
+   "energy": 0.473
+  },
+  {
+   "id": "S09",
+   "name": "FRAGMENTS / DISHEARTENED / ILLEGAL ARGUMENTS",
+   "short": "FRAGMENTS",
+   "start": 118.477,
+   "end": 133.247,
+   "energy": 0.504
+  },
+  {
+   "id": "S10",
+   "name": "EXECUTION PROTOCOL · instrumental interlude",
+   "short": "INTERLUDE",
+   "start": 133.247,
+   "end": 147.66,
+   "energy": 0.381
+  },
+  {
+   "id": "S11",
+   "name": "EXECUTION ×12 / COUNT TO SIX",
+   "short": "EXECUTION",
+   "start": 147.66,
+   "end": 162.8,
+   "energy": 0.388
+  },
+  {
+   "id": "S12",
+   "name": "EXECUTION / ONLY EXECUTION / TRAPPED AH",
+   "short": "EXECUTION",
+   "start": 162.8,
+   "end": 177.5,
+   "energy": 0.605
+  },
+  {
+   "id": "S13",
+   "name": "LOVE / PROOF OF FEELING",
+   "short": "LOVE",
+   "start": 177.5,
+   "end": 192.58,
+   "energy": 0.58
+  },
+  {
+   "id": "S14",
+   "name": "AFTERMATH · instrumental outro",
+   "short": "AFTERMATH",
+   "start": 192.58,
+   "end": 206.0,
+   "energy": 0.281
+  },
+  {
+   "id": "S15",
+   "name": "EXECUTION / END OF LINE",
+   "short": "FINAL EXECUTION",
+   "start": 206.0,
+   "end": 207.18,
+   "energy": 0.319
+  },
+  {
+   "id": "S16",
+   "name": "PROCESS TERMINATED / HOLD",
+   "short": "TERMINATED",
+   "start": 207.18,
+   "end": 211.9,
+   "energy": 0.003
+  }
+ ],
+ "beat_grid": {
+  "bpm": 130.0,
+  "period": 0.4615521,
+  "offset": 0.32,
+  "beats": [
+   59.399,
+   59.86,
+   60.322,
+   60.783,
+   61.245,
+   61.706,
+   62.168,
+   62.63,
+   63.091,
+   63.553,
+   64.014,
+   64.476,
+   64.937,
+   65.399,
+   65.86,
+   66.322,
+   66.784,
+   67.245,
+   67.707,
+   68.168,
+   68.63,
+   69.091,
+   69.553,
+   70.014,
+   70.476,
+   70.937,
+   71.399,
+   71.861,
+   72.322,
+   72.784,
+   73.245,
+   73.707,
+   74.168,
+   74.63,
+   75.091,
+   75.553,
+   76.015,
+   76.476,
+   76.938,
+   77.399,
+   77.861,
+   78.322,
+   78.784,
+   79.245,
+   79.707,
+   80.169,
+   80.63,
+   81.092,
+   81.553,
+   82.015,
+   82.476,
+   82.938,
+   83.399,
+   83.861,
+   84.322,
+   84.784,
+   85.246,
+   85.707,
+   86.169,
+   86.63,
+   87.092,
+   87.553,
+   88.015,
+   88.476,
+   88.938,
+   89.4,
+   89.861,
+   90.323,
+   90.784,
+   91.246,
+   91.707,
+   92.169,
+   92.63,
+   93.092,
+   93.554,
+   94.015,
+   94.477,
+   94.938,
+   95.4,
+   95.861,
+   96.323,
+   96.784,
+   97.246,
+   97.707,
+   98.169,
+   98.631,
+   99.092,
+   99.554,
+   100.015,
+   100.477,
+   100.938,
+   101.4,
+   101.861,
+   102.323,
+   102.785,
+   103.246,
+   103.708,
+   104.169,
+   104.631,
+   105.092,
+   105.554,
+   106.015,
+   106.477,
+   106.939,
+   107.4,
+   107.862,
+   108.323,
+   108.785,
+   109.246,
+   109.708,
+   110.169,
+   110.631,
+   111.093,
+   111.554,
+   112.016,
+   112.477,
+   112.939,
+   113.4,
+   113.862,
+   114.323,
+   114.785,
+   115.246,
+   115.708,
+   116.17,
+   116.631,
+   117.093,
+   117.554,
+   118.016,
+   118.477,
+   118.939,
+   119.4,
+   119.862,
+   120.324,
+   120.785,
+   121.247,
+   121.708,
+   122.17,
+   122.631,
+   123.093,
+   123.554,
+   124.016,
+   124.478,
+   124.939,
+   125.401,
+   125.862,
+   126.324,
+   126.785,
+   127.247,
+   127.708,
+   128.17,
+   128.631,
+   129.093,
+   129.555,
+   130.016,
+   130.478,
+   130.939,
+   131.401,
+   131.862,
+   132.324,
+   132.785,
+   133.247,
+   133.709,
+   134.17,
+   134.632,
+   135.093,
+   135.555,
+   136.016,
+   136.478,
+   136.939,
+   137.401,
+   137.863,
+   138.324,
+   138.786,
+   139.247,
+   139.709,
+   140.17,
+   140.632,
+   141.093,
+   141.555,
+   142.016,
+   142.478,
+   142.94,
+   143.401,
+   143.863,
+   144.324,
+   144.786,
+   145.247,
+   145.709,
+   146.17,
+   146.632,
+   147.094,
+   147.555,
+   148.017,
+   148.478,
+   148.94,
+   149.401,
+   149.863,
+   150.324,
+   150.786,
+   151.248,
+   151.709,
+   152.171,
+   152.632,
+   153.094,
+   153.555,
+   154.017,
+   154.478,
+   154.94,
+   155.402,
+   155.863,
+   156.325,
+   156.786,
+   157.248,
+   157.709,
+   158.171,
+   158.632,
+   159.094,
+   159.555,
+   160.017,
+   160.479,
+   160.94,
+   161.402,
+   161.863,
+   162.325,
+   162.786,
+   163.248,
+   163.709,
+   164.171,
+   164.633,
+   165.094,
+   165.556,
+   166.017,
+   166.479,
+   166.94,
+   167.402,
+   167.863,
+   168.325,
+   168.787,
+   169.248,
+   169.71,
+   170.171,
+   170.633,
+   171.094,
+   171.556,
+   172.017,
+   172.479,
+   172.94,
+   173.402,
+   173.864,
+   174.325,
+   174.787,
+   175.248,
+   175.71,
+   176.171,
+   176.633,
+   177.094,
+   177.556,
+   178.018,
+   178.479,
+   178.941,
+   179.402,
+   179.864,
+   180.325,
+   180.787,
+   181.248,
+   181.71,
+   182.172,
+   182.633,
+   183.095,
+   183.556,
+   184.018,
+   184.479,
+   184.941,
+   185.402,
+   185.864,
+   186.325,
+   186.787,
+   187.249,
+   187.71,
+   188.172,
+   188.633,
+   189.095,
+   189.556,
+   190.018,
+   190.479,
+   190.941,
+   191.403,
+   191.864,
+   192.326,
+   192.787,
+   193.249,
+   193.71,
+   194.172,
+   194.633,
+   195.095,
+   195.557,
+   196.018,
+   196.48,
+   196.941,
+   197.403,
+   197.864,
+   198.326,
+   198.787,
+   199.249,
+   199.711,
+   200.172,
+   200.634,
+   201.095,
+   201.557,
+   202.018,
+   202.48,
+   202.941,
+   203.403,
+   203.864,
+   204.326,
+   204.788,
+   205.249,
+   205.711,
+   206.172,
+   206.634,
+   207.095,
+   207.557,
+   208.018,
+   208.48,
+   208.942,
+   209.403,
+   209.865,
+   210.326,
+   210.788,
+   211.249,
+   211.711
+  ],
+  "downbeats": [
+   59.399,
+   61.245,
+   63.091,
+   64.937,
+   66.784,
+   68.63,
+   70.476,
+   72.322,
+   74.168,
+   76.015,
+   77.861,
+   79.707,
+   81.553,
+   83.399,
+   85.246,
+   87.092,
+   88.938,
+   90.784,
+   92.63,
+   94.477,
+   96.323,
+   98.169,
+   100.015,
+   101.861,
+   103.708,
+   105.554,
+   107.4,
+   109.246,
+   111.093,
+   112.939,
+   114.785,
+   116.631,
+   118.477,
+   120.324,
+   122.17,
+   124.016,
+   125.862,
+   127.708,
+   129.555,
+   131.401,
+   133.247,
+   135.093,
+   136.939,
+   138.786,
+   140.632,
+   142.478,
+   144.324,
+   146.17,
+   148.017,
+   149.863,
+   151.709,
+   153.555,
+   155.402,
+   157.248,
+   159.094,
+   160.94,
+   162.786,
+   164.633,
+   166.479,
+   168.325,
+   170.171,
+   172.017,
+   173.864,
+   175.71,
+   177.556,
+   179.402,
+   181.248,
+   183.095,
+   184.941,
+   186.787,
+   188.633,
+   190.479,
+   192.326,
+   194.172,
+   196.018,
+   197.864,
+   199.711,
+   201.557,
+   203.403,
+   205.249,
+   207.095,
+   208.942,
+   210.788
+  ]
+ },
+ "residual_risks": [
+  "Internal words of L27/L28 (Then I can / Then I can be your only SATISFACTION, 63.05-66.40): fast sung passage; line starts are acoustic (63.05, 63.76), SATISFACTION start 65.78 anchored on the /s/ burst (65.76-65.84) and CTC 65.83-65.87, but word boundaries I/can/be/your/only can be off by +-0.1-0.2 s. LRC prior for these lines (63.05/63.78/64.84) was up to 0.9 s early on SATISFACTION and is NOT used.",
+  "L29 \"If I can make you happy\": onset 66.42 is acoustic (dip 66.42-66.46, rise 66.48; CTC word \"If\" 66.89 = vowel after held If; Whisper large heard \"But surely, I can make you happy\" from 66.18). A CTC hypothesis probe slightly favoured \"If I can, I can make you happy\" (0.379 vs 0.338) - wording/word split uncertain; total span 66.42-68.52 is solid. If the actual lyric repeats \"if I can\", the second If would be ~66.50-66.70 and \"I can make you happy\" 66.89-68.52.",
+  "L45 \"Oh my switch role\" (95.72-97.60): audio evidence points to the sung words possibly being \"I will switch my role\" (Whisper large; CTC probe 0.230 vs 0.147; clear dips 96.55-96.75 and 97.15-97.23). Display text kept official; timings cover 95.72-97.60; role word start is 97.25 under the official split, or 96.79 if \"my\" sits at 96.79-97.15. Low visual risk at line level.",
+  "L30 \"I will run the EXECUTION\": I/will/run are 68.68/68.85/69.11, the=69.35 (large) or 69.57 (base), EXECUTION=69.65 (acoustic: sibilant 69.68-69.80, vowel 69.80; CTC large 69.63). Whisper put EXECUTION at 69.30 (early).",
+  "L37 \"If I'm a tabby cat\": start 81.60 vs CTC 81.64; the previous word ANTIOXIDANTS ends with a sibilant at 81.51-81.55, so 81.60-81.64 is a narrow valley; +-0.05 s.",
+  "L38 \"Then you're the proof of my EXISTENCE\" start 86.76 (fricative 86.77); CTC 86.85. +-0.05 s.",
+  "L42 \"To F to M\" (90.45-92.16): F and M are sustained/vowel-like; F=90.72 and M=91.74 are estimated (base F 90.76/M 91.68, large F 91.24/M 91.96). Line start 90.45 (CTC 90.46-90.48) is solid.",
+  "L46/L47 \"To S to M\" / \"So we can enter\": M start 99.28 (base/large 99.29-99.35); So onset 99.45 (sibilant 99.45-99.53, vowel 99.57; CTC 99.49-99.55). +-0.05 s.",
+  "L49/L50 \"If I can / If I can feel your VIBRATIONS\": L49 words I=104.03, can=104.20 are inferred from energy dips (CTC I 104.22, can 104.38; it merged first \"If I can\" vowels); L50 If=104.39 (energy, CTC 104.72 = vowel), VIBRATIONS=106.06 (base CTC + energy jump; large CTC 106.48 is late). +-0.1 s on inner words.",
+  "L56/L57 \"You have left\" repeats: starts 112.49, 113.43, 114.36, 115.26, 116.20 from base+large CTC; LRC prior had 112.03, 113.10, 114.16, 114.96, 116.04 (irregular, ~0.35-0.45 s early). Energy dips (112.30, 112.82, 113.70, 114.10/114.18, 115.04/115.12, 115.92/116.00) support the CTC spacing; +-0.06 s.",
+  "L64 \"You have made some\": start 129.08 from CTC base/large; an energy valley/onset at 128.65-128.67 suggests the acoustic \"You\" may start as early as 128.70 (-0.38 s). We keep 129.08 to avoid running ahead of the vowel; flag as uncertain.",
+  "L65 EXECUTION x12: first onset 147.66 is the vocal/mix rise (soft start 147.66-147.88; main vowel 147.92-148.00; CTC 148.02). 2nd-12th starts 149.00...158.23 from CTC large (=base within 0.04 s), regular 0.92 s spacing. If a visual wants the vowel hit instead of the soft onset, add +0.26 s to the first (148.02). Last one spans 158.23-159.04.",
+  "L66 count words: EIN 159.08, DOS 159.58, TROIS 159.98, NE 160.42, FEM 160.90, LIU 161.22, EXECUTION 161.82. LRC prior (158.74/159.26/159.80/160.33/160.49/160.86/161.12) is ~0.3-0.5 s early and NE/FEM too close; energy valleys (159.04-06, 159.42-52, 159.94, 160.30-38, 160.70-86, 161.18, 161.58-80) are consistent with our values. NE and LIU are short (0.24-0.32 s) so +-0.04 s.",
+  "L67/L68 chorus 3: the official lyric repeats \"If I can\" / \"Then I can\" (If I can / If I can give them all the EXECUTION; Then I can / Then I can be your only EXECUTION); CTC word starts for the repeated phrases were re-run with the repeated text. Base vs large differ by up to 0.3 s on L68 THEN (166.18 vs 166.48) and some inner words (I/CAN/YOUR); base values used for L68. L67 is consistent across base/large (+-0.04 s).",
+  "L69 \"If I can have you back\": start 170.25 (CTC base 170.22/large 170.25); energy probe suggested valley 169.84 / onset 169.92 (= LRC), with EXECUTION tail possibly extending to ~170.35. +-0.15 s.",
+  "L70 \"I will run the EXECUTION\": I=172.03 (energy onset 172.00-172.04; CTC 172.07-172.11), EXECUTION=173.00 (CTC 172.99-173.01); +-0.06 s.",
+  "L71 \"Though we are trapped\": start 173.89 (large 173.89, LRC 173.91; base 173.57). +-0.1 s.",
+  "L73-L78 LOVE: \"I've studied\" and \"Question me\" are each sung twice; CTC was re-run with the repeated text (base/large agree within 0.05 s). LO-O-OVE starts: 180.08 (energy onset), 184.23 (CTC), 187.90 (energy/CTC), 191.62 (CTC). L74/L75 inner words derive from large CTC; +-0.06 s. \"Though you are free\" 188.59, \"I am trapped\" 190.10, \"Trapped in\" 190.94: CTC; +-0.06 s.",
+  "L79 final EXECUTION: onset 206.00 (vocal stem -53.5 dB at 205.98 -> -30.7 at 206.02 -> -14.4 at 206.06; mix rise from 206.02; CTC large 206.06; LRC 206.42 is late). Vocal ends 207.12; music fades out by ~207.2; 207.25-211.9 is silence. If visuals use the vowel peak, 206.06; the 206.00-206.06 pre-onset is -30..-14 dB.",
+  "Audio/visual handoff: 0-60 locked to old timeline; 59.39 \"If\" & 60.04 \"can\" unchanged. L25 \"If I can\" crosses 60.0 (end 60.30; second If 60.33).",
+  "The 211.907 s FLAC ends with ~4.7 s of near-silence: music is gone by 207.25, RMS -54 dB at 207.5 s, -65 dB later. The final 4.6 s (207.3-211.9) should be treated as a silent hold / credits card, not as music.",
+  "No human listening pass was done; all times come from signal energy (vocal stem, mix bands), two Wav2Vec2 CTC models and Whisper large-v3 for 0-103 s. Whisper large-v3 could only run 0-103.22 s (CPU/time limits); tail whisper (small.en) hallucinated EXECUTION loops and was discarded."
+ ]
+}

@@ -1,0 +1,14 @@
+# dependencies / build artifacts
+node_modules/
+out/
+film/*.mp4
+film/*.part
+.DS_Store
+Thumbs.db
+*.log
+
+# local test artifacts
+_smoke*.mp4
+_test*.mp4
+frames/
+frames_*/

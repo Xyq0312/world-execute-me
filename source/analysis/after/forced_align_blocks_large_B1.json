@@ -1,0 +1,324 @@
+{
+ "model": "C:\\Users\\Administrator\\Desktop\\项目\\worldExecute（me）\\work\\analysis\\after\\models\\wav2vec2-large-960h-lv60-self",
+ "audio": "C:\\Users\\Administrator\\Desktop\\项目\\worldExecute（me）\\work\\analysis\\after\\vocals_full16k.wav",
+ "blocks": [
+  {
+   "id": "B1",
+   "window": [
+    60.28,
+    74.12
+   ],
+   "text": "IF I CAN GIVE YOU ALL THE STIMULATIONS THEN I CAN THEN I CAN BE YOUR ONLY SATISFACTION IF I CAN MAKE YOU HAPPY I WILL RUN THE EXECUTION THOUGH WE ARE TRAPPED IN THIS STRANGE STRANGE SIMULATION",
+   "label": null,
+   "meta": {
+    "frames": 691,
+    "frame_sec": 0.02003
+   },
+   "words": [],
+   "lines": [
+    {
+     "line_id": "L26",
+     "words": [
+      {
+       "text": "IF",
+       "start": 60.4,
+       "end": 60.56,
+       "conf": 0.317,
+       "line_id": "L26"
+      },
+      {
+       "text": "I",
+       "start": 60.841,
+       "end": 60.861,
+       "conf": 0.713,
+       "line_id": "L26"
+      },
+      {
+       "text": "CAN",
+       "start": 60.981,
+       "end": 61.141,
+       "conf": 0.756,
+       "line_id": "L26"
+      },
+      {
+       "text": "GIVE",
+       "start": 61.241,
+       "end": 61.442,
+       "conf": 0.419,
+       "line_id": "L26"
+      },
+      {
+       "text": "YOU",
+       "start": 61.502,
+       "end": 61.602,
+       "conf": 0.441,
+       "line_id": "L26"
+      },
+      {
+       "text": "ALL",
+       "start": 61.762,
+       "end": 61.862,
+       "conf": 0.067,
+       "line_id": "L26"
+      },
+      {
+       "text": "THE",
+       "start": 61.902,
+       "end": 61.982,
+       "conf": 0.084,
+       "line_id": "L26"
+      },
+      {
+       "text": "STIMULATIONS",
+       "start": 62.143,
+       "end": 63.064,
+       "conf": 0.247,
+       "line_id": "L26"
+      }
+     ]
+    },
+    {
+     "line_id": "L27",
+     "words": [
+      {
+       "text": "THEN",
+       "start": 63.164,
+       "end": 63.405,
+       "conf": 0.146,
+       "line_id": "L27"
+      },
+      {
+       "text": "I",
+       "start": 63.625,
+       "end": 63.645,
+       "conf": 0.089,
+       "line_id": "L27"
+      },
+      {
+       "text": "CAN",
+       "start": 63.745,
+       "end": 63.925,
+       "conf": 0.405,
+       "line_id": "L27"
+      }
+     ]
+    },
+    {
+     "line_id": "L28",
+     "words": [
+      {
+       "text": "THEN",
+       "start": 64.025,
+       "end": 64.366,
+       "conf": 0.159,
+       "line_id": "L28"
+      },
+      {
+       "text": "I",
+       "start": 64.566,
+       "end": 64.586,
+       "conf": 0.038,
+       "line_id": "L28"
+      },
+      {
+       "text": "CAN",
+       "start": 64.726,
+       "end": 64.847,
+       "conf": 0.416,
+       "line_id": "L28"
+      },
+      {
+       "text": "BE",
+       "start": 64.967,
+       "end": 65.067,
+       "conf": 0.456,
+       "line_id": "L28"
+      },
+      {
+       "text": "YOUR",
+       "start": 65.167,
+       "end": 65.327,
+       "conf": 0.214,
+       "line_id": "L28"
+      },
+      {
+       "text": "ONLY",
+       "start": 65.508,
+       "end": 65.728,
+       "conf": 0.217,
+       "line_id": "L28"
+      },
+      {
+       "text": "SATISFACTION",
+       "start": 65.868,
+       "end": 66.649,
+       "conf": 0.993,
+       "line_id": "L28"
+      }
+     ]
+    },
+    {
+     "line_id": "L29",
+     "words": [
+      {
+       "text": "IF",
+       "start": 66.89,
+       "end": 67.01,
+       "conf": 0.287,
+       "line_id": "L29"
+      },
+      {
+       "text": "I",
+       "start": 67.29,
+       "end": 67.31,
+       "conf": 0.098,
+       "line_id": "L29"
+      },
+      {
+       "text": "CAN",
+       "start": 67.43,
+       "end": 67.591,
+       "conf": 0.213,
+       "line_id": "L29"
+      },
+      {
+       "text": "MAKE",
+       "start": 67.711,
+       "end": 67.911,
+       "conf": 0.004,
+       "line_id": "L29"
+      },
+      {
+       "text": "YOU",
+       "start": 67.971,
+       "end": 68.051,
+       "conf": 0.525,
+       "line_id": "L29"
+      },
+      {
+       "text": "HAPPY",
+       "start": 68.151,
+       "end": 68.492,
+       "conf": 0.858,
+       "line_id": "L29"
+      }
+     ]
+    },
+    {
+     "line_id": "L30",
+     "words": [
+      {
+       "text": "I",
+       "start": 68.692,
+       "end": 68.712,
+       "conf": 0.01,
+       "line_id": "L30"
+      },
+      {
+       "text": "WILL",
+       "start": 68.852,
+       "end": 69.073,
+       "conf": 0.018,
+       "line_id": "L30"
+      },
+      {
+       "text": "RUN",
+       "start": 69.113,
+       "end": 69.253,
+       "conf": 0.336,
+       "line_id": "L30"
+      },
+      {
+       "text": "THE",
+       "start": 69.353,
+       "end": 69.433,
+       "conf": 0.018,
+       "line_id": "L30"
+      },
+      {
+       "text": "EXECUTION",
+       "start": 69.634,
+       "end": 70.355,
+       "conf": 0.524,
+       "line_id": "L30"
+      }
+     ]
+    },
+    {
+     "line_id": "L31",
+     "words": [
+      {
+       "text": "THOUGH",
+       "start": 70.535,
+       "end": 70.915,
+       "conf": 0.058,
+       "line_id": "L31"
+      },
+      {
+       "text": "WE",
+       "start": 70.955,
+       "end": 71.056,
+       "conf": 0.006,
+       "line_id": "L31"
+      },
+      {
+       "text": "ARE",
+       "start": 71.216,
+       "end": 71.336,
+       "conf": 0.307,
+       "line_id": "L31"
+      },
+      {
+       "text": "TRAPPED",
+       "start": 71.376,
+       "end": 71.857,
+       "conf": 0.198,
+       "line_id": "L31"
+      }
+     ]
+    },
+    {
+     "line_id": "L32",
+     "words": [
+      {
+       "text": "IN",
+       "start": 71.937,
+       "end": 72.017,
+       "conf": 0.554,
+       "line_id": "L32"
+      },
+      {
+       "text": "THIS",
+       "start": 72.097,
+       "end": 72.297,
+       "conf": 0.274,
+       "line_id": "L32"
+      },
+      {
+       "text": "STRANGE",
+       "start": 72.317,
+       "end": 72.678,
+       "conf": 0.398,
+       "line_id": "L32"
+      },
+      {
+       "text": "STRANGE",
+       "start": 72.778,
+       "end": 73.119,
+       "conf": 0.118,
+       "line_id": "L32"
+      },
+      {
+       "text": "SIMULATION",
+       "start": 73.239,
+       "end": 74.06,
+       "conf": 0.076,
+       "line_id": "L32"
+      }
+     ]
+    }
+   ],
+   "mean_conf": 0.291
+  }
+ ]
+}

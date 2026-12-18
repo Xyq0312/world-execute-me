@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>world.execute(me); — volumetric rebuild (v10, 0–213.4 s)</title>
+<style>
+  @font-face { font-family: 'Instrument Serif'; src: url('fonts/InstrumentSerif-Regular.ttf') format('truetype'); font-weight: 400; font-style: normal; font-display: block; }
+  @font-face { font-family: 'Instrument Serif'; src: url('fonts/InstrumentSerif-Italic.ttf') format('truetype'); font-weight: 400; font-style: italic; font-display: block; }
+  @font-face { font-family: 'Bodoni Moda'; src: url('fonts/BodoniModa.ttf') format('truetype'); font-weight: 400 900; font-style: normal; font-display: block; }
+  @font-face { font-family: 'Bodoni Moda'; src: url('fonts/BodoniModa-Italic.ttf') format('truetype'); font-weight: 400 900; font-style: italic; font-display: block; }
+  @font-face { font-family: 'Inter'; src: url('fonts/Inter-Light.ttf') format('truetype'); font-weight: 300; font-style: normal; font-display: block; }
+  @font-face { font-family: 'Inter'; src: url('fonts/Inter-Regular.ttf') format('truetype'); font-weight: 400; font-style: normal; font-display: block; }
+  @font-face { font-family: 'Inter'; src: url('fonts/Inter-Medium.ttf') format('truetype'); font-weight: 500; font-style: normal; font-display: block; }
+  @font-face { font-family: 'Inter'; src: url('fonts/Inter-SemiBold.ttf') format('truetype'); font-weight: 600; font-style: normal; font-display: block; }
+  @font-face { font-family: 'IBM Plex Mono'; src: url('fonts/IBMPlexMono-Light.ttf') format('truetype'); font-weight: 300; font-style: normal; font-display: block; }
+  @font-face { font-family: 'IBM Plex Mono'; src: url('fonts/IBMPlexMono-Regular.ttf') format('truetype'); font-weight: 400; font-style: normal; font-display: block; }
+  @font-face { font-family: 'IBM Plex Mono'; src: url('fonts/IBMPlexMono-Medium.ttf') format('truetype'); font-weight: 500; font-style: normal; font-display: block; }
+  @font-face { font-family: 'IBM Plex Mono'; src: url('fonts/IBMPlexMono-SemiBold.ttf') format('truetype'); font-weight: 600; font-style: normal; font-display: block; }
+
+  html, body { margin: 0; padding: 0; background: #030605; overflow: hidden; }
+  #wrap { position: relative; width: 1920px; height: 1080px; overflow: hidden; background: #050A08; }
+  #src { position: absolute; left: 0; top: 0; width: 1920px; height: 1080px; opacity: 0; pointer-events: none; }
+  #out { position: absolute; left: 0; top: 0; width: 1920px; height: 1080px; display: block; }
+  body.preview { background: #000; display: flex; align-items: center; justify-content: center; min-height: 100vh; }
+  body.preview #wrap { transform-origin: center center; }
+  body.render #wrap { position: absolute; left: 0; top: 0; }
+  #hud { position: fixed; left: 24px; bottom: 20px; z-index: 10; display: none; font: 14px/1.4 'IBM Plex Mono', monospace; color: #9ee7b5; background: rgba(3,8,6,.86); padding: 10px 14px; border: 1px solid #1f4435; border-radius: 2px; }
+  body.preview #hud { display: block; }
+  #hud input[type=range] { width: 420px; vertical-align: middle; }
+  #hud .row { display: flex; gap: 12px; align-items: center; margin-top: 6px; }
+  #hud button { font: inherit; background: #0c1d17; color: #b9f5ca; border: 1px solid #2b5a45; padding: 4px 10px; cursor: pointer; }
+</style>
+</head>
+<body class="render">
+<div id="wrap">
+  <canvas id="src" width="1920" height="1080"></canvas>
+  <canvas id="out" width="1920" height="1080"></canvas>
+</div>
+<div id="hud">
+  <div><span id="tc">00:00.000</span> <span id="state">—</span> <span id="meta" style="opacity:.5"></span></div>
+  <div class="row"><button id="play">❚❚</button><input id="scrub" type="range" min="0" max="213.3667" step="0.03333" value="0"><button id="mute">audio off</button></div>
+</div>
+<script type="module" src="js/v2/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,15 @@
+* text=auto
+*.bat text eol=crlf
+*.sh text eol=lf
+*.command text eol=lf
+*.js text eol=lf
+*.mjs text eol=lf
+*.py text eol=lf
+*.json text eol=lf
+*.md text eol=lf
+*.ttf binary
+*.jpg binary
+*.jpeg binary
+*.png binary
+*.mp4 binary
+*.m4a binary

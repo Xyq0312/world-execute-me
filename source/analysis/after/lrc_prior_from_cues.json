@@ -1,0 +1,3941 @@
+{
+ "lines": [
+  {
+   "id": "L01",
+   "start": 0.18,
+   "end": 1.82,
+   "text": "Switch on the power line",
+   "words": [
+    {
+     "text": "Switch",
+     "start": 0.18,
+     "end": 0.59
+    },
+    {
+     "text": "on",
+     "start": 0.59,
+     "end": 0.78
+    },
+    {
+     "text": "the",
+     "start": 0.78,
+     "end": 1.1
+    },
+    {
+     "text": "power",
+     "start": 1.1,
+     "end": 1.48
+    },
+    {
+     "text": "line",
+     "start": 1.48,
+     "end": 1.82
+    }
+   ],
+   "keywords": [
+    {
+     "text": "Switch",
+     "start": 0.18,
+     "end": 0.59
+    }
+   ],
+   "confidence": 0.88
+  },
+  {
+   "id": "L02",
+   "start": 1.92,
+   "end": 3.88,
+   "text": "Remember to put on PROTECTION",
+   "words": [
+    {
+     "text": "Remember",
+     "start": 1.92,
+     "end": 2.6
+    },
+    {
+     "text": "to",
+     "start": 2.6,
+     "end": 2.84
+    },
+    {
+     "text": "put",
+     "start": 2.84,
+     "end": 3.08
+    },
+    {
+     "text": "on",
+     "start": 3.08,
+     "end": 3.33
+    },
+    {
+     "text": "PROTECTION",
+     "start": 3.33,
+     "end": 3.88
+    }
+   ],
+   "keywords": [
+    {
+     "text": "Remember",
+     "start": 1.92,
+     "end": 2.6
+    },
+    {
+     "text": "PROTECTION",
+     "start": 3.33,
+     "end": 3.88
+    }
+   ],
+   "confidence": 0.82
+  },
+  {
+   "id": "L03",
+   "start": 4.0,
+   "end": 5.27,
+   "text": "Lay down your pieces",
+   "words": [
+    {
+     "text": "Lay",
+     "start": 4.0,
+     "end": 4.45
+    },
+    {
+     "text": "down",
+     "start": 4.45,
+     "end": 4.76
+    },
+    {
+     "text": "your",
+     "start": 4.76,
+     "end": 4.93
+    },
+    {
+     "text": "pieces",
+     "start": 4.93,
+     "end": 5.27
+    }
+   ],
+   "keywords": [
+    {
+     "text": "Lay",
+     "start": 4.0,
+     "end": 4.45
+    }
+   ],
+   "confidence": 0.9
+  },
+  {
+   "id": "L04",
+   "start": 5.29,
+   "end": 7.36,
+   "text": "And let's begin OBJECT CREATION",
+   "words": [
+    {
+     "text": "And",
+     "start": 5.29,
+     "end": 5.64
+    },
+    {
+     "text": "let's",
+     "start": 5.64,
+     "end": 6.07
+    },
+    {
+     "text": "begin",
+     "start": 6.07,
+     "end": 6.6
+    },
+    {
+     "text": "OBJECT",
+     "start": 6.6,
+     "end": 6.95
+    },
+    {
+     "text": "CREATION",
+     "start": 6.95,
+     "end": 7.36
+    }
+   ],
+   "keywords": [
+    {
+     "text": "And",
+     "start": 5.29,
+     "end": 5.64
+    },
+    {
+     "text": "OBJECT CREATION",
+     "start": 6.6,
+     "end": 7.36
+    },
+    {
+     "text": "OBJECT",
+     "start": 6.6,
+     "end": 6.95
+    },
+    {
+     "text": "CREATION",
+     "start": 6.95,
+     "end": 7.36
+    }
+   ],
+   "confidence": 0.8
+  },
+  {
+   "id": "L05",
+   "start": 7.44,
+   "end": 9.91,
+   "text": "Fill in my data parameters",
+   "words": [
+    {
+     "text": "Fill",
+     "start": 7.44,
+     "end": 7.7
+    },
+    {
+     "text": "in",
+     "start": 7.7,
+     "end": 8.15
+    },
+    {
+     "text": "my",
+     "start": 8.15,
+     "end": 8.62
+    },
+    {
+     "text": "data",
+     "start": 8.62,
+     "end": 8.94
+    },
+    {
+     "text": "parameters",
+     "start": 8.94,
+     "end": 9.91
+    }
+   ],
+   "keywords": [
+    {
+     "text": "Fill",
+     "start": 7.44,
+     "end": 7.7
+    }
+   ],
+   "confidence": 0.68
+  },
+  {
+   "id": "L06",
+   "start": 10.25,
+   "end": 11.12,
+   "text": "INITIALIZATION",
+   "words": [
+    {
+     "text": "INITIALIZATION",
+     "start": 10.25,
+     "end": 11.12
+    }
+   ],
+   "keywords": [
+    {
+     "text": "INITIALIZATION",
+     "start": 10.25,
+     "end": 11.12
+    }
+   ],
+   "confidence": 0.82
+  },
+  {
+   "id": "L07",
+   "start": 11.28,
+   "end": 12.95,
+   "text": "Set up our new world",
+   "words": [
+    {
+     "text": "Set",
+     "start": 11.28,
+     "end": 11.59
+    },
+    {
+     "text": "up",
+     "start": 11.59,
+     "end": 11.8
+    },
+    {
+     "text": "our",
+     "start": 11.8,
+     "end": 12.15
+    },
+    {
+     "text": "new",
+     "start": 12.15,
+     "end": 12.32
+    },
+    {
+     "text": "world",
+     "start": 12.32,
+     "end": 12.95
+    }
+   ],
+   "keywords": [
+    {
+     "text": "Set",
+     "start": 11.28,
+     "end": 11.59
+    }
+   ],
+   "confidence": 0.62
+  },
+  {
+   "id": "L08",
+   "start": 12.97,
+   "end": 14.6,
+   "text": "And let's begin the SIMULATION",
+   "words": [
+    {
+     "text": "And",
+     "start": 12.97,
+     "end": 13.25
+    },
+    {
+     "text": "let's",
+     "start": 13.25,
+     "end": 13.46
+    },
+    {
+     "text": "begin",
+     "start": 13.46,
+     "end": 13.69
+    },
+    {
+     "text": "the",
+     "start": 13.69,
+     "end": 13.94
+    },
+    {
+     "text": "SIMULATION",
+     "start": 13.94,
+     "end": 14.6
+    }
+   ],
+   "keywords": [
+    {
+     "text": "And",
+     "start": 12.97,
+     "end": 13.25
+    },
+    {
+     "text": "SIMULATION",
+     "start": 13.94,
+     "end": 14.6
+    }
+   ],
+   "confidence": 0.8
+  },
+  {
+   "id": "L09",
+   "start": 29.88,
+   "end": 31.38,
+   "text": "If I'm a set of points",
+   "words": [
+    {
+     "text": "If",
+     "start": 29.88,
+     "end": 30.33
+    },
+    {
+     "text": "I'm",
+     "start": 30.33,
+     "end": 30.61
+    },
+    {
+     "text": "a",
+     "start": 30.61,
+     "end": 30.7
+    },
+    {
+     "text": "set",
+     "start": 30.7,
+     "end": 30.94
+    },
+    {
+     "text": "of",
+     "start": 30.94,
+     "end": 31.1
+    },
+    {
+     "text": "points",
+     "start": 31.1,
+     "end": 31.38
+    }
+   ],
+   "keywords": [
+    {
+     "text": "If",
+     "start": 29.88,
+     "end": 30.33
+    }
+   ],
+   "confidence": 0.78
+  },
+  {
+   "id": "L10",
+   "start": 31.44,
+   "end": 33.25,
+   "text": "Then I will give you my DIMENSION",
+   "words": [
+    {
+     "text": "Then",
+     "start": 31.44,
+     "end": 31.67
+    },
+    {
+     "text": "I",
+     "start": 31.67,
+     "end": 31.91
+    },
+    {
+     "text": "will",
+     "start": 31.91,
+     "end": 32.12
+    },
+    {
+     "text": "give",
+     "start": 32.12,
+     "end": 32.42
+    },
+    {
+     "text": "you",
+     "start": 32.42,
+     "end": 32.64
+    },
+    {
+     "text": "my",
+     "start": 32.64,
+     "end": 32.84
+    },
+    {
+     "text": "DIMENSION",
+     "start": 32.84,
+     "end": 33.25
+    }
+   ],
+   "keywords": [
+    {
+     "text": "Then",
+     "start": 31.44,
+     "end": 31.67
+    },
+    {
+     "text": "DIMENSION",
+     "start": 32.84,
+     "end": 33.25
+    }
+   ],
+   "confidence": 0.86
+  },
+  {
+   "id": "L11",
+   "start": 33.6,
+   "end": 34.92,
+   "text": "If I'm a circle",
+   "words": [
+    {
+     "text": "If",
+     "start": 33.6,
+     "end": 33.84
+    },
+    {
+     "text": "I'm",
+     "start": 33.84,
+     "end": 34.03
+    },
+    {
+     "text": "a",
+     "start": 34.03,
+     "end": 34.3
+    },
+    {
+     "text": "circle",
+     "start": 34.3,
+     "end": 34.92
+    }
+   ],
+   "keywords": [
+    {
+     "text": "If",
+     "start": 33.6,
+     "end": 33.84
+    }
+   ],
+   "confidence": 0.72
+  },
+  {
+   "id": "L12",
+   "start": 35.14,
+   "end": 37.25,
+   "text": "Then I will give you my CIRCUMFERENCE",
+   "words": [
+    {
+     "text": "Then",
+     "start": 35.14,
+     "end": 35.48
+    },
+    {
+     "text": "I",
+     "start": 35.48,
+     "end": 35.62
+    },
+    {
+     "text": "will",
+     "start": 35.62,
+     "end": 35.84
+    },
+    {
+     "text": "give",
+     "start": 35.84,
+     "end": 36.12
+    },
+    {
+     "text": "you",
+     "start": 36.12,
+     "end": 36.3
+    },
+    {
+     "text": "my",
+     "start": 36.3,
+     "end": 36.51
+    },
+    {
+     "text": "CIRCUMFERENCE",
+     "start": 36.51,
+     "end": 37.25
+    }
+   ],
+   "keywords": [
+    {
+     "text": "Then",
+     "start": 35.14,
+     "end": 35.48
+    },
+    {
+     "text": "CIRCUMFERENCE",
+     "start": 36.51,
+     "end": 37.25
+    }
+   ],
+   "confidence": 0.86
+  },
+  {
+   "id": "L13",
+   "start": 37.28,
+   "end": 38.72,
+   "text": "If I'm a sine wave",
+   "words": [
+    {
+     "text": "If",
+     "start": 37.28,
+     "end": 37.45
+    },
+    {
+     "text": "I'm",
+     "start": 37.45,
+     "end": 37.98
+    },
+    {
+     "text": "a",
+     "start": 37.98,
+     "end": 38.11
+    },
+    {
+     "text": "sine",
+     "start": 38.11,
+     "end": 38.54
+    },
+    {
+     "text": "wave",
+     "start": 38.54,
+     "end": 38.72
+    }
+   ],
+   "keywords": [
+    {
+     "text": "If",
+     "start": 37.28,
+     "end": 37.45
+    },
+    {
+     "text": "sine",
+     "start": 38.11,
+     "end": 38.54
+    }
+   ],
+   "confidence": 0.72
+  },
+  {
+   "id": "L14",
+   "start": 38.82,
+   "end": 40.86,
+   "text": "Then you can sit on all my TANGENTS",
+   "words": [
+    {
+     "text": "Then",
+     "start": 38.82,
+     "end": 39.06
+    },
+    {
+     "text": "you",
+     "start": 39.06,
+     "end": 39.29
+    },
+    {
+     "text": "can",
+     "start": 39.29,
+     "end": 39.51
+    },
+    {
+     "text": "sit",
+     "start": 39.51,
+     "end": 39.85
+    },
+    {
+     "text": "on",
+     "start": 39.85,
+     "end": 40.09
+    },
+    {
+     "text": "all",
+     "start": 40.09,
+     "end": 40.21
+    },
+    {
+     "text": "my",
+     "start": 40.21,
+     "end": 40.5
+    },
+    {
+     "text": "TANGENTS",
+     "start": 40.5,
+     "end": 40.86
+    }
+   ],
+   "keywords": [
+    {
+     "text": "Then",
+     "start": 38.82,
+     "end": 39.06
+    },
+    {
+     "text": "TANGENTS",
+     "start": 40.5,
+     "end": 40.86
+    }
+   ],
+   "confidence": 0.87
+  },
+  {
+   "id": "L15",
+   "start": 40.88,
+   "end": 42.44,
+   "text": "If I approach infinity",
+   "words": [
+    {
+     "text": "If",
+     "start": 40.88,
+     "end": 41.14
+    },
+    {
+     "text": "I",
+     "start": 41.14,
+     "end": 41.36
+    },
+    {
+     "text": "approach",
+     "start": 41.36,
+     "end": 41.66
+    },
+    {
+     "text": "infinity",
+     "start": 41.66,
+     "end": 42.44
+    }
+   ],
+   "keywords": [
+    {
+     "text": "If",
+     "start": 40.88,
+     "end": 41.14
+    },
+    {
+     "text": "infinity",
+     "start": 41.66,
+     "end": 42.44
+    }
+   ],
+   "confidence": 0.7
+  },
+  {
+   "id": "L16",
+   "start": 42.52,
+   "end": 44.25,
+   "text": "Then you can be my LIMITATIONS",
+   "words": [
+    {
+     "text": "Then",
+     "start": 42.52,
+     "end": 42.78
+    },
+    {
+     "text": "you",
+     "start": 42.78,
+     "end": 43.0
+    },
+    {
+     "text": "can",
+     "start": 43.0,
+     "end": 43.23
+    },
+    {
+     "text": "be",
+     "start": 43.23,
+     "end": 43.47
+    },
+    {
+     "text": "my",
+     "start": 43.47,
+     "end": 43.64
+    },
+    {
+     "text": "LIMITATIONS",
+     "start": 43.64,
+     "end": 44.25
+    }
+   ],
+   "keywords": [
+    {
+     "text": "Then",
+     "start": 42.52,
+     "end": 42.78
+    },
+    {
+     "text": "LIMITATIONS",
+     "start": 43.64,
+     "end": 44.25
+    }
+   ],
+   "confidence": 0.84
+  },
+  {
+   "id": "L17",
+   "start": 44.39,
+   "end": 45.98,
+   "text": "Switch my current",
+   "words": [
+    {
+     "text": "Switch",
+     "start": 44.39,
+     "end": 45.07
+    },
+    {
+     "text": "my",
+     "start": 45.07,
+     "end": 45.48
+    },
+    {
+     "text": "current",
+     "start": 45.48,
+     "end": 45.98
+    }
+   ],
+   "keywords": [
+    {
+     "text": "Switch my current",
+     "start": 44.39,
+     "end": 45.98
+    },
+    {
+     "text": "Switch",
+     "start": 44.39,
+     "end": 45.07
+    },
+    {
+     "text": "current",
+     "start": 45.48,
+     "end": 45.98
+    }
+   ],
+   "confidence": 0.86
+  },
+  {
+   "id": "L18",
+   "start": 46.2,
+   "end": 47.86,
+   "text": "To AC to DC",
+   "words": [
+    {
+     "text": "To",
+     "start": 46.2,
+     "end": 46.36
+    },
+    {
+     "text": "AC",
+     "start": 46.36,
+     "end": 47.1
+    },
+    {
+     "text": "to",
+     "start": 47.1,
+     "end": 47.38
+    },
+    {
+     "text": "DC",
+     "start": 47.38,
+     "end": 47.86
+    }
+   ],
+   "keywords": [
+    {
+     "text": "AC",
+     "start": 46.36,
+     "end": 47.1
+    },
+    {
+     "text": "DC",
+     "start": 47.38,
+     "end": 47.86
+    },
+    {
+     "text": "To",
+     "start": 46.2,
+     "end": 46.36
+    }
+   ],
+   "confidence": 0.74
+  },
+  {
+   "id": "L19",
+   "start": 47.87,
+   "end": 49.62,
+   "text": "And then blind my vision",
+   "words": [
+    {
+     "text": "And",
+     "start": 47.87,
+     "end": 48.06
+    },
+    {
+     "text": "then",
+     "start": 48.06,
+     "end": 48.32
+    },
+    {
+     "text": "blind",
+     "start": 48.32,
+     "end": 48.79
+    },
+    {
+     "text": "my",
+     "start": 48.79,
+     "end": 49.24
+    },
+    {
+     "text": "vision",
+     "start": 49.24,
+     "end": 49.62
+    }
+   ],
+   "keywords": [
+    {
+     "text": "And then blind my vision",
+     "start": 47.87,
+     "end": 49.62
+    },
+    {
+     "text": "blind",
+     "start": 48.32,
+     "end": 48.79
+    },
+    {
+     "text": "vision",
+     "start": 49.24,
+     "end": 49.62
+    }
+   ],
+   "confidence": 0.78
+  },
+  {
+   "id": "L20",
+   "start": 49.82,
+   "end": 51.52,
+   "text": "So dizzy so dizzy",
+   "words": [
+    {
+     "text": "So",
+     "start": 49.82,
+     "end": 50.15
+    },
+    {
+     "text": "dizzy",
+     "start": 50.15,
+     "end": 50.75
+    },
+    {
+     "text": "so",
+     "start": 50.75,
+     "end": 51.09
+    },
+    {
+     "text": "dizzy",
+     "start": 51.09,
+     "end": 51.52
+    }
+   ],
+   "keywords": [
+    {
+     "text": "So dizzy (1)",
+     "start": 49.82,
+     "end": 50.75
+    },
+    {
+     "text": "So dizzy (2)",
+     "start": 50.75,
+     "end": 51.52
+    },
+    {
+     "text": "dizzy (1)",
+     "start": 50.15,
+     "end": 50.75
+    },
+    {
+     "text": "dizzy (2)",
+     "start": 51.09,
+     "end": 51.52
+    }
+   ],
+   "confidence": 0.9
+  },
+  {
+   "id": "L21",
+   "start": 51.58,
+   "end": 53.3,
+   "text": "Oh we can travel",
+   "words": [
+    {
+     "text": "Oh",
+     "start": 51.58,
+     "end": 51.77
+    },
+    {
+     "text": "we",
+     "start": 51.77,
+     "end": 52.39
+    },
+    {
+     "text": "can",
+     "start": 52.39,
+     "end": 52.85
+    },
+    {
+     "text": "travel",
+     "start": 52.85,
+     "end": 53.3
+    }
+   ],
+   "keywords": [
+    {
+     "text": "Oh we can travel",
+     "start": 51.58,
+     "end": 53.3
+    },
+    {
+     "text": "Oh",
+     "start": 51.58,
+     "end": 51.77
+    },
+    {
+     "text": "travel",
+     "start": 52.85,
+     "end": 53.3
+    }
+   ],
+   "confidence": 0.74
+  },
+  {
+   "id": "L22",
+   "start": 53.55,
+   "end": 55.22,
+   "text": "To A.D. to B.C.",
+   "words": [
+    {
+     "text": "To",
+     "start": 53.55,
+     "end": 53.89
+    },
+    {
+     "text": "A.D.",
+     "start": 53.89,
+     "end": 54.49
+    },
+    {
+     "text": "to",
+     "start": 54.49,
+     "end": 54.77
+    },
+    {
+     "text": "B.C.",
+     "start": 54.77,
+     "end": 55.22
+    }
+   ],
+   "keywords": [
+    {
+     "text": "A.D.",
+     "start": 53.89,
+     "end": 54.49
+    },
+    {
+     "text": "B.C.",
+     "start": 54.77,
+     "end": 55.22
+    },
+    {
+     "text": "To",
+     "start": 53.55,
+     "end": 53.89
+    }
+   ],
+   "confidence": 0.76
+  },
+  {
+   "id": "L23",
+   "start": 55.26,
+   "end": 57.04,
+   "text": "And we can unite",
+   "words": [
+    {
+     "text": "And",
+     "start": 55.26,
+     "end": 55.67
+    },
+    {
+     "text": "we",
+     "start": 55.67,
+     "end": 56.08
+    },
+    {
+     "text": "can",
+     "start": 56.08,
+     "end": 56.64
+    },
+    {
+     "text": "unite",
+     "start": 56.64,
+     "end": 57.04
+    }
+   ],
+   "keywords": [
+    {
+     "text": "And we can unite",
+     "start": 55.26,
+     "end": 57.04
+    },
+    {
+     "text": "unite",
+     "start": 56.64,
+     "end": 57.04
+    }
+   ],
+   "confidence": 0.8
+  },
+  {
+   "id": "L24",
+   "start": 57.21,
+   "end": 58.93,
+   "text": "So deeply so deeply",
+   "words": [
+    {
+     "text": "So",
+     "start": 57.21,
+     "end": 57.52
+    },
+    {
+     "text": "deeply",
+     "start": 57.52,
+     "end": 58.09
+    },
+    {
+     "text": "so",
+     "start": 58.09,
+     "end": 58.46
+    },
+    {
+     "text": "deeply",
+     "start": 58.46,
+     "end": 58.93
+    }
+   ],
+   "keywords": [
+    {
+     "text": "So deeply (1)",
+     "start": 57.21,
+     "end": 58.09
+    },
+    {
+     "text": "So deeply (2)",
+     "start": 58.09,
+     "end": 58.93
+    },
+    {
+     "text": "deeply (1)",
+     "start": 57.52,
+     "end": 58.09
+    },
+    {
+     "text": "deeply (2)",
+     "start": 58.46,
+     "end": 58.93
+    }
+   ],
+   "confidence": 0.88
+  },
+  {
+   "id": "L25",
+   "start": 59.39,
+   "end": 60.3,
+   "text": "If I can",
+   "words": [
+    {
+     "text": "If",
+     "start": 59.39,
+     "end": 59.86
+    },
+    {
+     "text": "I",
+     "start": 59.86,
+     "end": 60.04
+    },
+    {
+     "text": "can",
+     "start": 60.04,
+     "end": 60.3
+    }
+   ],
+   "keywords": [
+    {
+     "text": "If I can",
+     "start": 59.39,
+     "end": 60.3
+    }
+   ],
+   "confidence": 0.8
+  },
+  {
+   "id": "L26",
+   "start": 60.33,
+   "end": 60.78,
+   "text": "If I can",
+   "words": [
+    {
+     "text": "If",
+     "start": 60.33,
+     "end": 60.48
+    },
+    {
+     "text": "I",
+     "start": 60.48,
+     "end": 60.63
+    },
+    {
+     "text": "can",
+     "start": 60.63,
+     "end": 60.78
+    }
+   ],
+   "keywords": [],
+   "confidence": 0.55
+  },
+  {
+   "id": "L26",
+   "start": 60.78,
+   "end": 61.21,
+   "text": "I can give you",
+   "words": [
+    {
+     "text": "I",
+     "start": 60.78,
+     "end": 60.866
+    },
+    {
+     "text": "can",
+     "start": 60.866,
+     "end": 60.952
+    },
+    {
+     "text": "give",
+     "start": 60.952,
+     "end": 61.124
+    },
+    {
+     "text": "you",
+     "start": 61.124,
+     "end": 61.21
+    }
+   ],
+   "keywords": [],
+   "confidence": 0.55
+  },
+  {
+   "id": "L26",
+   "start": 61.21,
+   "end": 61.86,
+   "text": "all the",
+   "words": [
+    {
+     "text": "all",
+     "start": 61.21,
+     "end": 61.535
+    },
+    {
+     "text": "the",
+     "start": 61.535,
+     "end": 61.86
+    }
+   ],
+   "keywords": [],
+   "confidence": 0.55
+  },
+  {
+   "id": "L26",
+   "start": 61.86,
+   "end": 63.0,
+   "text": "STIMULATIONS",
+   "words": [
+    {
+     "text": "STIMULATIONS",
+     "start": 61.86,
+     "end": 63.0
+    }
+   ],
+   "keywords": [
+    {
+     "text": "STIMULATIONS",
+     "start": 61.86,
+     "end": 63.0
+    }
+   ],
+   "confidence": 0.55
+  },
+  {
+   "id": "L26",
+   "start": 63.05,
+   "end": 63.78,
+   "text": "Then I can",
+   "words": [
+    {
+     "text": "Then",
+     "start": 63.05,
+     "end": 63.415
+    },
+    {
+     "text": "I",
+     "start": 63.415,
+     "end": 63.598
+    },
+    {
+     "text": "can",
+     "start": 63.598,
+     "end": 63.78
+    }
+   ],
+   "keywords": [],
+   "confidence": 0.55
+  },
+  {
+   "id": "L26",
+   "start": 63.78,
+   "end": 64.84,
+   "text": "Then I can be your only",
+   "words": [
+    {
+     "text": "Then",
+     "start": 63.78,
+     "end": 64.016
+    },
+    {
+     "text": "I",
+     "start": 64.016,
+     "end": 64.133
+    },
+    {
+     "text": "can",
+     "start": 64.133,
+     "end": 64.251
+    },
+    {
+     "text": "be",
+     "start": 64.251,
+     "end": 64.369
+    },
+    {
+     "text": "your",
+     "start": 64.369,
+     "end": 64.604
+    },
+    {
+     "text": "only",
+     "start": 64.604,
+     "end": 64.84
+    }
+   ],
+   "keywords": [],
+   "confidence": 0.55
+  },
+  {
+   "id": "L26",
+   "start": 64.84,
+   "end": 66.4,
+   "text": "SATISFACTION",
+   "words": [
+    {
+     "text": "SATISFACTION",
+     "start": 64.84,
+     "end": 66.4
+    }
+   ],
+   "keywords": [
+    {
+     "text": "SATISFACTION",
+     "start": 64.84,
+     "end": 66.4
+    }
+   ],
+   "confidence": 0.55
+  },
+  {
+   "id": "L26",
+   "start": 66.43,
+   "end": 68.26,
+   "text": "If I can make you happy",
+   "words": [
+    {
+     "text": "If",
+     "start": 66.43,
+     "end": 66.659
+    },
+    {
+     "text": "I",
+     "start": 66.659,
+     "end": 66.888
+    },
+    {
+     "text": "can",
+     "start": 66.888,
+     "end": 67.116
+    },
+    {
+     "text": "make",
+     "start": 67.116,
+     "end": 67.574
+    },
+    {
+     "text": "you",
+     "start": 67.574,
+     "end": 67.803
+    },
+    {
+     "text": "happy",
+     "start": 67.803,
+     "end": 68.26
+    }
+   ],
+   "keywords": [],
+   "confidence": 0.55
+  },
+  {
+   "id": "L26",
+   "start": 68.29,
+   "end": 69.6,
+   "text": "I will run the",
+   "words": [
+    {
+     "text": "I",
+     "start": 68.29,
+     "end": 68.552
+    },
+    {
+     "text": "will",
+     "start": 68.552,
+     "end": 69.076
+    },
+    {
+     "text": "run",
+     "start": 69.076,
+     "end": 69.338
+    },
+    {
+     "text": "the",
+     "start": 69.338,
+     "end": 69.6
+    }
+   ],
+   "keywords": [],
+   "confidence": 0.55
+  },
+  {
+   "id": "L26",
+   "start": 69.63,
+   "end": 70.38,
+   "text": "EXECUTION",
+   "words": [
+    {
+     "text": "EXECUTION",
+     "start": 69.63,
+     "end": 70.38
+    }
+   ],
+   "keywords": [
+    {
+     "text": "EXECUTION",
+     "start": 69.63,
+     "end": 70.38
+    }
+   ],
+   "confidence": 0.55
+  },
+  {
+   "id": "L26",
+   "start": 70.42,
+   "end": 71.47,
+   "text": "Though we are trapped",
+   "words": [
+    {
+     "text": "Though",
+     "start": 70.42,
+     "end": 70.814
+    },
+    {
+     "text": "we",
+     "start": 70.814,
+     "end": 70.945
+    },
+    {
+     "text": "are",
+     "start": 70.945,
+     "end": 71.076
+    },
+    {
+     "text": "trapped",
+     "start": 71.076,
+     "end": 71.47
+    }
+   ],
+   "keywords": [],
+   "confidence": 0.55
+  },
+  {
+   "id": "L26",
+   "start": 71.49,
+   "end": 72.52,
+   "text": "In this strange strange",
+   "words": [
+    {
+     "text": "In",
+     "start": 71.49,
+     "end": 71.604
+    },
+    {
+     "text": "this",
+     "start": 71.604,
+     "end": 71.833
+    },
+    {
+     "text": "strange",
+     "start": 71.833,
+     "end": 72.177
+    },
+    {
+     "text": "strange",
+     "start": 72.177,
+     "end": 72.52
+    }
+   ],
+   "keywords": [],
+   "confidence": 0.55
+  },
+  {
+   "id": "L26",
+   "start": 72.55,
+   "end": 74.08,
+   "text": "SIMULATION",
+   "words": [
+    {
+     "text": "SIMULATION",
+     "start": 72.55,
+     "end": 74.08
+    }
+   ],
+   "keywords": [
+    {
+     "text": "SIMULATION",
+     "start": 72.55,
+     "end": 74.08
+    }
+   ],
+   "confidence": 0.55
+  },
+  {
+   "id": "L26",
+   "start": 74.13,
+   "end": 75.43,
+   "text": "If I'm an eggplant",
+   "words": [
+    {
+     "text": "If",
+     "start": 74.13,
+     "end": 74.292
+    },
+    {
+     "text": "I'm",
+     "start": 74.292,
+     "end": 74.618
+    },
+    {
+     "text": "an",
+     "start": 74.618,
+     "end": 74.78
+    },
+    {
+     "text": "eggplant",
+     "start": 74.78,
+     "end": 75.43
+    }
+   ],
+   "keywords": [],
+   "confidence": 0.55
+  },
+  {
+   "id": "L26",
+   "start": 75.47,
+   "end": 77.04,
+   "text": "Then I will give you my",
+   "words": [
+    {
+     "text": "Then",
+     "start": 75.47,
+     "end": 75.819
+    },
+    {
+     "text": "I",
+     "start": 75.819,
+     "end": 75.993
+    },
+    {
+     "text": "will",
+     "start": 75.993,
+     "end": 76.342
+    },
+    {
+     "text": "give",
+     "start": 76.342,
+     "end": 76.691
+    },
+    {
+     "text": "you",
+     "start": 76.691,
+     "end": 76.866
+    },
+    {
+     "text": "my",
+     "start": 76.866,
+     "end": 77.04
+    }
+   ],
+   "keywords": [],
+   "confidence": 0.55
+  },
+  {
+   "id": "L26",
+   "start": 77.08,
+   "end": 77.84,
+   "text": "NUTRIENTS",
+   "words": [
+    {
+     "text": "NUTRIENTS",
+     "start": 77.08,
+     "end": 77.84
+    }
+   ],
+   "keywords": [
+    {
+     "text": "NUTRIENTS",
+     "start": 77.08,
+     "end": 77.84
+    }
+   ],
+   "confidence": 0.55
+  },
+  {
+   "id": "L26",
+   "start": 77.88,
+   "end": 79.16,
+   "text": "If I'm a tomato",
+   "words": [
+    {
+     "text": "If",
+     "start": 77.88,
+     "end": 78.063
+    },
+    {
+     "text": "I'm",
+     "start": 78.063,
+     "end": 78.429
+    },
+    {
+     "text": "a",
+     "start": 78.429,
+     "end": 78.611
+    },
+    {
+     "text": "tomato",
+     "start": 78.611,
+     "end": 79.16
+    }
+   ],
+   "keywords": [],
+   "confidence": 0.55
+  },
+  {
+   "id": "L26",
+   "start": 79.2,
+   "end": 80.24,
+   "text": "Then I will give you",
+   "words": [
+    {
+     "text": "Then",
+     "start": 79.2,
+     "end": 79.46
+    },
+    {
+     "text": "I",
+     "start": 79.46,
+     "end": 79.59
+    },
+    {
+     "text": "will",
+     "start": 79.59,
+     "end": 79.85
+    },
+    {
+     "text": "give",
+     "start": 79.85,
+     "end": 80.11
+    },
+    {
+     "text": "you",
+     "start": 80.11,
+     "end": 80.24
+    }
+   ],
+   "keywords": [],
+   "confidence": 0.55
+  },
+  {
+   "id": "L26",
+   "start": 80.27,
+   "end": 81.28,
+   "text": "ANTIOXIDANTS",
+   "words": [
+    {
+     "text": "ANTIOXIDANTS",
+     "start": 80.27,
+     "end": 81.28
+    }
+   ],
+   "keywords": [
+    {
+     "text": "ANTIOXIDANTS",
+     "start": 80.27,
+     "end": 81.28
+    }
+   ],
+   "confidence": 0.55
+  },
+  {
+   "id": "L26",
+   "start": 81.32,
+   "end": 82.88,
+   "text": "If I'm a tabby cat",
+   "words": [
+    {
+     "text": "If",
+     "start": 81.32,
+     "end": 81.543
+    },
+    {
+     "text": "I'm",
+     "start": 81.543,
+     "end": 81.989
+    },
+    {
+     "text": "a",
+     "start": 81.989,
+     "end": 82.211
+    },
+    {
+     "text": "tabby",
+     "start": 82.211,
+     "end": 82.657
+    },
+    {
+     "text": "cat",
+     "start": 82.657,
+     "end": 82.88
+    }
+   ],
+   "keywords": [],
+   "confidence": 0.55
+  },
+  {
+   "id": "L26",
+   "start": 82.93,
+   "end": 84.5,
+   "text": "Then I will purr for your",
+   "words": [
+    {
+     "text": "Then",
+     "start": 82.93,
+     "end": 83.244
+    },
+    {
+     "text": "I",
+     "start": 83.244,
+     "end": 83.401
+    },
+    {
+     "text": "will",
+     "start": 83.401,
+     "end": 83.715
+    },
+    {
+     "text": "purr",
+     "start": 83.715,
+     "end": 84.029
+    },
+    {
+     "text": "for",
+     "start": 84.029,
+     "end": 84.186
+    },
+    {
+     "text": "your",
+     "start": 84.186,
+     "end": 84.5
+    }
+   ],
+   "keywords": [],
+   "confidence": 0.55
+  },
+  {
+   "id": "L26",
+   "start": 84.55,
+   "end": 85.3,
+   "text": "ENJOYMENT",
+   "words": [
+    {
+     "text": "ENJOYMENT",
+     "start": 84.55,
+     "end": 85.3
+    }
+   ],
+   "keywords": [
+    {
+     "text": "ENJOYMENT",
+     "start": 84.55,
+     "end": 85.3
+    }
+   ],
+   "confidence": 0.55
+  },
+  {
+   "id": "L26",
+   "start": 85.34,
+   "end": 86.37,
+   "text": "If I'm the only god",
+   "words": [
+    {
+     "text": "If",
+     "start": 85.34,
+     "end": 85.487
+    },
+    {
+     "text": "I'm",
+     "start": 85.487,
+     "end": 85.781
+    },
+    {
+     "text": "the",
+     "start": 85.781,
+     "end": 85.929
+    },
+    {
+     "text": "only",
+     "start": 85.929,
+     "end": 86.223
+    },
+    {
+     "text": "god",
+     "start": 86.223,
+     "end": 86.37
+    }
+   ],
+   "keywords": [],
+   "confidence": 0.55
+  },
+  {
+   "id": "L26",
+   "start": 86.4,
+   "end": 87.44,
+   "text": "Then you're the proof of my",
+   "words": [
+    {
+     "text": "Then",
+     "start": 86.4,
+     "end": 86.631
+    },
+    {
+     "text": "you're",
+     "start": 86.631,
+     "end": 86.862
+    },
+    {
+     "text": "the",
+     "start": 86.862,
+     "end": 86.978
+    },
+    {
+     "text": "proof",
+     "start": 86.978,
+     "end": 87.209
+    },
+    {
+     "text": "of",
+     "start": 87.209,
+     "end": 87.324
+    },
+    {
+     "text": "my",
+     "start": 87.324,
+     "end": 87.44
+    }
+   ],
+   "keywords": [],
+   "confidence": 0.55
+  },
+  {
+   "id": "L26",
+   "start": 87.47,
+   "end": 88.78,
+   "text": "EXISTENCE",
+   "words": [
+    {
+     "text": "EXISTENCE",
+     "start": 87.47,
+     "end": 88.78
+    }
+   ],
+   "keywords": [
+    {
+     "text": "EXISTENCE",
+     "start": 87.47,
+     "end": 88.78
+    }
+   ],
+   "confidence": 0.55
+  },
+  {
+   "id": "L26",
+   "start": 88.83,
+   "end": 90.11,
+   "text": "Switch my gender",
+   "words": [
+    {
+     "text": "Switch",
+     "start": 88.83,
+     "end": 89.379
+    },
+    {
+     "text": "my",
+     "start": 89.379,
+     "end": 89.561
+    },
+    {
+     "text": "gender",
+     "start": 89.561,
+     "end": 90.11
+    }
+   ],
+   "keywords": [],
+   "confidence": 0.55
+  },
+  {
+   "id": "L26",
+   "start": 90.15,
+   "end": 92.0,
+   "text": "To F to M",
+   "words": [
+    {
+     "text": "To",
+     "start": 90.15,
+     "end": 90.613
+    },
+    {
+     "text": "F",
+     "start": 90.613,
+     "end": 91.075
+    },
+    {
+     "text": "to",
+     "start": 91.075,
+     "end": 91.538
+    },
+    {
+     "text": "M",
+     "start": 91.538,
+     "end": 92.0
+    }
+   ],
+   "keywords": [],
+   "confidence": 0.55
+  },
+  {
+   "id": "L26",
+   "start": 92.03,
+   "end": 93.6,
+   "text": "And then do whatever",
+   "words": [
+    {
+     "text": "And",
+     "start": 92.03,
+     "end": 92.226
+    },
+    {
+     "text": "then",
+     "start": 92.226,
+     "end": 92.619
+    },
+    {
+     "text": "do",
+     "start": 92.619,
+     "end": 92.815
+    },
+    {
+     "text": "whatever",
+     "start": 92.815,
+     "end": 93.6
+    }
+   ],
+   "keywords": [],
+   "confidence": 0.55
+  },
+  {
+   "id": "L26",
+   "start": 93.63,
+   "end": 95.49,
+   "text": "From AM to PM",
+   "words": [
+    {
+     "text": "From",
+     "start": 93.63,
+     "end": 94.374
+    },
+    {
+     "text": "AM",
+     "start": 94.374,
+     "end": 94.746
+    },
+    {
+     "text": "to",
+     "start": 94.746,
+     "end": 95.118
+    },
+    {
+     "text": "PM",
+     "start": 95.118,
+     "end": 95.49
+    }
+   ],
+   "keywords": [],
+   "confidence": 0.55
+  },
+  {
+   "id": "L26",
+   "start": 95.52,
+   "end": 97.36,
+   "text": "Oh my switch role",
+   "words": [
+    {
+     "text": "Oh",
+     "start": 95.52,
+     "end": 95.783
+    },
+    {
+     "text": "my",
+     "start": 95.783,
+     "end": 96.046
+    },
+    {
+     "text": "switch",
+     "start": 96.046,
+     "end": 96.834
+    },
+    {
+     "text": "role",
+     "start": 96.834,
+     "end": 97.36
+    }
+   ],
+   "keywords": [],
+   "confidence": 0.55
+  },
+  {
+   "id": "L26",
+   "start": 97.4,
+   "end": 99.26,
+   "text": "To S to M",
+   "words": [
+    {
+     "text": "To",
+     "start": 97.4,
+     "end": 97.865
+    },
+    {
+     "text": "S",
+     "start": 97.865,
+     "end": 98.33
+    },
+    {
+     "text": "to",
+     "start": 98.33,
+     "end": 98.795
+    },
+    {
+     "text": "M",
+     "start": 98.795,
+     "end": 99.26
+    }
+   ],
+   "keywords": [],
+   "confidence": 0.55
+  },
+  {
+   "id": "L26",
+   "start": 99.29,
+   "end": 101.1,
+   "text": "So we can enter",
+   "words": [
+    {
+     "text": "So",
+     "start": 99.29,
+     "end": 99.652
+    },
+    {
+     "text": "we",
+     "start": 99.652,
+     "end": 100.014
+    },
+    {
+     "text": "can",
+     "start": 100.014,
+     "end": 100.376
+    },
+    {
+     "text": "enter",
+     "start": 100.376,
+     "end": 101.1
+    }
+   ],
+   "keywords": [],
+   "confidence": 0.55
+  },
+  {
+   "id": "L26",
+   "start": 101.14,
+   "end": 103.5,
+   "text": "The trance, the trance",
+   "words": [
+    {
+     "text": "The",
+     "start": 101.14,
+     "end": 101.435
+    },
+    {
+     "text": "trance,",
+     "start": 101.435,
+     "end": 102.32
+    },
+    {
+     "text": "the",
+     "start": 102.32,
+     "end": 102.615
+    },
+    {
+     "text": "trance",
+     "start": 102.615,
+     "end": 103.5
+    }
+   ],
+   "keywords": [],
+   "confidence": 0.55
+  },
+  {
+   "id": "L26",
+   "start": 103.54,
+   "end": 104.29,
+   "text": "If I can",
+   "words": [
+    {
+     "text": "If",
+     "start": 103.54,
+     "end": 103.79
+    },
+    {
+     "text": "I",
+     "start": 103.79,
+     "end": 104.04
+    },
+    {
+     "text": "can",
+     "start": 104.04,
+     "end": 104.29
+    }
+   ],
+   "keywords": [],
+   "confidence": 0.55
+  },
+  {
+   "id": "L26",
+   "start": 104.32,
+   "end": 105.9,
+   "text": "If I can feel your",
+   "words": [
+    {
+     "text": "If",
+     "start": 104.32,
+     "end": 104.546
+    },
+    {
+     "text": "I",
+     "start": 104.546,
+     "end": 104.771
+    },
+    {
+     "text": "can",
+     "start": 104.771,
+     "end": 104.997
+    },
+    {
+     "text": "feel",
+     "start": 104.997,
+     "end": 105.449
+    },
+    {
+     "text": "your",
+     "start": 105.449,
+     "end": 105.9
+    }
+   ],
+   "keywords": [],
+   "confidence": 0.55
+  },
+  {
+   "id": "L26",
+   "start": 105.93,
+   "end": 107.22,
+   "text": "VIBRATIONS",
+   "words": [
+    {
+     "text": "VIBRATIONS",
+     "start": 105.93,
+     "end": 107.22
+    }
+   ],
+   "keywords": [
+    {
+     "text": "VIBRATIONS",
+     "start": 105.93,
+     "end": 107.22
+    }
+   ],
+   "confidence": 0.55
+  },
+  {
+   "id": "L26",
+   "start": 107.25,
+   "end": 107.76,
+   "text": "Then I can",
+   "words": [
+    {
+     "text": "Then",
+     "start": 107.25,
+     "end": 107.505
+    },
+    {
+     "text": "I",
+     "start": 107.505,
+     "end": 107.633
+    },
+    {
+     "text": "can",
+     "start": 107.633,
+     "end": 107.76
+    }
+   ],
+   "keywords": [],
+   "confidence": 0.55
+  },
+  {
+   "id": "L26",
+   "start": 107.78,
+   "end": 109.88,
+   "text": "Then I can finally be",
+   "words": [
+    {
+     "text": "Then",
+     "start": 107.78,
+     "end": 108.305
+    },
+    {
+     "text": "I",
+     "start": 108.305,
+     "end": 108.568
+    },
+    {
+     "text": "can",
+     "start": 108.568,
+     "end": 108.83
+    },
+    {
+     "text": "finally",
+     "start": 108.83,
+     "end": 109.617
+    },
+    {
+     "text": "be",
+     "start": 109.617,
+     "end": 109.88
+    }
+   ],
+   "keywords": [],
+   "confidence": 0.55
+  },
+  {
+   "id": "L26",
+   "start": 109.91,
+   "end": 110.94,
+   "text": "COMPLETION",
+   "words": [
+    {
+     "text": "COMPLETION",
+     "start": 109.91,
+     "end": 110.94
+    }
+   ],
+   "keywords": [
+    {
+     "text": "COMPLETION",
+     "start": 109.91,
+     "end": 110.94
+    }
+   ],
+   "confidence": 0.55
+  },
+  {
+   "id": "L26",
+   "start": 110.96,
+   "end": 112.0,
+   "text": "Though you have left",
+   "words": [
+    {
+     "text": "Though",
+     "start": 110.96,
+     "end": 111.35
+    },
+    {
+     "text": "you",
+     "start": 111.35,
+     "end": 111.48
+    },
+    {
+     "text": "have",
+     "start": 111.48,
+     "end": 111.74
+    },
+    {
+     "text": "left",
+     "start": 111.74,
+     "end": 112.0
+    }
+   ],
+   "keywords": [],
+   "confidence": 0.55
+  },
+  {
+   "id": "L26",
+   "start": 112.03,
+   "end": 113.07,
+   "text": "You have left",
+   "words": [
+    {
+     "text": "You",
+     "start": 112.03,
+     "end": 112.238
+    },
+    {
+     "text": "have",
+     "start": 112.238,
+     "end": 112.654
+    },
+    {
+     "text": "left",
+     "start": 112.654,
+     "end": 113.07
+    }
+   ],
+   "keywords": [],
+   "confidence": 0.55
+  },
+  {
+   "id": "L26",
+   "start": 113.1,
+   "end": 114.13,
+   "text": "You have left",
+   "words": [
+    {
+     "text": "You",
+     "start": 113.1,
+     "end": 113.306
+    },
+    {
+     "text": "have",
+     "start": 113.306,
+     "end": 113.718
+    },
+    {
+     "text": "left",
+     "start": 113.718,
+     "end": 114.13
+    }
+   ],
+   "keywords": [],
+   "confidence": 0.55
+  },
+  {
+   "id": "L26",
+   "start": 114.16,
+   "end": 114.93,
+   "text": "You have left",
+   "words": [
+    {
+     "text": "You",
+     "start": 114.16,
+     "end": 114.314
+    },
+    {
+     "text": "have",
+     "start": 114.314,
+     "end": 114.622
+    },
+    {
+     "text": "left",
+     "start": 114.622,
+     "end": 114.93
+    }
+   ],
+   "keywords": [],
+   "confidence": 0.55
+  },
+  {
+   "id": "L26",
+   "start": 114.96,
+   "end": 116.01,
+   "text": "You have left",
+   "words": [
+    {
+     "text": "You",
+     "start": 114.96,
+     "end": 115.17
+    },
+    {
+     "text": "have",
+     "start": 115.17,
+     "end": 115.59
+    },
+    {
+     "text": "left",
+     "start": 115.59,
+     "end": 116.01
+    }
+   ],
+   "keywords": [],
+   "confidence": 0.55
+  },
+  {
+   "id": "L26",
+   "start": 116.04,
+   "end": 117.06,
+   "text": "You have left me in",
+   "words": [
+    {
+     "text": "You",
+     "start": 116.04,
+     "end": 116.186
+    },
+    {
+     "text": "have",
+     "start": 116.186,
+     "end": 116.477
+    },
+    {
+     "text": "left",
+     "start": 116.477,
+     "end": 116.769
+    },
+    {
+     "text": "me",
+     "start": 116.769,
+     "end": 116.914
+    },
+    {
+     "text": "in",
+     "start": 116.914,
+     "end": 117.06
+    }
+   ],
+   "keywords": [],
+   "confidence": 0.55
+  },
+  {
+   "id": "L26",
+   "start": 117.09,
+   "end": 118.39,
+   "text": "ISOLATION",
+   "words": [
+    {
+     "text": "ISOLATION",
+     "start": 117.09,
+     "end": 118.39
+    }
+   ],
+   "keywords": [
+    {
+     "text": "ISOLATION",
+     "start": 117.09,
+     "end": 118.39
+    }
+   ],
+   "confidence": 0.55
+  },
+  {
+   "id": "L26",
+   "start": 118.42,
+   "end": 119.19,
+   "text": "If I can",
+   "words": [
+    {
+     "text": "If",
+     "start": 118.42,
+     "end": 118.677
+    },
+    {
+     "text": "I",
+     "start": 118.677,
+     "end": 118.933
+    },
+    {
+     "text": "can",
+     "start": 118.933,
+     "end": 119.19
+    }
+   ],
+   "keywords": [],
+   "confidence": 0.55
+  },
+  {
+   "id": "L26",
+   "start": 119.22,
+   "end": 120.81,
+   "text": "If I can erase all the pointless",
+   "words": [
+    {
+     "text": "If",
+     "start": 119.22,
+     "end": 119.365
+    },
+    {
+     "text": "I",
+     "start": 119.365,
+     "end": 119.509
+    },
+    {
+     "text": "can",
+     "start": 119.509,
+     "end": 119.654
+    },
+    {
+     "text": "erase",
+     "start": 119.654,
+     "end": 119.943
+    },
+    {
+     "text": "all",
+     "start": 119.943,
+     "end": 120.087
+    },
+    {
+     "text": "the",
+     "start": 120.087,
+     "end": 120.232
+    },
+    {
+     "text": "pointless",
+     "start": 120.232,
+     "end": 120.81
+    }
+   ],
+   "keywords": [],
+   "confidence": 0.55
+  },
+  {
+   "id": "L26",
+   "start": 120.84,
+   "end": 121.88,
+   "text": "FRAGMENTS",
+   "words": [
+    {
+     "text": "FRAGMENTS",
+     "start": 120.84,
+     "end": 121.88
+    }
+   ],
+   "keywords": [
+    {
+     "text": "FRAGMENTS",
+     "start": 120.84,
+     "end": 121.88
+    }
+   ],
+   "confidence": 0.55
+  },
+  {
+   "id": "L26",
+   "start": 121.91,
+   "end": 122.94,
+   "text": "Then maybe",
+   "words": [
+    {
+     "text": "Then",
+     "start": 121.91,
+     "end": 122.425
+    },
+    {
+     "text": "maybe",
+     "start": 122.425,
+     "end": 122.94
+    }
+   ],
+   "keywords": [],
+   "confidence": 0.55
+  },
+  {
+   "id": "L26",
+   "start": 122.97,
+   "end": 124.54,
+   "text": "Then maybe you won't leave me so",
+   "words": [
+    {
+     "text": "Then",
+     "start": 122.97,
+     "end": 123.255
+    },
+    {
+     "text": "maybe",
+     "start": 123.255,
+     "end": 123.541
+    },
+    {
+     "text": "you",
+     "start": 123.541,
+     "end": 123.684
+    },
+    {
+     "text": "won't",
+     "start": 123.684,
+     "end": 123.969
+    },
+    {
+     "text": "leave",
+     "start": 123.969,
+     "end": 124.255
+    },
+    {
+     "text": "me",
+     "start": 124.255,
+     "end": 124.397
+    },
+    {
+     "text": "so",
+     "start": 124.397,
+     "end": 124.54
+    }
+   ],
+   "keywords": [],
+   "confidence": 0.55
+  },
+  {
+   "id": "L26",
+   "start": 124.57,
+   "end": 125.88,
+   "text": "DISHEARTENED",
+   "words": [
+    {
+     "text": "DISHEARTENED",
+     "start": 124.57,
+     "end": 125.88
+    }
+   ],
+   "keywords": [
+    {
+     "text": "DISHEARTENED",
+     "start": 124.57,
+     "end": 125.88
+    }
+   ],
+   "confidence": 0.55
+  },
+  {
+   "id": "L26",
+   "start": 125.91,
+   "end": 128.0,
+   "text": "Challenging your God",
+   "words": [
+    {
+     "text": "Challenging",
+     "start": 125.91,
+     "end": 127.216
+    },
+    {
+     "text": "your",
+     "start": 127.216,
+     "end": 127.739
+    },
+    {
+     "text": "God",
+     "start": 127.739,
+     "end": 128.0
+    }
+   ],
+   "keywords": [],
+   "confidence": 0.55
+  },
+  {
+   "id": "L26",
+   "start": 128.03,
+   "end": 131.47,
+   "text": "You have made some",
+   "words": [
+    {
+     "text": "You",
+     "start": 128.03,
+     "end": 128.521
+    },
+    {
+     "text": "have",
+     "start": 128.521,
+     "end": 129.504
+    },
+    {
+     "text": "made",
+     "start": 129.504,
+     "end": 130.487
+    },
+    {
+     "text": "some",
+     "start": 130.487,
+     "end": 131.47
+    }
+   ],
+   "keywords": [],
+   "confidence": 0.55
+  },
+  {
+   "id": "L26",
+   "start": 131.5,
+   "end": 133.0,
+   "text": "ILLEGAL ARGUMENTS",
+   "words": [
+    {
+     "text": "ILLEGAL",
+     "start": 131.5,
+     "end": 132.143
+    },
+    {
+     "text": "ARGUMENTS",
+     "start": 132.143,
+     "end": 133.0
+    }
+   ],
+   "keywords": [
+    {
+     "text": "ILLEGAL ARGUMENTS",
+     "start": 131.5,
+     "end": 133.0
+    }
+   ],
+   "confidence": 0.55
+  },
+  {
+   "id": "L26",
+   "start": 147.57,
+   "end": 148.3,
+   "text": "EXECUTION",
+   "words": [
+    {
+     "text": "EXECUTION",
+     "start": 147.57,
+     "end": 148.3
+    }
+   ],
+   "keywords": [
+    {
+     "text": "EXECUTION",
+     "start": 147.57,
+     "end": 148.3
+    }
+   ],
+   "confidence": 0.55
+  },
+  {
+   "id": "L26",
+   "start": 148.35,
+   "end": 149.38,
+   "text": "EXECUTION",
+   "words": [
+    {
+     "text": "EXECUTION",
+     "start": 148.35,
+     "end": 149.38
+    }
+   ],
+   "keywords": [
+    {
+     "text": "EXECUTION",
+     "start": 148.35,
+     "end": 149.38
+    }
+   ],
+   "confidence": 0.55
+  },
+  {
+   "id": "L26",
+   "start": 149.42,
+   "end": 150.45,
+   "text": "EXECUTION",
+   "words": [
+    {
+     "text": "EXECUTION",
+     "start": 149.42,
+     "end": 150.45
+    }
+   ],
+   "keywords": [
+    {
+     "text": "EXECUTION",
+     "start": 149.42,
+     "end": 150.45
+    }
+   ],
+   "confidence": 0.55
+  },
+  {
+   "id": "L26",
+   "start": 150.49,
+   "end": 151.51,
+   "text": "EXECUTION",
+   "words": [
+    {
+     "text": "EXECUTION",
+     "start": 150.49,
+     "end": 151.51
+    }
+   ],
+   "keywords": [
+    {
+     "text": "EXECUTION",
+     "start": 150.49,
+     "end": 151.51
+    }
+   ],
+   "confidence": 0.55
+  },
+  {
+   "id": "L26",
+   "start": 151.55,
+   "end": 152.3,
+   "text": "EXECUTION",
+   "words": [
+    {
+     "text": "EXECUTION",
+     "start": 151.55,
+     "end": 152.3
+    }
+   ],
+   "keywords": [
+    {
+     "text": "EXECUTION",
+     "start": 151.55,
+     "end": 152.3
+    }
+   ],
+   "confidence": 0.55
+  },
+  {
+   "id": "L26",
+   "start": 152.34,
+   "end": 153.12,
+   "text": "EXECUTION",
+   "words": [
+    {
+     "text": "EXECUTION",
+     "start": 152.34,
+     "end": 153.12
+    }
+   ],
+   "keywords": [
+    {
+     "text": "EXECUTION",
+     "start": 152.34,
+     "end": 153.12
+    }
+   ],
+   "confidence": 0.55
+  },
+  {
+   "id": "L26",
+   "start": 153.16,
+   "end": 154.18,
+   "text": "EXECUTION",
+   "words": [
+    {
+     "text": "EXECUTION",
+     "start": 153.16,
+     "end": 154.18
+    }
+   ],
+   "keywords": [
+    {
+     "text": "EXECUTION",
+     "start": 153.16,
+     "end": 154.18
+    }
+   ],
+   "confidence": 0.55
+  },
+  {
+   "id": "L26",
+   "start": 154.22,
+   "end": 154.98,
+   "text": "EXECUTION",
+   "words": [
+    {
+     "text": "EXECUTION",
+     "start": 154.22,
+     "end": 154.98
+    }
+   ],
+   "keywords": [
+    {
+     "text": "EXECUTION",
+     "start": 154.22,
+     "end": 154.98
+    }
+   ],
+   "confidence": 0.55
+  },
+  {
+   "id": "L26",
+   "start": 155.02,
+   "end": 156.05,
+   "text": "EXECUTION",
+   "words": [
+    {
+     "text": "EXECUTION",
+     "start": 155.02,
+     "end": 156.05
+    }
+   ],
+   "keywords": [
+    {
+     "text": "EXECUTION",
+     "start": 155.02,
+     "end": 156.05
+    }
+   ],
+   "confidence": 0.55
+  },
+  {
+   "id": "L26",
+   "start": 156.08,
+   "end": 156.84,
+   "text": "EXECUTION",
+   "words": [
+    {
+     "text": "EXECUTION",
+     "start": 156.08,
+     "end": 156.84
+    }
+   ],
+   "keywords": [
+    {
+     "text": "EXECUTION",
+     "start": 156.08,
+     "end": 156.84
+    }
+   ],
+   "confidence": 0.55
+  },
+  {
+   "id": "L26",
+   "start": 156.88,
+   "end": 157.9,
+   "text": "EXECUTION",
+   "words": [
+    {
+     "text": "EXECUTION",
+     "start": 156.88,
+     "end": 157.9
+    }
+   ],
+   "keywords": [
+    {
+     "text": "EXECUTION",
+     "start": 156.88,
+     "end": 157.9
+    }
+   ],
+   "confidence": 0.55
+  },
+  {
+   "id": "L26",
+   "start": 157.93,
+   "end": 158.7,
+   "text": "EXECUTION",
+   "words": [
+    {
+     "text": "EXECUTION",
+     "start": 157.93,
+     "end": 158.7
+    }
+   ],
+   "keywords": [
+    {
+     "text": "EXECUTION",
+     "start": 157.93,
+     "end": 158.7
+    }
+   ],
+   "confidence": 0.55
+  },
+  {
+   "id": "L26",
+   "start": 158.74,
+   "end": 159.22,
+   "text": "EIN",
+   "words": [
+    {
+     "text": "EIN",
+     "start": 158.74,
+     "end": 159.22
+    }
+   ],
+   "keywords": [
+    {
+     "text": "EIN",
+     "start": 158.74,
+     "end": 159.22
+    }
+   ],
+   "confidence": 0.55
+  },
+  {
+   "id": "L26",
+   "start": 159.26,
+   "end": 159.76,
+   "text": "DOS",
+   "words": [
+    {
+     "text": "DOS",
+     "start": 159.26,
+     "end": 159.76
+    }
+   ],
+   "keywords": [
+    {
+     "text": "DOS",
+     "start": 159.26,
+     "end": 159.76
+    }
+   ],
+   "confidence": 0.55
+  },
+  {
+   "id": "L26",
+   "start": 159.8,
+   "end": 160.3,
+   "text": "TROIS",
+   "words": [
+    {
+     "text": "TROIS",
+     "start": 159.8,
+     "end": 160.3
+    }
+   ],
+   "keywords": [
+    {
+     "text": "TROIS",
+     "start": 159.8,
+     "end": 160.3
+    }
+   ],
+   "confidence": 0.55
+  },
+  {
+   "id": "L26",
+   "start": 160.33,
+   "end": 160.46,
+   "text": "NE",
+   "words": [
+    {
+     "text": "NE",
+     "start": 160.33,
+     "end": 160.46
+    }
+   ],
+   "keywords": [
+    {
+     "text": "NE",
+     "start": 160.33,
+     "end": 160.46
+    }
+   ],
+   "confidence": 0.55
+  },
+  {
+   "id": "L26",
+   "start": 160.49,
+   "end": 160.83,
+   "text": "FEM",
+   "words": [
+    {
+     "text": "FEM",
+     "start": 160.49,
+     "end": 160.83
+    }
+   ],
+   "keywords": [
+    {
+     "text": "FEM",
+     "start": 160.49,
+     "end": 160.83
+    }
+   ],
+   "confidence": 0.55
+  },
+  {
+   "id": "L26",
+   "start": 160.86,
+   "end": 161.09,
+   "text": "LIU",
+   "words": [
+    {
+     "text": "LIU",
+     "start": 160.86,
+     "end": 161.09
+    }
+   ],
+   "keywords": [
+    {
+     "text": "LIU",
+     "start": 160.86,
+     "end": 161.09
+    }
+   ],
+   "confidence": 0.55
+  },
+  {
+   "id": "L26",
+   "start": 161.12,
+   "end": 161.8,
+   "text": "EXECUTION",
+   "words": [
+    {
+     "text": "EXECUTION",
+     "start": 161.12,
+     "end": 161.8
+    }
+   ],
+   "keywords": [
+    {
+     "text": "EXECUTION",
+     "start": 161.12,
+     "end": 161.8
+    }
+   ],
+   "confidence": 0.55
+  },
+  {
+   "id": "L26",
+   "start": 163.0,
+   "end": 164.02,
+   "text": "If I can",
+   "words": [
+    {
+     "text": "If",
+     "start": 163.0,
+     "end": 163.34
+    },
+    {
+     "text": "I",
+     "start": 163.34,
+     "end": 163.68
+    },
+    {
+     "text": "can",
+     "start": 163.68,
+     "end": 164.02
+    }
+   ],
+   "keywords": [],
+   "confidence": 0.55
+  },
+  {
+   "id": "L26",
+   "start": 164.06,
+   "end": 164.83,
+   "text": "If I can give them all the",
+   "words": [
+    {
+     "text": "If",
+     "start": 164.06,
+     "end": 164.146
+    },
+    {
+     "text": "I",
+     "start": 164.146,
+     "end": 164.231
+    },
+    {
+     "text": "can",
+     "start": 164.231,
+     "end": 164.317
+    },
+    {
+     "text": "give",
+     "start": 164.317,
+     "end": 164.488
+    },
+    {
+     "text": "them",
+     "start": 164.488,
+     "end": 164.659
+    },
+    {
+     "text": "all",
+     "start": 164.659,
+     "end": 164.744
+    },
+    {
+     "text": "the",
+     "start": 164.744,
+     "end": 164.83
+    }
+   ],
+   "keywords": [],
+   "confidence": 0.55
+  },
+  {
+   "id": "L26",
+   "start": 164.86,
+   "end": 165.62,
+   "text": "EXECUTION",
+   "words": [
+    {
+     "text": "EXECUTION",
+     "start": 164.86,
+     "end": 165.62
+    }
+   ],
+   "keywords": [
+    {
+     "text": "EXECUTION",
+     "start": 164.86,
+     "end": 165.62
+    }
+   ],
+   "confidence": 0.55
+  },
+  {
+   "id": "L26",
+   "start": 165.65,
+   "end": 166.95,
+   "text": "Then I can",
+   "words": [
+    {
+     "text": "Then",
+     "start": 165.65,
+     "end": 166.3
+    },
+    {
+     "text": "I",
+     "start": 166.3,
+     "end": 166.625
+    },
+    {
+     "text": "can",
+     "start": 166.625,
+     "end": 166.95
+    }
+   ],
+   "keywords": [],
+   "confidence": 0.55
+  },
+  {
+   "id": "L26",
+   "start": 166.98,
+   "end": 168.82,
+   "text": "Then I can be your only",
+   "words": [
+    {
+     "text": "Then",
+     "start": 166.98,
+     "end": 167.389
+    },
+    {
+     "text": "I",
+     "start": 167.389,
+     "end": 167.593
+    },
+    {
+     "text": "can",
+     "start": 167.593,
+     "end": 167.798
+    },
+    {
+     "text": "be",
+     "start": 167.798,
+     "end": 168.002
+    },
+    {
+     "text": "your",
+     "start": 168.002,
+     "end": 168.411
+    },
+    {
+     "text": "only",
+     "start": 168.411,
+     "end": 168.82
+    }
+   ],
+   "keywords": [],
+   "confidence": 0.55
+  },
+  {
+   "id": "L26",
+   "start": 168.85,
+   "end": 169.89,
+   "text": "EXECUTION",
+   "words": [
+    {
+     "text": "EXECUTION",
+     "start": 168.85,
+     "end": 169.89
+    }
+   ],
+   "keywords": [
+    {
+     "text": "EXECUTION",
+     "start": 168.85,
+     "end": 169.89
+    }
+   ],
+   "confidence": 0.55
+  },
+  {
+   "id": "L26",
+   "start": 169.92,
+   "end": 171.75,
+   "text": "If I can have you back",
+   "words": [
+    {
+     "text": "If",
+     "start": 169.92,
+     "end": 170.149
+    },
+    {
+     "text": "I",
+     "start": 170.149,
+     "end": 170.378
+    },
+    {
+     "text": "can",
+     "start": 170.378,
+     "end": 170.606
+    },
+    {
+     "text": "have",
+     "start": 170.606,
+     "end": 171.064
+    },
+    {
+     "text": "you",
+     "start": 171.064,
+     "end": 171.292
+    },
+    {
+     "text": "back",
+     "start": 171.292,
+     "end": 171.75
+    }
+   ],
+   "keywords": [],
+   "confidence": 0.55
+  },
+  {
+   "id": "L26",
+   "start": 171.78,
+   "end": 172.81,
+   "text": "I will run the",
+   "words": [
+    {
+     "text": "I",
+     "start": 171.78,
+     "end": 171.986
+    },
+    {
+     "text": "will",
+     "start": 171.986,
+     "end": 172.398
+    },
+    {
+     "text": "run",
+     "start": 172.398,
+     "end": 172.604
+    },
+    {
+     "text": "the",
+     "start": 172.604,
+     "end": 172.81
+    }
+   ],
+   "keywords": [],
+   "confidence": 0.55
+  },
+  {
+   "id": "L26",
+   "start": 172.84,
+   "end": 173.88,
+   "text": "EXECUTION",
+   "words": [
+    {
+     "text": "EXECUTION",
+     "start": 172.84,
+     "end": 173.88
+    }
+   ],
+   "keywords": [
+    {
+     "text": "EXECUTION",
+     "start": 172.84,
+     "end": 173.88
+    }
+   ],
+   "confidence": 0.55
+  },
+  {
+   "id": "L26",
+   "start": 173.91,
+   "end": 174.95,
+   "text": "Though we are trapped",
+   "words": [
+    {
+     "text": "Though",
+     "start": 173.91,
+     "end": 174.3
+    },
+    {
+     "text": "we",
+     "start": 174.3,
+     "end": 174.43
+    },
+    {
+     "text": "are",
+     "start": 174.43,
+     "end": 174.56
+    },
+    {
+     "text": "trapped",
+     "start": 174.56,
+     "end": 174.95
+    }
+   ],
+   "keywords": [],
+   "confidence": 0.55
+  },
+  {
+   "id": "L26",
+   "start": 174.98,
+   "end": 177.08,
+   "text": "We are trapped ah",
+   "words": [
+    {
+     "text": "We",
+     "start": 174.98,
+     "end": 175.33
+    },
+    {
+     "text": "are",
+     "start": 175.33,
+     "end": 175.68
+    },
+    {
+     "text": "trapped",
+     "start": 175.68,
+     "end": 176.73
+    },
+    {
+     "text": "ah",
+     "start": 176.73,
+     "end": 177.08
+    }
+   ],
+   "keywords": [],
+   "confidence": 0.55
+  },
+  {
+   "id": "L26",
+   "start": 177.14,
+   "end": 178.18,
+   "text": "I've studied",
+   "words": [
+    {
+     "text": "I've",
+     "start": 177.14,
+     "end": 177.556
+    },
+    {
+     "text": "studied",
+     "start": 177.556,
+     "end": 178.18
+    }
+   ],
+   "keywords": [],
+   "confidence": 0.55
+  },
+  {
+   "id": "L26",
+   "start": 178.21,
+   "end": 180.02,
+   "text": "I've studied how to properly",
+   "words": [
+    {
+     "text": "I've",
+     "start": 178.21,
+     "end": 178.539
+    },
+    {
+     "text": "studied",
+     "start": 178.539,
+     "end": 179.033
+    },
+    {
+     "text": "how",
+     "start": 179.033,
+     "end": 179.197
+    },
+    {
+     "text": "to",
+     "start": 179.197,
+     "end": 179.362
+    },
+    {
+     "text": "properly",
+     "start": 179.362,
+     "end": 180.02
+    }
+   ],
+   "keywords": [],
+   "confidence": 0.55
+  },
+  {
+   "id": "L26",
+   "start": 180.06,
+   "end": 180.83,
+   "text": "LO-O-OVE",
+   "words": [
+    {
+     "text": "LO-O-OVE",
+     "start": 180.06,
+     "end": 180.83
+    }
+   ],
+   "keywords": [
+    {
+     "text": "LO-O-OVE",
+     "start": 180.06,
+     "end": 180.83
+    }
+   ],
+   "confidence": 0.55
+  },
+  {
+   "id": "L26",
+   "start": 180.86,
+   "end": 181.92,
+   "text": "Question me",
+   "words": [
+    {
+     "text": "Question",
+     "start": 180.86,
+     "end": 181.708
+    },
+    {
+     "text": "me",
+     "start": 181.708,
+     "end": 181.92
+    }
+   ],
+   "keywords": [],
+   "confidence": 0.55
+  },
+  {
+   "id": "L26",
+   "start": 181.95,
+   "end": 184.04,
+   "text": "Question me I can answer all",
+   "words": [
+    {
+     "text": "Question",
+     "start": 181.95,
+     "end": 182.71
+    },
+    {
+     "text": "me",
+     "start": 182.71,
+     "end": 182.9
+    },
+    {
+     "text": "I",
+     "start": 182.9,
+     "end": 183.09
+    },
+    {
+     "text": "can",
+     "start": 183.09,
+     "end": 183.28
+    },
+    {
+     "text": "answer",
+     "start": 183.28,
+     "end": 183.85
+    },
+    {
+     "text": "all",
+     "start": 183.85,
+     "end": 184.04
+    }
+   ],
+   "keywords": [],
+   "confidence": 0.55
+  },
+  {
+   "id": "L26",
+   "start": 184.07,
+   "end": 184.85,
+   "text": "LO-O-OVE",
+   "words": [
+    {
+     "text": "LO-O-OVE",
+     "start": 184.07,
+     "end": 184.85
+    }
+   ],
+   "keywords": [
+    {
+     "text": "LO-O-OVE",
+     "start": 184.07,
+     "end": 184.85
+    }
+   ],
+   "confidence": 0.55
+  },
+  {
+   "id": "L26",
+   "start": 184.88,
+   "end": 187.5,
+   "text": "I know the algebraic expression of",
+   "words": [
+    {
+     "text": "I",
+     "start": 184.88,
+     "end": 185.067
+    },
+    {
+     "text": "know",
+     "start": 185.067,
+     "end": 185.441
+    },
+    {
+     "text": "the",
+     "start": 185.441,
+     "end": 185.629
+    },
+    {
+     "text": "algebraic",
+     "start": 185.629,
+     "end": 186.377
+    },
+    {
+     "text": "expression",
+     "start": 186.377,
+     "end": 187.313
+    },
+    {
+     "text": "of",
+     "start": 187.313,
+     "end": 187.5
+    }
+   ],
+   "keywords": [],
+   "confidence": 0.55
+  },
+  {
+   "id": "L26",
+   "start": 187.53,
+   "end": 188.57,
+   "text": "LO-O-OVE",
+   "words": [
+    {
+     "text": "LO-O-OVE",
+     "start": 187.53,
+     "end": 188.57
+    }
+   ],
+   "keywords": [
+    {
+     "text": "LO-O-OVE",
+     "start": 187.53,
+     "end": 188.57
+    }
+   ],
+   "confidence": 0.55
+  },
+  {
+   "id": "L26",
+   "start": 188.6,
+   "end": 189.63,
+   "text": "Though you are free",
+   "words": [
+    {
+     "text": "Though",
+     "start": 188.6,
+     "end": 189.041
+    },
+    {
+     "text": "you",
+     "start": 189.041,
+     "end": 189.189
+    },
+    {
+     "text": "are",
+     "start": 189.189,
+     "end": 189.336
+    },
+    {
+     "text": "free",
+     "start": 189.336,
+     "end": 189.63
+    }
+   ],
+   "keywords": [],
+   "confidence": 0.55
+  },
+  {
+   "id": "L26",
+   "start": 189.66,
+   "end": 190.69,
+   "text": "I am trapped",
+   "words": [
+    {
+     "text": "I",
+     "start": 189.66,
+     "end": 189.866
+    },
+    {
+     "text": "am",
+     "start": 189.866,
+     "end": 190.072
+    },
+    {
+     "text": "trapped",
+     "start": 190.072,
+     "end": 190.69
+    }
+   ],
+   "keywords": [],
+   "confidence": 0.55
+  },
+  {
+   "id": "L26",
+   "start": 190.72,
+   "end": 191.48,
+   "text": "Trapped in",
+   "words": [
+    {
+     "text": "Trapped",
+     "start": 190.72,
+     "end": 191.29
+    },
+    {
+     "text": "in",
+     "start": 191.29,
+     "end": 191.48
+    }
+   ],
+   "keywords": [],
+   "confidence": 0.55
+  },
+  {
+   "id": "L26",
+   "start": 191.51,
+   "end": 192.6,
+   "text": "LO-O-OVE",
+   "words": [
+    {
+     "text": "LO-O-OVE",
+     "start": 191.51,
+     "end": 192.6
+    }
+   ],
+   "keywords": [
+    {
+     "text": "LO-O-OVE",
+     "start": 191.51,
+     "end": 192.6
+    }
+   ],
+   "confidence": 0.55
+  },
+  {
+   "id": "L26",
+   "start": 206.42,
+   "end": 207.35,
+   "text": "EXECUTION",
+   "words": [
+    {
+     "text": "EXECUTION",
+     "start": 206.42,
+     "end": 207.35
+    }
+   ],
+   "keywords": [
+    {
+     "text": "EXECUTION",
+     "start": 206.42,
+     "end": 207.35
+    }
+   ],
+   "confidence": 0.55
+  }
+ ],
+ "cue": {
+  "handoff": 60.0,
+  "stim": 61.86,
+  "satisfaction": 64.84,
+  "happy": 66.43,
+  "exeHappy": 69.63,
+  "trapped": 70.42,
+  "strange": 71.49,
+  "sim2": 72.55,
+  "forms": 74.13,
+  "nutrients": 77.08,
+  "tomato": 77.88,
+  "antioxidants": 80.27,
+  "tabby": 81.32,
+  "enjoyment": 84.55,
+  "god": 85.34,
+  "existence": 87.47,
+  "switch": 88.83,
+  "gender": 88.83,
+  "fToM": 90.15,
+  "amPm": 93.63,
+  "role": 95.52,
+  "sToM": 97.4,
+  "trance": 101.14,
+  "vibIf": 103.54,
+  "vibrations": 105.93,
+  "thenCanV": 107.25,
+  "completion": 109.91,
+  "left": 110.96,
+  "leftMe": 116.04,
+  "isolation": 117.09,
+  "fragIf": 118.42,
+  "fragments": 120.84,
+  "maybe": 121.91,
+  "disheartened": 124.57,
+  "challenge": 125.91,
+  "madeSome": 128.03,
+  "illegal": 131.5,
+  "exeStart": 147.57,
+  "ein": 60,
+  "dos": 159.26,
+  "trois": 159.8,
+  "ne": 160.33,
+  "fem": 160.49,
+  "liu": 160.86,
+  "aftermath": 163.0,
+  "exeOnly": 164.06,
+  "haveBack": 169.92,
+  "trapped2": 173.91,
+  "trappedAh": 174.98,
+  "love": 177.14,
+  "loveProper": 178.21,
+  "love1": 180.06,
+  "question": 180.86,
+  "answerAll": 181.95,
+  "love2": 184.07,
+  "algebraic": 184.88,
+  "love3": 187.53,
+  "free": 188.6,
+  "iAmTrapped": 189.66,
+  "trappedIn": 190.72,
+  "love4": 191.51,
+  "finalExe": 206.42,
+  "musicEnd": 207.45,
+  "executions": [
+   147.57,
+   148.35,
+   149.42,
+   150.49,
+   151.55,
+   152.34,
+   153.16,
+   154.22,
+   155.02,
+   156.08,
+   156.88,
+   157.93,
+   161.12
+  ],
+  "lefts": [
+   110.96,
+   112.03,
+   113.1,
+   114.16,
+   114.96,
+   116.04
+  ]
+ },
+ "sections": [
+  {
+   "id": "08",
+   "name": "STIMULATION / SATISFACTION",
+   "short": "STIMULATION",
+   "start": 60.0,
+   "end": 74.1,
+   "color": "#8BF0AE"
+  },
+  {
+   "id": "09",
+   "name": "INSTANCE / ORGANIC FORMS",
+   "short": "INSTANCE",
+   "start": 74.1,
+   "end": 88.75,
+   "color": "#8BF0AE"
+  },
+  {
+   "id": "10",
+   "name": "SWITCH / TRANCE",
+   "short": "SWITCH",
+   "start": 88.75,
+   "end": 103.47,
+   "color": "#F2B45F"
+  },
+  {
+   "id": "11",
+   "name": "VIBRATION / COMPLETION",
+   "short": "VIBRATION",
+   "start": 103.47,
+   "end": 110.9,
+   "color": "#8DB6F2"
+  },
+  {
+   "id": "12",
+   "name": "ISOLATION / LEFT BEHIND",
+   "short": "ISOLATION",
+   "start": 110.9,
+   "end": 118.38,
+   "color": "#8DB6F2"
+  },
+  {
+   "id": "13",
+   "name": "FRAGMENTS / DISHEARTENED",
+   "short": "FRAGMENTS",
+   "start": 118.38,
+   "end": 125.86,
+   "color": "#8DB6F2"
+  },
+  {
+   "id": "14",
+   "name": "ILLEGAL ARGUMENTS / EXCEPTION",
+   "short": "ILLEGAL ARGUMENTS",
+   "start": 125.86,
+   "end": 147.5,
+   "color": "#FF6F5E"
+  },
+  {
+   "id": "15",
+   "name": "EXECUTION / COUNT TO SIX",
+   "short": "EXECUTION",
+   "start": 147.5,
+   "end": 163.0,
+   "color": "#FF6F5E"
+  },
+  {
+   "id": "16",
+   "name": "EXECUTION / ONLY EXECUTION",
+   "short": "EXECUTION",
+   "start": 163.0,
+   "end": 177.08,
+   "color": "#FF6F5E"
+  },
+  {
+   "id": "17",
+   "name": "LOVE / PROOF OF FEELING",
+   "short": "LOVE",
+   "start": 177.08,
+   "end": 206.36,
+   "color": "#F2B45F"
+  },
+  {
+   "id": "18",
+   "name": "EXECUTION / END OF LINE",
+   "short": "EXECUTION",
+   "start": 206.36,
+   "end": 207.45,
+   "color": "#FF6F5E"
+  },
+  {
+   "id": "19",
+   "name": "PROCESS TERMINATED / HOLD",
+   "short": "PROCESS TERMINATED",
+   "start": 207.45,
+   "end": 211.9,
+   "color": "#8BF0AE"
+  }
+ ]
+}

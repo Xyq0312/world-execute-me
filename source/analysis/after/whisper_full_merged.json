@@ -1,0 +1,2853 @@
+{
+ "note": "faster-whisper large-v3 (int8, CPU, beam_size=8, temperature=0, language=en, word_timestamps, condition_on_previous_text=True, initial_prompt=official lyrics) ran 0-103.22 s and was stopped for CPU/time budget. Tail (103-212 s) was attempted with small.en: full-tail pass hallucinated EXECUTION loops and skipped 103-130/155-181 s; chunked pass (10 s chunks) produced usable segments only for 103-133 s before being stopped. Whisper is used ONLY as text/coarse-time prior; final times come from CTC+energy. Do not use the small.en tail segments as timing.",
+ "large_v3": {
+  "model": "large-v3",
+  "path": "work/analysis/after/whisper_full.json",
+  "duration_covered": 103.22,
+  "segments": [
+   {
+    "id": 1,
+    "start": 0.0,
+    "end": 3.58,
+    "text": " Switch on the power line, remember to put on protection.",
+    "avg_logprob": -0.2503,
+    "no_speech_prob": 0.0028,
+    "words": [
+     {
+      "word": " Switch",
+      "start": 0.0,
+      "end": 0.48,
+      "prob": 0.885
+     },
+     {
+      "word": " on",
+      "start": 0.48,
+      "end": 0.78,
+      "prob": 0.946
+     },
+     {
+      "word": " the",
+      "start": 0.78,
+      "end": 1.1,
+      "prob": 0.987
+     },
+     {
+      "word": " power",
+      "start": 1.1,
+      "end": 1.32,
+      "prob": 0.93
+     },
+     {
+      "word": " line,",
+      "start": 1.32,
+      "end": 1.72,
+      "prob": 0.791
+     },
+     {
+      "word": " remember",
+      "start": 1.82,
+      "end": 2.14,
+      "prob": 0.874
+     },
+     {
+      "word": " to",
+      "start": 2.14,
+      "end": 2.68,
+      "prob": 0.984
+     },
+     {
+      "word": " put",
+      "start": 2.68,
+      "end": 2.9,
+      "prob": 0.967
+     },
+     {
+      "word": " on",
+      "start": 2.9,
+      "end": 3.18,
+      "prob": 0.988
+     },
+     {
+      "word": " protection.",
+      "start": 3.18,
+      "end": 3.58,
+      "prob": 0.966
+     }
+    ]
+   },
+   {
+    "id": 2,
+    "start": 3.9,
+    "end": 7.24,
+    "text": " Lay down your pieces and let's begin object creation.",
+    "avg_logprob": -0.2503,
+    "no_speech_prob": 0.0028,
+    "words": [
+     {
+      "word": " Lay",
+      "start": 3.9,
+      "end": 4.04,
+      "prob": 0.987
+     },
+     {
+      "word": " down",
+      "start": 4.04,
+      "end": 4.52,
+      "prob": 0.996
+     },
+     {
+      "word": " your",
+      "start": 4.52,
+      "end": 4.8,
+      "prob": 0.996
+     },
+     {
+      "word": " pieces",
+      "start": 4.8,
+      "end": 5.22,
+      "prob": 0.984
+     },
+     {
+      "word": " and",
+      "start": 5.22,
+      "end": 5.68,
+      "prob": 0.669
+     },
+     {
+      "word": " let's",
+      "start": 5.68,
+      "end": 6.0,
+      "prob": 0.973
+     },
+     {
+      "word": " begin",
+      "start": 6.0,
+      "end": 6.28,
+      "prob": 0.997
+     },
+     {
+      "word": " object",
+      "start": 6.28,
+      "end": 6.68,
+      "prob": 0.909
+     },
+     {
+      "word": " creation.",
+      "start": 6.68,
+      "end": 7.24,
+      "prob": 0.997
+     }
+    ]
+   },
+   {
+    "id": 3,
+    "start": 7.56,
+    "end": 10.94,
+    "text": " Fill in my data parameters initialization.",
+    "avg_logprob": -0.2503,
+    "no_speech_prob": 0.0028,
+    "words": [
+     {
+      "word": " Fill",
+      "start": 7.56,
+      "end": 7.74,
+      "prob": 0.995
+     },
+     {
+      "word": " in",
+      "start": 7.74,
+      "end": 8.18,
+      "prob": 0.994
+     },
+     {
+      "word": " my",
+      "start": 8.18,
+      "end": 8.52,
+      "prob": 0.993
+     },
+     {
+      "word": " data",
+      "start": 8.52,
+      "end": 8.82,
+      "prob": 0.982
+     },
+     {
+      "word": " parameters",
+      "start": 8.82,
+      "end": 9.78,
+      "prob": 0.925
+     },
+     {
+      "word": " initialization.",
+      "start": 9.78,
+      "end": 10.94,
+      "prob": 0.696
+     }
+    ]
+   },
+   {
+    "id": 4,
+    "start": 11.2,
+    "end": 14.34,
+    "text": " Set up our new world and let's begin the simulation.",
+    "avg_logprob": -0.2503,
+    "no_speech_prob": 0.0028,
+    "words": [
+     {
+      "word": " Set",
+      "start": 11.2,
+      "end": 11.44,
+      "prob": 0.992
+     },
+     {
+      "word": " up",
+      "start": 11.44,
+      "end": 11.84,
+      "prob": 0.98
+     },
+     {
+      "word": " our",
+      "start": 11.84,
+      "end": 12.18,
+      "prob": 0.845
+     },
+     {
+      "word": " new",
+      "start": 12.18,
+      "end": 12.36,
+      "prob": 0.996
+     },
+     {
+      "word": " world",
+      "start": 12.36,
+      "end": 12.8,
+      "prob": 0.97
+     },
+     {
+      "word": " and",
+      "start": 12.8,
+      "end": 13.04,
+      "prob": 0.926
+     },
+     {
+      "word": " let's",
+      "start": 13.04,
+      "end": 13.38,
+      "prob": 0.995
+     },
+     {
+      "word": " begin",
+      "start": 13.38,
+      "end": 13.7,
+      "prob": 0.999
+     },
+     {
+      "word": " the",
+      "start": 13.7,
+      "end": 13.96,
+      "prob": 0.949
+     },
+     {
+      "word": " simulation.",
+      "start": 13.96,
+      "end": 14.34,
+      "prob": 0.984
+     }
+    ]
+   },
+   {
+    "id": 5,
+    "start": 27.62,
+    "end": 28.14,
+    "text": " EXECUTION.",
+    "avg_logprob": -0.1957,
+    "no_speech_prob": 0.0187,
+    "words": [
+     {
+      "word": " EXECUTION.",
+      "start": 27.62,
+      "end": 28.14,
+      "prob": 0.254
+     }
+    ]
+   },
+   {
+    "id": 6,
+    "start": 29.48,
+    "end": 33.08,
+    "text": " If I'm a set of points, then I will give you my dimension.",
+    "avg_logprob": -0.1957,
+    "no_speech_prob": 0.0187,
+    "words": [
+     {
+      "word": " If",
+      "start": 29.48,
+      "end": 30.0,
+      "prob": 0.105
+     },
+     {
+      "word": " I'm",
+      "start": 30.0,
+      "end": 30.52,
+      "prob": 0.934
+     },
+     {
+      "word": " a",
+      "start": 30.52,
+      "end": 30.6,
+      "prob": 0.958
+     },
+     {
+      "word": " set",
+      "start": 30.6,
+      "end": 30.8,
+      "prob": 0.725
+     },
+     {
+      "word": " of",
+      "start": 30.8,
+      "end": 30.92,
+      "prob": 0.973
+     },
+     {
+      "word": " points,",
+      "start": 30.92,
+      "end": 31.24,
+      "prob": 0.976
+     },
+     {
+      "word": " then",
+      "start": 31.34,
+      "end": 31.5,
+      "prob": 0.877
+     },
+     {
+      "word": " I",
+      "start": 31.5,
+      "end": 31.74,
+      "prob": 0.988
+     },
+     {
+      "word": " will",
+      "start": 31.74,
+      "end": 31.96,
+      "prob": 0.962
+     },
+     {
+      "word": " give",
+      "start": 31.96,
+      "end": 32.2,
+      "prob": 0.995
+     },
+     {
+      "word": " you",
+      "start": 32.2,
+      "end": 32.48,
+      "prob": 0.996
+     },
+     {
+      "word": " my",
+      "start": 32.48,
+      "end": 32.76,
+      "prob": 0.983
+     },
+     {
+      "word": " dimension.",
+      "start": 32.76,
+      "end": 33.08,
+      "prob": 0.62
+     }
+    ]
+   },
+   {
+    "id": 7,
+    "start": 33.36,
+    "end": 37.02,
+    "text": " If I'm a circle, then I will give you my circumference.",
+    "avg_logprob": -0.1957,
+    "no_speech_prob": 0.0187,
+    "words": [
+     {
+      "word": " If",
+      "start": 33.36,
+      "end": 33.56,
+      "prob": 0.962
+     },
+     {
+      "word": " I'm",
+      "start": 33.56,
+      "end": 34.28,
+      "prob": 0.997
+     },
+     {
+      "word": " a",
+      "start": 34.28,
+      "end": 34.28,
+      "prob": 0.997
+     },
+     {
+      "word": " circle,",
+      "start": 34.28,
+      "end": 34.62,
+      "prob": 0.996
+     },
+     {
+      "word": " then",
+      "start": 34.94,
+      "end": 35.18,
+      "prob": 0.991
+     },
+     {
+      "word": " I",
+      "start": 35.18,
+      "end": 35.4,
+      "prob": 0.996
+     },
+     {
+      "word": " will",
+      "start": 35.4,
+      "end": 35.66,
+      "prob": 0.994
+     },
+     {
+      "word": " give",
+      "start": 35.66,
+      "end": 35.92,
+      "prob": 0.998
+     },
+     {
+      "word": " you",
+      "start": 35.92,
+      "end": 36.18,
+      "prob": 0.995
+     },
+     {
+      "word": " my",
+      "start": 36.18,
+      "end": 36.4,
+      "prob": 0.987
+     },
+     {
+      "word": " circumference.",
+      "start": 36.4,
+      "end": 37.02,
+      "prob": 0.891
+     }
+    ]
+   },
+   {
+    "id": 8,
+    "start": 37.26,
+    "end": 40.68,
+    "text": " If I'm a sine wave, then you can set on all my engines.",
+    "avg_logprob": -0.1957,
+    "no_speech_prob": 0.0187,
+    "words": [
+     {
+      "word": " If",
+      "start": 37.26,
+      "end": 37.36,
+      "prob": 0.987
+     },
+     {
+      "word": " I'm",
+      "start": 37.36,
+      "end": 37.96,
+      "prob": 0.998
+     },
+     {
+      "word": " a",
+      "start": 37.96,
+      "end": 37.96,
+      "prob": 0.992
+     },
+     {
+      "word": " sine",
+      "start": 37.96,
+      "end": 38.24,
+      "prob": 0.883
+     },
+     {
+      "word": " wave,",
+      "start": 38.24,
+      "end": 38.56,
+      "prob": 0.945
+     },
+     {
+      "word": " then",
+      "start": 38.74,
+      "end": 38.86,
+      "prob": 0.992
+     },
+     {
+      "word": " you",
+      "start": 38.86,
+      "end": 39.08,
+      "prob": 0.996
+     },
+     {
+      "word": " can",
+      "start": 39.08,
+      "end": 39.34,
+      "prob": 0.999
+     },
+     {
+      "word": " set",
+      "start": 39.34,
+      "end": 39.6,
+      "prob": 0.391
+     },
+     {
+      "word": " on",
+      "start": 39.6,
+      "end": 39.86,
+      "prob": 0.893
+     },
+     {
+      "word": " all",
+      "start": 39.86,
+      "end": 40.1,
+      "prob": 0.987
+     },
+     {
+      "word": " my",
+      "start": 40.1,
+      "end": 40.32,
+      "prob": 0.98
+     },
+     {
+      "word": " engines.",
+      "start": 40.32,
+      "end": 40.68,
+      "prob": 0.398
+     }
+    ]
+   },
+   {
+    "id": 9,
+    "start": 40.78,
+    "end": 43.96,
+    "text": " If I approach infinity, then you can be my limitation.",
+    "avg_logprob": -0.1957,
+    "no_speech_prob": 0.0187,
+    "words": [
+     {
+      "word": " If",
+      "start": 40.78,
+      "end": 41.04,
+      "prob": 0.99
+     },
+     {
+      "word": " I",
+      "start": 41.04,
+      "end": 41.16,
+      "prob": 0.996
+     },
+     {
+      "word": " approach",
+      "start": 41.16,
+      "end": 41.48,
+      "prob": 0.885
+     },
+     {
+      "word": " infinity,",
+      "start": 41.48,
+      "end": 41.78,
+      "prob": 0.979
+     },
+     {
+      "word": " then",
+      "start": 42.26,
+      "end": 42.6,
+      "prob": 0.996
+     },
+     {
+      "word": " you",
+      "start": 42.6,
+      "end": 42.78,
+      "prob": 0.999
+     },
+     {
+      "word": " can",
+      "start": 42.78,
+      "end": 43.02,
+      "prob": 0.998
+     },
+     {
+      "word": " be",
+      "start": 43.02,
+      "end": 43.2,
+      "prob": 0.997
+     },
+     {
+      "word": " my",
+      "start": 43.2,
+      "end": 43.56,
+      "prob": 0.997
+     },
+     {
+      "word": " limitation.",
+      "start": 43.56,
+      "end": 43.96,
+      "prob": 0.684
+     }
+    ]
+   },
+   {
+    "id": 10,
+    "start": 43.96,
+    "end": 49.44,
+    "text": " Switch my current to AC to DC and unwind my vision.",
+    "avg_logprob": -0.2689,
+    "no_speech_prob": 0.0247,
+    "words": [
+     {
+      "word": " Switch",
+      "start": 43.96,
+      "end": 44.58,
+      "prob": 0.112
+     },
+     {
+      "word": " my",
+      "start": 44.58,
+      "end": 45.12,
+      "prob": 0.946
+     },
+     {
+      "word": " current",
+      "start": 45.12,
+      "end": 45.84,
+      "prob": 0.979
+     },
+     {
+      "word": " to",
+      "start": 45.84,
+      "end": 46.24,
+      "prob": 0.757
+     },
+     {
+      "word": " AC",
+      "start": 46.24,
+      "end": 46.62,
+      "prob": 0.96
+     },
+     {
+      "word": " to",
+      "start": 46.62,
+      "end": 47.1,
+      "prob": 0.8
+     },
+     {
+      "word": " DC",
+      "start": 47.1,
+      "end": 47.54,
+      "prob": 0.99
+     },
+     {
+      "word": " and",
+      "start": 47.54,
+      "end": 47.94,
+      "prob": 0.683
+     },
+     {
+      "word": " unwind",
+      "start": 47.94,
+      "end": 48.36,
+      "prob": 0.838
+     },
+     {
+      "word": " my",
+      "start": 48.36,
+      "end": 48.82,
+      "prob": 0.987
+     },
+     {
+      "word": " vision.",
+      "start": 48.82,
+      "end": 49.44,
+      "prob": 0.979
+     }
+    ]
+   },
+   {
+    "id": 11,
+    "start": 49.58,
+    "end": 51.82,
+    "text": " So dizzy, so dizzy, oh boy.",
+    "avg_logprob": -0.2689,
+    "no_speech_prob": 0.0247,
+    "words": [
+     {
+      "word": " So",
+      "start": 49.58,
+      "end": 49.88,
+      "prob": 0.922
+     },
+     {
+      "word": " dizzy,",
+      "start": 49.88,
+      "end": 50.28,
+      "prob": 0.971
+     },
+     {
+      "word": " so",
+      "start": 50.52,
+      "end": 50.8,
+      "prob": 0.944
+     },
+     {
+      "word": " dizzy,",
+      "start": 50.8,
+      "end": 51.26,
+      "prob": 0.997
+     },
+     {
+      "word": " oh",
+      "start": 51.38,
+      "end": 51.58,
+      "prob": 0.233
+     },
+     {
+      "word": " boy.",
+      "start": 51.58,
+      "end": 51.82,
+      "prob": 0.251
+     }
+    ]
+   },
+   {
+    "id": 12,
+    "start": 51.96,
+    "end": 56.88,
+    "text": " We can travel to AD to BC and we can unite.",
+    "avg_logprob": -0.2689,
+    "no_speech_prob": 0.0247,
+    "words": [
+     {
+      "word": " We",
+      "start": 51.96,
+      "end": 52.24,
+      "prob": 0.988
+     },
+     {
+      "word": " can",
+      "start": 52.24,
+      "end": 52.5,
+      "prob": 0.998
+     },
+     {
+      "word": " travel",
+      "start": 52.5,
+      "end": 53.1,
+      "prob": 0.996
+     },
+     {
+      "word": " to",
+      "start": 53.1,
+      "end": 53.6,
+      "prob": 0.962
+     },
+     {
+      "word": " AD",
+      "start": 53.6,
+      "end": 54.02,
+      "prob": 0.691
+     },
+     {
+      "word": " to",
+      "start": 54.02,
+      "end": 54.5,
+      "prob": 0.933
+     },
+     {
+      "word": " BC",
+      "start": 54.5,
+      "end": 54.88,
+      "prob": 0.98
+     },
+     {
+      "word": " and",
+      "start": 54.88,
+      "end": 55.36,
+      "prob": 0.687
+     },
+     {
+      "word": " we",
+      "start": 55.36,
+      "end": 55.72,
+      "prob": 0.874
+     },
+     {
+      "word": " can",
+      "start": 55.72,
+      "end": 56.18,
+      "prob": 0.997
+     },
+     {
+      "word": " unite.",
+      "start": 56.18,
+      "end": 56.88,
+      "prob": 0.987
+     }
+    ]
+   },
+   {
+    "id": 13,
+    "start": 57.1,
+    "end": 58.6,
+    "text": " So deeply, so deeply.",
+    "avg_logprob": -0.2689,
+    "no_speech_prob": 0.0247,
+    "words": [
+     {
+      "word": " So",
+      "start": 57.1,
+      "end": 57.26,
+      "prob": 0.508
+     },
+     {
+      "word": " deeply,",
+      "start": 57.26,
+      "end": 57.64,
+      "prob": 0.978
+     },
+     {
+      "word": " so",
+      "start": 57.94,
+      "end": 58.16,
+      "prob": 0.99
+     },
+     {
+      "word": " deeply.",
+      "start": 58.16,
+      "end": 58.6,
+      "prob": 0.999
+     }
+    ]
+   },
+   {
+    "id": 14,
+    "start": 58.96,
+    "end": 62.6,
+    "text": " If I can live, I can give you all the simulations.",
+    "avg_logprob": -0.2689,
+    "no_speech_prob": 0.0247,
+    "words": [
+     {
+      "word": " If",
+      "start": 58.96,
+      "end": 59.58,
+      "prob": 0.458
+     },
+     {
+      "word": " I",
+      "start": 59.58,
+      "end": 59.88,
+      "prob": 0.967
+     },
+     {
+      "word": " can",
+      "start": 59.88,
+      "end": 60.16,
+      "prob": 0.996
+     },
+     {
+      "word": " live,",
+      "start": 60.16,
+      "end": 60.5,
+      "prob": 0.508
+     },
+     {
+      "word": " I",
+      "start": 60.5,
+      "end": 60.76,
+      "prob": 0.993
+     },
+     {
+      "word": " can",
+      "start": 60.76,
+      "end": 61.02,
+      "prob": 0.998
+     },
+     {
+      "word": " give",
+      "start": 61.02,
+      "end": 61.32,
+      "prob": 0.996
+     },
+     {
+      "word": " you",
+      "start": 61.32,
+      "end": 61.58,
+      "prob": 0.996
+     },
+     {
+      "word": " all",
+      "start": 61.58,
+      "end": 61.8,
+      "prob": 0.97
+     },
+     {
+      "word": " the",
+      "start": 61.8,
+      "end": 61.96,
+      "prob": 0.774
+     },
+     {
+      "word": " simulations.",
+      "start": 61.96,
+      "end": 62.6,
+      "prob": 0.278
+     }
+    ]
+   },
+   {
+    "id": 15,
+    "start": 62.92,
+    "end": 66.18,
+    "text": " Then I can, then I can be your only solace.",
+    "avg_logprob": -0.2689,
+    "no_speech_prob": 0.0247,
+    "words": [
+     {
+      "word": " Then",
+      "start": 62.92,
+      "end": 63.38,
+      "prob": 0.587
+     },
+     {
+      "word": " I",
+      "start": 63.38,
+      "end": 63.58,
+      "prob": 0.266
+     },
+     {
+      "word": " can,",
+      "start": 63.58,
+      "end": 63.82,
+      "prob": 0.998
+     },
+     {
+      "word": " then",
+      "start": 63.86,
+      "end": 64.26,
+      "prob": 0.949
+     },
+     {
+      "word": " I",
+      "start": 64.26,
+      "end": 64.4,
+      "prob": 0.658
+     },
+     {
+      "word": " can",
+      "start": 64.4,
+      "end": 64.76,
+      "prob": 0.999
+     },
+     {
+      "word": " be",
+      "start": 64.76,
+      "end": 65.08,
+      "prob": 0.762
+     },
+     {
+      "word": " your",
+      "start": 65.08,
+      "end": 65.32,
+      "prob": 0.85
+     },
+     {
+      "word": " only",
+      "start": 65.32,
+      "end": 65.64,
+      "prob": 0.985
+     },
+     {
+      "word": " solace.",
+      "start": 65.64,
+      "end": 66.18,
+      "prob": 0.744
+     }
+    ]
+   },
+   {
+    "id": 16,
+    "start": 66.18,
+    "end": 68.38,
+    "text": " But surely, I can make you happy.",
+    "avg_logprob": -0.2689,
+    "no_speech_prob": 0.0247,
+    "words": [
+     {
+      "word": " But",
+      "start": 66.18,
+      "end": 66.3,
+      "prob": 0.351
+     },
+     {
+      "word": " surely,",
+      "start": 66.3,
+      "end": 66.7,
+      "prob": 0.713
+     },
+     {
+      "word": " I",
+      "start": 66.76,
+      "end": 67.2,
+      "prob": 0.971
+     },
+     {
+      "word": " can",
+      "start": 67.2,
+      "end": 67.5,
+      "prob": 0.999
+     },
+     {
+      "word": " make",
+      "start": 67.5,
+      "end": 67.8,
+      "prob": 0.989
+     },
+     {
+      "word": " you",
+      "start": 67.8,
+      "end": 68.0,
+      "prob": 0.998
+     },
+     {
+      "word": " happy.",
+      "start": 68.0,
+      "end": 68.38,
+      "prob": 0.998
+     }
+    ]
+   },
+   {
+    "id": 17,
+    "start": 68.44,
+    "end": 70.2,
+    "text": " I will run the EXECUTION.",
+    "avg_logprob": -0.2689,
+    "no_speech_prob": 0.0247,
+    "words": [
+     {
+      "word": " I",
+      "start": 68.44,
+      "end": 68.66,
+      "prob": 0.856
+     },
+     {
+      "word": " will",
+      "start": 68.66,
+      "end": 68.9,
+      "prob": 0.974
+     },
+     {
+      "word": " run",
+      "start": 68.9,
+      "end": 69.2,
+      "prob": 0.891
+     },
+     {
+      "word": " the",
+      "start": 69.2,
+      "end": 69.3,
+      "prob": 0.146
+     },
+     {
+      "word": " EXECUTION.",
+      "start": 69.3,
+      "end": 70.2,
+      "prob": 0.72
+     }
+    ]
+   },
+   {
+    "id": 18,
+    "start": 70.24,
+    "end": 73.48,
+    "text": " Though we are trapped in this strange, strange simulation.",
+    "avg_logprob": -0.2689,
+    "no_speech_prob": 0.0247,
+    "words": [
+     {
+      "word": " Though",
+      "start": 70.24,
+      "end": 70.54,
+      "prob": 0.001
+     },
+     {
+      "word": " we",
+      "start": 70.54,
+      "end": 71.02,
+      "prob": 0.621
+     },
+     {
+      "word": " are",
+      "start": 71.02,
+      "end": 71.18,
+      "prob": 0.951
+     },
+     {
+      "word": " trapped",
+      "start": 71.18,
+      "end": 71.62,
+      "prob": 0.659
+     },
+     {
+      "word": " in",
+      "start": 71.62,
+      "end": 71.96,
+      "prob": 0.993
+     },
+     {
+      "word": " this",
+      "start": 71.96,
+      "end": 72.16,
+      "prob": 0.554
+     },
+     {
+      "word": " strange,",
+      "start": 72.16,
+      "end": 72.5,
+      "prob": 0.641
+     },
+     {
+      "word": " strange",
+      "start": 72.56,
+      "end": 72.86,
+      "prob": 0.998
+     },
+     {
+      "word": " simulation.",
+      "start": 72.86,
+      "end": 73.48,
+      "prob": 0.96
+     }
+    ]
+   },
+   {
+    "id": 19,
+    "start": 73.96,
+    "end": 77.4,
+    "text": " If I'm an eggplant, then I will give you my nutrients.",
+    "avg_logprob": -0.1489,
+    "no_speech_prob": 0.0023,
+    "words": [
+     {
+      "word": " If",
+      "start": 73.96,
+      "end": 74.3,
+      "prob": 0.812
+     },
+     {
+      "word": " I'm",
+      "start": 74.3,
+      "end": 74.88,
+      "prob": 0.974
+     },
+     {
+      "word": " an",
+      "start": 74.88,
+      "end": 75.0,
+      "prob": 0.962
+     },
+     {
+      "word": " eggplant,",
+      "start": 75.0,
+      "end": 75.32,
+      "prob": 0.996
+     },
+     {
+      "word": " then",
+      "start": 75.68,
+      "end": 75.9,
+      "prob": 0.943
+     },
+     {
+      "word": " I",
+      "start": 75.9,
+      "end": 76.08,
+      "prob": 0.99
+     },
+     {
+      "word": " will",
+      "start": 76.08,
+      "end": 76.26,
+      "prob": 0.964
+     },
+     {
+      "word": " give",
+      "start": 76.26,
+      "end": 76.5,
+      "prob": 0.997
+     },
+     {
+      "word": " you",
+      "start": 76.5,
+      "end": 76.78,
+      "prob": 0.997
+     },
+     {
+      "word": " my",
+      "start": 76.78,
+      "end": 77.04,
+      "prob": 0.955
+     },
+     {
+      "word": " nutrients.",
+      "start": 77.04,
+      "end": 77.4,
+      "prob": 0.186
+     }
+    ]
+   },
+   {
+    "id": 20,
+    "start": 77.72,
+    "end": 80.92,
+    "text": " If I'm a tomato, then I will give you antioxidants.",
+    "avg_logprob": -0.1489,
+    "no_speech_prob": 0.0023,
+    "words": [
+     {
+      "word": " If",
+      "start": 77.72,
+      "end": 77.98,
+      "prob": 0.986
+     },
+     {
+      "word": " I'm",
+      "start": 77.98,
+      "end": 78.62,
+      "prob": 0.997
+     },
+     {
+      "word": " a",
+      "start": 78.62,
+      "end": 78.64,
+      "prob": 0.997
+     },
+     {
+      "word": " tomato,",
+      "start": 78.64,
+      "end": 79.02,
+      "prob": 0.998
+     },
+     {
+      "word": " then",
+      "start": 79.18,
+      "end": 79.5,
+      "prob": 0.992
+     },
+     {
+      "word": " I",
+      "start": 79.5,
+      "end": 79.74,
+      "prob": 0.996
+     },
+     {
+      "word": " will",
+      "start": 79.74,
+      "end": 79.98,
+      "prob": 0.992
+     },
+     {
+      "word": " give",
+      "start": 79.98,
+      "end": 80.18,
+      "prob": 0.997
+     },
+     {
+      "word": " you",
+      "start": 80.18,
+      "end": 80.44,
+      "prob": 0.995
+     },
+     {
+      "word": " antioxidants.",
+      "start": 80.44,
+      "end": 80.92,
+      "prob": 0.715
+     }
+    ]
+   },
+   {
+    "id": 21,
+    "start": 81.38,
+    "end": 84.86,
+    "text": " If I'm a tabby cat, then I will purify your enjoyment.",
+    "avg_logprob": -0.1489,
+    "no_speech_prob": 0.0023,
+    "words": [
+     {
+      "word": " If",
+      "start": 81.38,
+      "end": 81.7,
+      "prob": 0.994
+     },
+     {
+      "word": " I'm",
+      "start": 81.7,
+      "end": 82.3,
+      "prob": 0.998
+     },
+     {
+      "word": " a",
+      "start": 82.3,
+      "end": 82.32,
+      "prob": 0.988
+     },
+     {
+      "word": " tabby",
+      "start": 82.32,
+      "end": 82.64,
+      "prob": 0.882
+     },
+     {
+      "word": " cat,",
+      "start": 82.64,
+      "end": 82.86,
+      "prob": 0.994
+     },
+     {
+      "word": " then",
+      "start": 83.06,
+      "end": 83.24,
+      "prob": 0.992
+     },
+     {
+      "word": " I",
+      "start": 83.24,
+      "end": 83.48,
+      "prob": 0.998
+     },
+     {
+      "word": " will",
+      "start": 83.48,
+      "end": 83.64,
+      "prob": 0.992
+     },
+     {
+      "word": " purify",
+      "start": 83.64,
+      "end": 84.06,
+      "prob": 0.341
+     },
+     {
+      "word": " your",
+      "start": 84.06,
+      "end": 84.4,
+      "prob": 0.385
+     },
+     {
+      "word": " enjoyment.",
+      "start": 84.4,
+      "end": 84.86,
+      "prob": 0.414
+     }
+    ]
+   },
+   {
+    "id": 22,
+    "start": 85.06,
+    "end": 88.52,
+    "text": " If I'm the only god, then you're the proof of my existence.",
+    "avg_logprob": -0.1489,
+    "no_speech_prob": 0.0023,
+    "words": [
+     {
+      "word": " If",
+      "start": 85.06,
+      "end": 85.32,
+      "prob": 0.993
+     },
+     {
+      "word": " I'm",
+      "start": 85.32,
+      "end": 85.88,
+      "prob": 0.997
+     },
+     {
+      "word": " the",
+      "start": 85.88,
+      "end": 86.0,
+      "prob": 0.873
+     },
+     {
+      "word": " only",
+      "start": 86.0,
+      "end": 86.3,
+      "prob": 0.97
+     },
+     {
+      "word": " god,",
+      "start": 86.3,
+      "end": 86.6,
+      "prob": 0.336
+     },
+     {
+      "word": " then",
+      "start": 86.76,
+      "end": 86.9,
+      "prob": 0.996
+     },
+     {
+      "word": " you're",
+      "start": 86.9,
+      "end": 87.16,
+      "prob": 0.976
+     },
+     {
+      "word": " the",
+      "start": 87.16,
+      "end": 87.28,
+      "prob": 0.993
+     },
+     {
+      "word": " proof",
+      "start": 87.28,
+      "end": 87.62,
+      "prob": 0.998
+     },
+     {
+      "word": " of",
+      "start": 87.62,
+      "end": 87.84,
+      "prob": 0.998
+     },
+     {
+      "word": " my",
+      "start": 87.84,
+      "end": 88.06,
+      "prob": 0.996
+     },
+     {
+      "word": " existence.",
+      "start": 88.06,
+      "end": 88.52,
+      "prob": 0.994
+     }
+    ]
+   },
+   {
+    "id": 23,
+    "start": 88.88,
+    "end": 93.44,
+    "text": " Switch my gender to F to M and then do whatever.",
+    "avg_logprob": -0.1489,
+    "no_speech_prob": 0.0023,
+    "words": [
+     {
+      "word": " Switch",
+      "start": 88.88,
+      "end": 88.96,
+      "prob": 0.95
+     },
+     {
+      "word": " my",
+      "start": 88.96,
+      "end": 89.4,
+      "prob": 0.989
+     },
+     {
+      "word": " gender",
+      "start": 89.4,
+      "end": 90.02,
+      "prob": 0.975
+     },
+     {
+      "word": " to",
+      "start": 90.02,
+      "end": 90.5,
+      "prob": 0.617
+     },
+     {
+      "word": " F",
+      "start": 90.5,
+      "end": 90.98,
+      "prob": 0.646
+     },
+     {
+      "word": " to",
+      "start": 90.98,
+      "end": 91.44,
+      "prob": 0.396
+     },
+     {
+      "word": " M",
+      "start": 91.44,
+      "end": 91.86,
+      "prob": 0.888
+     },
+     {
+      "word": " and",
+      "start": 91.86,
+      "end": 92.2,
+      "prob": 0.386
+     },
+     {
+      "word": " then",
+      "start": 92.2,
+      "end": 92.4,
+      "prob": 0.957
+     },
+     {
+      "word": " do",
+      "start": 92.4,
+      "end": 92.66,
+      "prob": 0.994
+     },
+     {
+      "word": " whatever.",
+      "start": 92.66,
+      "end": 93.44,
+      "prob": 0.982
+     }
+    ]
+   },
+   {
+    "id": 24,
+    "start": 93.92,
+    "end": 99.36,
+    "text": " From AM to PM, I will switch my role to S to M.",
+    "avg_logprob": -0.1489,
+    "no_speech_prob": 0.0023,
+    "words": [
+     {
+      "word": " From",
+      "start": 93.92,
+      "end": 94.22,
+      "prob": 0.987
+     },
+     {
+      "word": " AM",
+      "start": 94.22,
+      "end": 94.7,
+      "prob": 0.135
+     },
+     {
+      "word": " to",
+      "start": 94.7,
+      "end": 95.12,
+      "prob": 0.995
+     },
+     {
+      "word": " PM,",
+      "start": 95.12,
+      "end": 95.68,
+      "prob": 0.994
+     },
+     {
+      "word": " I",
+      "start": 95.74,
+      "end": 95.94,
+      "prob": 0.843
+     },
+     {
+      "word": " will",
+      "start": 95.94,
+      "end": 96.06,
+      "prob": 0.987
+     },
+     {
+      "word": " switch",
+      "start": 96.06,
+      "end": 96.38,
+      "prob": 0.994
+     },
+     {
+      "word": " my",
+      "start": 96.38,
+      "end": 96.86,
+      "prob": 0.996
+     },
+     {
+      "word": " role",
+      "start": 96.86,
+      "end": 97.36,
+      "prob": 0.828
+     },
+     {
+      "word": " to",
+      "start": 97.36,
+      "end": 97.96,
+      "prob": 0.912
+     },
+     {
+      "word": " S",
+      "start": 97.96,
+      "end": 98.42,
+      "prob": 0.98
+     },
+     {
+      "word": " to",
+      "start": 98.42,
+      "end": 98.84,
+      "prob": 0.995
+     },
+     {
+      "word": " M.",
+      "start": 98.84,
+      "end": 99.36,
+      "prob": 0.978
+     }
+    ]
+   },
+   {
+    "id": 25,
+    "start": 99.38,
+    "end": 103.22,
+    "text": " So we can enter the trance, the trance.",
+    "avg_logprob": -0.1489,
+    "no_speech_prob": 0.0023,
+    "words": [
+     {
+      "word": " So",
+      "start": 99.38,
+      "end": 99.58,
+      "prob": 0.946
+     },
+     {
+      "word": " we",
+      "start": 99.58,
+      "end": 100.04,
+      "prob": 0.484
+     },
+     {
+      "word": " can",
+      "start": 100.04,
+      "end": 100.56,
+      "prob": 0.996
+     },
+     {
+      "word": " enter",
+      "start": 100.56,
+      "end": 101.16,
+      "prob": 0.855
+     },
+     {
+      "word": " the",
+      "start": 101.16,
+      "end": 101.64,
+      "prob": 0.979
+     },
+     {
+      "word": " trance,",
+      "start": 101.64,
+      "end": 102.3,
+      "prob": 0.866
+     },
+     {
+      "word": " the",
+      "start": 102.3,
+      "end": 102.52,
+      "prob": 0.989
+     },
+     {
+      "word": " trance.",
+      "start": 102.52,
+      "end": 103.22,
+      "prob": 0.998
+     }
+    ]
+   }
+  ]
+ },
+ "small_en_tail_attempts": {
+  "discarded_hallucination_pass": [
+   {
+    "start": 130.14,
+    "end": 155.06,
+    "text": " Make some ILLEGAL ARGUMENTS. EXECUTION. EXECUTION. EXECUTION. EXECUTION. EXECUTION. EXECUTION."
+   },
+   {
+    "start": 181.1,
+    "end": 185.04,
+    "text": " EXECUTION. EXECUTION. EXECUTION. EXECUTION."
+   },
+   {
+    "start": 185.04,
+    "end": 211.88,
+    "text": " EXECUTION. EXECUTION. EXECUTION. EXECUTION. EXECUTION. EXECUTION. EXECUTION. EXECUTION. EXECUTION. EXECUTION. EXECUTION. EXECUTION. EXECUTION. EXECUTION. EXECUTION. EXECUTION. EXECUTION. EXECUTION. EXECUTION. EXECUTION. EXECUTION. EXECUTION. EXECUTION. EXECUTION. EXECUTION. EXECUTION. EXECUTION. EXECUTION. EXECUTION. EXECUTION. EXECUTION. EXECUTION. EXECUTION. EXECUTION. EXECUTION. EXECUTION. EXECUTION. EXECUTION. EXECUTION. EXECUTION. EXECUTION. EXECUTION. EXECUTION. EXECUTION. EXECUTION. EXECUTION. EXECUTION. EXECUTION. EXECUTION. EXECUTION. EXECUTION. EXECUTION. EXECUTION. EXECUTION. EXECUTION. EXECUTION"
+   }
+  ],
+  "chunked_partial_segments": [
+   {
+    "chunk": [
+     102.0,
+     112.0
+    ],
+    "start": 103.32,
+    "end": 111.98,
+    "text": " If I can live, I can feel your vibrations and I can bend, I can finally be convinced, I know you have to",
+    "avg_logprob": -0.6227,
+    "no_speech_prob": 0.5754,
+    "words": [
+     {
+      "word": " If",
+      "start": 103.32,
+      "end": 103.88,
+      "prob": 0.113
+     },
+     {
+      "word": " I",
+      "start": 103.88,
+      "end": 104.3,
+      "prob": 0.905
+     },
+     {
+      "word": " can",
+      "start": 104.3,
+      "end": 104.54,
+      "prob": 0.969
+     },
+     {
+      "word": " live,",
+      "start": 104.54,
+      "end": 104.8,
+      "prob": 0.162
+     },
+     {
+      "word": " I",
+      "start": 105.02,
+      "end": 105.22,
+      "prob": 0.971
+     },
+     {
+      "word": " can",
+      "start": 105.22,
+      "end": 105.44,
+      "prob": 0.995
+     },
+     {
+      "word": " feel",
+      "start": 105.44,
+      "end": 105.76,
+      "prob": 0.841
+     },
+     {
+      "word": " your",
+      "start": 105.76,
+      "end": 106.28,
+      "prob": 0.97
+     },
+     {
+      "word": " vibrations",
+      "start": 106.28,
+      "end": 107.04,
+      "prob": 0.989
+     },
+     {
+      "word": " and",
+      "start": 107.04,
+      "end": 107.72,
+      "prob": 0.163
+     },
+     {
+      "word": " I",
+      "start": 107.72,
+      "end": 108.0,
+      "prob": 0.784
+     },
+     {
+      "word": " can",
+      "start": 108.0,
+      "end": 108.24,
+      "prob": 0.988
+     },
+     {
+      "word": " bend,",
+      "start": 108.24,
+      "end": 108.58,
+      "prob": 0.18
+     },
+     {
+      "word": " I",
+      "start": 108.86,
+      "end": 108.94,
+      "prob": 0.923
+     },
+     {
+      "word": " can",
+      "start": 108.94,
+      "end": 109.14,
+      "prob": 0.997
+     },
+     {
+      "word": " finally",
+      "start": 109.14,
+      "end": 109.98,
+      "prob": 0.922
+     },
+     {
+      "word": " be",
+      "start": 109.98,
+      "end": 110.34,
+      "prob": 0.686
+     },
+     {
+      "word": " convinced,",
+      "start": 110.34,
+      "end": 110.74,
+      "prob": 0.69
+     },
+     {
+      "word": " I",
+      "start": 110.94,
+      "end": 111.0,
+      "prob": 0.18
+     },
+     {
+      "word": " know",
+      "start": 111.0,
+      "end": 111.36,
+      "prob": 0.786
+     },
+     {
+      "word": " you",
+      "start": 111.36,
+      "end": 111.66,
+      "prob": 0.958
+     },
+     {
+      "word": " have",
+      "start": 111.66,
+      "end": 111.88,
+      "prob": 0.863
+     },
+     {
+      "word": " to",
+      "start": 111.88,
+      "end": 111.98,
+      "prob": 0.973
+     }
+    ]
+   },
+   {
+    "chunk": [
+     112.0,
+     122.0
+    ],
+    "start": 112.0,
+    "end": 114.0,
+    "text": " You have left, you have left, you have left",
+    "avg_logprob": -0.0993,
+    "no_speech_prob": 0.4327,
+    "words": [
+     {
+      "word": " You",
+      "start": 112.0,
+      "end": 112.14,
+      "prob": 0.146
+     },
+     {
+      "word": " have",
+      "start": 112.14,
+      "end": 112.22,
+      "prob": 0.896
+     },
+     {
+      "word": " left,",
+      "start": 112.22,
+      "end": 112.3,
+      "prob": 0.344
+     },
+     {
+      "word": " you",
+      "start": 112.3,
+      "end": 112.62,
+      "prob": 0.912
+     },
+     {
+      "word": " have",
+      "start": 112.62,
+      "end": 112.82,
+      "prob": 0.997
+     },
+     {
+      "word": " left,",
+      "start": 112.82,
+      "end": 113.1,
+      "prob": 0.989
+     },
+     {
+      "word": " you",
+      "start": 113.1,
+      "end": 113.54,
+      "prob": 0.898
+     },
+     {
+      "word": " have",
+      "start": 113.54,
+      "end": 113.74,
+      "prob": 0.997
+     },
+     {
+      "word": " left",
+      "start": 113.74,
+      "end": 114.0,
+      "prob": 0.985
+     }
+    ]
+   },
+   {
+    "chunk": [
+     112.0,
+     122.0
+    ],
+    "start": 115.0,
+    "end": 116.7,
+    "text": " You have left, you have left, you have left",
+    "avg_logprob": -0.0993,
+    "no_speech_prob": 0.4327,
+    "words": [
+     {
+      "word": " You",
+      "start": 115.0,
+      "end": 115.34,
+      "prob": 0.343
+     },
+     {
+      "word": " have",
+      "start": 115.34,
+      "end": 115.58,
+      "prob": 0.994
+     },
+     {
+      "word": " left,",
+      "start": 115.58,
+      "end": 115.86,
+      "prob": 0.968
+     },
+     {
+      "word": " you",
+      "start": 115.86,
+      "end": 116.24,
+      "prob": 0.979
+     },
+     {
+      "word": " have",
+      "start": 116.24,
+      "end": 116.24,
+      "prob": 0.997
+     },
+     {
+      "word": " left,",
+      "start": 116.24,
+      "end": 116.24,
+      "prob": 0.978
+     },
+     {
+      "word": " you",
+      "start": 116.24,
+      "end": 116.3,
+      "prob": 0.959
+     },
+     {
+      "word": " have",
+      "start": 116.3,
+      "end": 116.54,
+      "prob": 0.996
+     },
+     {
+      "word": " left",
+      "start": 116.54,
+      "end": 116.7,
+      "prob": 0.78
+     }
+    ]
+   },
+   {
+    "chunk": [
+     112.0,
+     122.0
+    ],
+    "start": 116.7,
+    "end": 117.12,
+    "text": " You have left, you have left",
+    "avg_logprob": -0.0993,
+    "no_speech_prob": 0.4327,
+    "words": [
+     {
+      "word": " You",
+      "start": 116.7,
+      "end": 116.7,
+      "prob": 0.541
+     },
+     {
+      "word": " have",
+      "start": 116.7,
+      "end": 116.78,
+      "prob": 0.915
+     },
+     {
+      "word": " left,",
+      "start": 116.78,
+      "end": 116.88,
+      "prob": 0.641
+     },
+     {
+      "word": " you",
+      "start": 117.1,
+      "end": 117.12,
+      "prob": 0.789
+     },
+     {
+      "word": " have",
+      "start": 117.12,
+      "end": 117.12,
+      "prob": 0.965
+     },
+     {
+      "word": " left",
+      "start": 117.12,
+      "end": 117.12,
+      "prob": 0.94
+     }
+    ]
+   },
+   {
+    "chunk": [
+     112.0,
+     122.0
+    ],
+    "start": 117.12,
+    "end": 117.32,
+    "text": " You have left, you have left",
+    "avg_logprob": -0.0993,
+    "no_speech_prob": 0.4327,
+    "words": [
+     {
+      "word": " You",
+      "start": 117.12,
+      "end": 117.18,
+      "prob": 0.128
+     },
+     {
+      "word": " have",
+      "start": 117.18,
+      "end": 117.32,
+      "prob": 0.875
+     },
+     {
+      "word": " left,",
+      "start": 117.32,
+      "end": 117.32,
+      "prob": 0.961
+     },
+     {
+      "word": " you",
+      "start": 117.32,
+      "end": 117.32,
+      "prob": 0.878
+     },
+     {
+      "word": " have",
+      "start": 117.32,
+      "end": 117.32,
+      "prob": 0.979
+     },
+     {
+      "word": " left",
+      "start": 117.32,
+      "end": 117.32,
+      "prob": 0.967
+     }
+    ]
+   },
+   {
+    "chunk": [
+     112.0,
+     122.0
+    ],
+    "start": 117.32,
+    "end": 117.62,
+    "text": " You have left, you have left",
+    "avg_logprob": -0.0993,
+    "no_speech_prob": 0.4327,
+    "words": [
+     {
+      "word": " You",
+      "start": 117.32,
+      "end": 117.32,
+      "prob": 0.276
+     },
+     {
+      "word": " have",
+      "start": 117.32,
+      "end": 117.4,
+      "prob": 0.926
+     },
+     {
+      "word": " left,",
+      "start": 117.4,
+      "end": 117.4,
+      "prob": 0.975
+     },
+     {
+      "word": " you",
+      "start": 117.6,
+      "end": 117.62,
+      "prob": 0.914
+     },
+     {
+      "word": " have",
+      "start": 117.62,
+      "end": 117.62,
+      "prob": 0.984
+     },
+     {
+      "word": " left",
+      "start": 117.62,
+      "end": 117.62,
+      "prob": 0.97
+     }
+    ]
+   },
+   {
+    "chunk": [
+     112.0,
+     122.0
+    ],
+    "start": 117.62,
+    "end": 117.8,
+    "text": " You have left, you have left",
+    "avg_logprob": -0.0993,
+    "no_speech_prob": 0.4327,
+    "words": [
+     {
+      "word": " You",
+      "start": 117.62,
+      "end": 117.62,
+      "prob": 0.594
+     },
+     {
+      "word": " have",
+      "start": 117.62,
+      "end": 117.62,
+      "prob": 0.932
+     },
+     {
+      "word": " left,",
+      "start": 117.62,
+      "end": 117.62,
+      "prob": 0.977
+     },
+     {
+      "word": " you",
+      "start": 117.62,
+      "end": 117.8,
+      "prob": 0.933
+     },
+     {
+      "word": " have",
+      "start": 117.8,
+      "end": 117.8,
+      "prob": 0.991
+     },
+     {
+      "word": " left",
+      "start": 117.8,
+      "end": 117.8,
+      "prob": 0.976
+     }
+    ]
+   },
+   {
+    "chunk": [
+     112.0,
+     122.0
+    ],
+    "start": 117.8,
+    "end": 118.06,
+    "text": " You have left, you have left",
+    "avg_logprob": -0.0993,
+    "no_speech_prob": 0.4327,
+    "words": [
+     {
+      "word": " You",
+      "start": 117.8,
+      "end": 117.94,
+      "prob": 0.729
+     },
+     {
+      "word": " have",
+      "start": 117.94,
+      "end": 118.06,
+      "prob": 0.96
+     },
+     {
+      "word": " left,",
+      "start": 118.06,
+      "end": 118.06,
+      "prob": 0.974
+     },
+     {
+      "word": " you",
+      "start": 118.06,
+      "end": 118.06,
+      "prob": 0.949
+     },
+     {
+      "word": " have",
+      "start": 118.06,
+      "end": 118.06,
+      "prob": 0.992
+     },
+     {
+      "word": " left",
+      "start": 118.06,
+      "end": 118.06,
+      "prob": 0.969
+     }
+    ]
+   },
+   {
+    "chunk": [
+     112.0,
+     122.0
+    ],
+    "start": 118.06,
+    "end": 118.26,
+    "text": " You have left, you have left",
+    "avg_logprob": -0.0993,
+    "no_speech_prob": 0.4327,
+    "words": [
+     {
+      "word": " You",
+      "start": 118.06,
+      "end": 118.06,
+      "prob": 0.808
+     },
+     {
+      "word": " have",
+      "start": 118.06,
+      "end": 118.16,
+      "prob": 0.971
+     },
+     {
+      "word": " left,",
+      "start": 118.16,
+      "end": 118.16,
+      "prob": 0.972
+     },
+     {
+      "word": " you",
+      "start": 118.16,
+      "end": 118.26,
+      "prob": 0.959
+     },
+     {
+      "word": " have",
+      "start": 118.26,
+      "end": 118.26,
+      "prob": 0.993
+     },
+     {
+      "word": " left",
+      "start": 118.26,
+      "end": 118.26,
+      "prob": 0.971
+     }
+    ]
+   },
+   {
+    "chunk": [
+     112.0,
+     122.0
+    ],
+    "start": 118.26,
+    "end": 118.44,
+    "text": " You have left, you have left",
+    "avg_logprob": -0.0993,
+    "no_speech_prob": 0.4327,
+    "words": [
+     {
+      "word": " You",
+      "start": 118.26,
+      "end": 118.4,
+      "prob": 0.868
+     },
+     {
+      "word": " have",
+      "start": 118.4,
+      "end": 118.44,
+      "prob": 0.982
+     },
+     {
+      "word": " left,",
+      "start": 118.44,
+      "end": 118.44,
+      "prob": 0.966
+     },
+     {
+      "word": " you",
+      "start": 118.44,
+      "end": 118.44,
+      "prob": 0.965
+     },
+     {
+      "word": " have",
+      "start": 118.44,
+      "end": 118.44,
+      "prob": 0.994
+     },
+     {
+      "word": " left",
+      "start": 118.44,
+      "end": 118.44,
+      "prob": 0.968
+     }
+    ]
+   },
+   {
+    "chunk": [
+     112.0,
+     122.0
+    ],
+    "start": 118.44,
+    "end": 118.5,
+    "text": " You have left, you have left",
+    "avg_logprob": -0.0993,
+    "no_speech_prob": 0.4327,
+    "words": [
+     {
+      "word": " You",
+      "start": 118.44,
+      "end": 118.44,
+      "prob": 0.876
+     },
+     {
+      "word": " have",
+      "start": 118.44,
+      "end": 118.5,
+      "prob": 0.988
+     },
+     {
+      "word": " left,",
+      "start": 118.5,
+      "end": 118.5,
+      "prob": 0.978
+     },
+     {
+      "word": " you",
+      "start": 118.5,
+      "end": 118.5,
+      "prob": 0.982
+     },
+     {
+      "word": " have",
+      "start": 118.5,
+      "end": 118.5,
+      "prob": 0.993
+     },
+     {
+      "word": " left",
+      "start": 118.5,
+      "end": 118.5,
+      "prob": 0.981
+     }
+    ]
+   },
+   {
+    "chunk": [
+     112.0,
+     122.0
+    ],
+    "start": 118.5,
+    "end": 119.24,
+    "text": " You have left, you have left",
+    "avg_logprob": -0.0993,
+    "no_speech_prob": 0.4327,
+    "words": [
+     {
+      "word": " You",
+      "start": 118.5,
+      "end": 119.08,
+      "prob": 0.9
+     },
+     {
+      "word": " have",
+      "start": 119.08,
+      "end": 119.24,
+      "prob": 0.99
+     },
+     {
+      "word": " left,",
+      "start": 119.24,
+      "end": 119.24,
+      "prob": 0.982
+     },
+     {
+      "word": " you",
+      "start": 119.24,
+      "end": 119.24,
+      "prob": 0.984
+     },
+     {
+      "word": " have",
+      "start": 119.24,
+      "end": 119.24,
+      "prob": 0.995
+     },
+     {
+      "word": " left",
+      "start": 119.24,
+      "end": 119.24,
+      "prob": 0.981
+     }
+    ]
+   },
+   {
+    "chunk": [
+     112.0,
+     122.0
+    ],
+    "start": 119.24,
+    "end": 119.66,
+    "text": " You have left, you have left",
+    "avg_logprob": -0.0993,
+    "no_speech_prob": 0.4327,
+    "words": [
+     {
+      "word": " You",
+      "start": 119.24,
+      "end": 119.24,
+      "prob": 0.908
+     },
+     {
+      "word": " have",
+      "start": 119.24,
+      "end": 119.24,
+      "prob": 0.992
+     },
+     {
+      "word": " left,",
+      "start": 119.24,
+      "end": 119.54,
+      "prob": 0.984
+     },
+     {
+      "word": " you",
+      "start": 119.66,
+      "end": 119.66,
+      "prob": 0.985
+     },
+     {
+      "word": " have",
+      "start": 119.66,
+      "end": 119.66,
+      "prob": 0.996
+     },
+     {
+      "word": " left",
+      "start": 119.66,
+      "end": 119.66,
+      "prob": 0.984
+     }
+    ]
+   },
+   {
+    "chunk": [
+     112.0,
+     122.0
+    ],
+    "start": 119.66,
+    "end": 121.18,
+    "text": " You have left, you have left",
+    "avg_logprob": -0.0993,
+    "no_speech_prob": 0.4327,
+    "words": [
+     {
+      "word": " You",
+      "start": 119.66,
+      "end": 119.98,
+      "prob": 0.916
+     },
+     {
+      "word": " have",
+      "start": 119.98,
+      "end": 119.98,
+      "prob": 0.992
+     },
+     {
+      "word": " left,",
+      "start": 119.98,
+      "end": 119.98,
+      "prob": 0.988
+     },
+     {
+      "word": " you",
+      "start": 119.98,
+      "end": 119.98,
+      "prob": 0.989
+     },
+     {
+      "word": " have",
+      "start": 119.98,
+      "end": 120.6,
+      "prob": 0.996
+     },
+     {
+      "word": " left",
+      "start": 120.6,
+      "end": 121.18,
+      "prob": 0.989
+     }
+    ]
+   },
+   {
+    "chunk": [
+     112.0,
+     122.0
+    ],
+    "start": 121.18,
+    "end": 121.66,
+    "text": " You have left, you have left",
+    "avg_logprob": -0.0993,
+    "no_speech_prob": 0.4327,
+    "words": [
+     {
+      "word": " You",
+      "start": 121.18,
+      "end": 121.18,
+      "prob": 0.914
+     },
+     {
+      "word": " have",
+      "start": 121.18,
+      "end": 121.42,
+      "prob": 0.992
+     },
+     {
+      "word": " left,",
+      "start": 121.42,
+      "end": 121.66,
+      "prob": 0.989
+     },
+     {
+      "word": " you",
+      "start": 121.66,
+      "end": 121.66,
+      "prob": 0.988
+     },
+     {
+      "word": " have",
+      "start": 121.66,
+      "end": 121.66,
+      "prob": 0.996
+     },
+     {
+      "word": " left",
+      "start": 121.66,
+      "end": 121.66,
+      "prob": 0.985
+     }
+    ]
+   },
+   {
+    "chunk": [
+     112.0,
+     122.0
+    ],
+    "start": 121.66,
+    "end": 121.94,
+    "text": " You have left, you have left",
+    "avg_logprob": -0.0993,
+    "no_speech_prob": 0.4327,
+    "words": [
+     {
+      "word": " You",
+      "start": 121.66,
+      "end": 121.94,
+      "prob": 0.926
+     },
+     {
+      "word": " have",
+      "start": 121.94,
+      "end": 121.94,
+      "prob": 0.993
+     },
+     {
+      "word": " left,",
+      "start": 121.94,
+      "end": 121.94,
+      "prob": 0.985
+     },
+     {
+      "word": " you",
+      "start": 121.94,
+      "end": 121.94,
+      "prob": 0.987
+     },
+     {
+      "word": " have",
+      "start": 121.94,
+      "end": 121.94,
+      "prob": 0.996
+     },
+     {
+      "word": " left",
+      "start": 121.94,
+      "end": 121.94,
+      "prob": 0.986
+     }
+    ]
+   },
+   {
+    "chunk": [
+     112.0,
+     122.0
+    ],
+    "start": 121.94,
+    "end": 121.98,
+    "text": " You have left, you have left",
+    "avg_logprob": -0.0993,
+    "no_speech_prob": 0.4327,
+    "words": [
+     {
+      "word": " You",
+      "start": 121.94,
+      "end": 121.98,
+      "prob": 0.912
+     },
+     {
+      "word": " have",
+      "start": 121.98,
+      "end": 121.98,
+      "prob": 0.993
+     },
+     {
+      "word": " left,",
+      "start": 121.98,
+      "end": 121.98,
+      "prob": 0.986
+     },
+     {
+      "word": " you",
+      "start": 121.98,
+      "end": 121.98,
+      "prob": 0.988
+     },
+     {
+      "word": " have",
+      "start": 121.98,
+      "end": 121.98,
+      "prob": 0.996
+     },
+     {
+      "word": " left",
+      "start": 121.98,
+      "end": 121.98,
+      "prob": 0.985
+     }
+    ]
+   },
+   {
+    "chunk": [
+     122.0,
+     132.0
+    ],
+    "start": 122.0,
+    "end": 125.32,
+    "text": " And maybe, maybe, maybe you will miss all this",
+    "avg_logprob": -0.7867,
+    "no_speech_prob": 0.4479,
+    "words": [
+     {
+      "word": " And",
+      "start": 122.0,
+      "end": 122.54,
+      "prob": 0.197
+     },
+     {
+      "word": " maybe,",
+      "start": 122.54,
+      "end": 122.84,
+      "prob": 0.409
+     },
+     {
+      "word": " maybe,",
+      "start": 123.08,
+      "end": 123.54,
+      "prob": 0.807
+     },
+     {
+      "word": " maybe",
+      "start": 124.02,
+      "end": 124.02,
+      "prob": 0.524
+     },
+     {
+      "word": " you",
+      "start": 124.02,
+      "end": 124.16,
+      "prob": 0.489
+     },
+     {
+      "word": " will",
+      "start": 124.16,
+      "end": 124.4,
+      "prob": 0.884
+     },
+     {
+      "word": " miss",
+      "start": 124.4,
+      "end": 124.82,
+      "prob": 0.226
+     },
+     {
+      "word": " all",
+      "start": 124.82,
+      "end": 125.1,
+      "prob": 0.819
+     },
+     {
+      "word": " this",
+      "start": 125.1,
+      "end": 125.32,
+      "prob": 0.778
+     }
+    ]
+   },
+   {
+    "chunk": [
+     122.0,
+     132.0
+    ],
+    "start": 125.32,
+    "end": 128.66,
+    "text": " All that you want in your heart",
+    "avg_logprob": -0.7867,
+    "no_speech_prob": 0.4479,
+    "words": [
+     {
+      "word": " All",
+      "start": 125.32,
+      "end": 125.58,
+      "prob": 0.08
+     },
+     {
+      "word": " that",
+      "start": 125.58,
+      "end": 125.8,
+      "prob": 0.935
+     },
+     {
+      "word": " you",
+      "start": 125.8,
+      "end": 126.24,
+      "prob": 0.985
+     },
+     {
+      "word": " want",
+      "start": 126.24,
+      "end": 126.9,
+      "prob": 0.089
+     },
+     {
+      "word": " in",
+      "start": 126.9,
+      "end": 127.18,
+      "prob": 0.783
+     },
+     {
+      "word": " your",
+      "start": 127.18,
+      "end": 127.58,
+      "prob": 0.994
+     },
+     {
+      "word": " heart",
+      "start": 127.58,
+      "end": 128.66,
+      "prob": 0.805
+     }
+    ]
+   },
+   {
+    "chunk": [
+     122.0,
+     132.0
+    ],
+    "start": 128.66,
+    "end": 131.76,
+    "text": " You have made me so, really",
+    "avg_logprob": -0.7867,
+    "no_speech_prob": 0.4479,
+    "words": [
+     {
+      "word": " You",
+      "start": 128.66,
+      "end": 129.28,
+      "prob": 0.704
+     },
+     {
+      "word": " have",
+      "start": 129.28,
+      "end": 129.48,
+      "prob": 0.338
+     },
+     {
+      "word": " made",
+      "start": 129.48,
+      "end": 130.22,
+      "prob": 0.909
+     },
+     {
+      "word": " me",
+      "start": 130.22,
+      "end": 130.32,
+      "prob": 0.403
+     },
+     {
+      "word": " so,",
+      "start": 130.32,
+      "end": 130.84,
+      "prob": 0.486
+     },
+     {
+      "word": " really",
+      "start": 131.36,
+      "end": 131.76,
+      "prob": 0.783
+     }
+    ]
+   },
+   {
+    "chunk": [
+     132.0,
+     142.0
+    ],
+    "start": 132.0,
+    "end": 133.72,
+    "text": " Who are humans?",
+    "avg_logprob": -0.9779,
+    "no_speech_prob": 0.2769,
+    "words": [
+     {
+      "word": " Who",
+      "start": 132.0,
+      "end": 132.52,
+      "prob": 0.02
+     },
+     {
+      "word": " are",
+      "start": 132.52,
+      "end": 132.72,
+      "prob": 0.945
+     },
+     {
+      "word": " humans?",
+      "start": 132.72,
+      "end": 133.72,
+      "prob": 0.263
+     }
+    ]
+   }
+  ]
+ },
+ "merge_note": "The large-v3 segments end at 103.22 s; combine with timeline_after.json.lines for 103.22-211.9 s."
+}

@@ -1,0 +1,2375 @@
+{
+ "model": "C:\\Users\\Administrator\\Desktop\\项目\\worldExecute（me）\\work\\analysis\\after\\models\\wav2vec2-large-960h-lv60-self",
+ "audio": "C:\\Users\\Administrator\\Desktop\\项目\\worldExecute（me）\\work\\analysis\\after\\vocals_full16k.wav",
+ "blocks": [
+  {
+   "id": "B1",
+   "window": [
+    60.28,
+    74.12
+   ],
+   "text": "IF I CAN GIVE YOU ALL THE STIMULATIONS THEN I CAN THEN I CAN BE YOUR ONLY SATISFACTION IF I CAN MAKE YOU HAPPY I WILL RUN THE EXECUTION THOUGH WE ARE TRAPPED IN THIS STRANGE STRANGE SIMULATION",
+   "label": null,
+   "meta": {
+    "frames": 691,
+    "frame_sec": 0.02003
+   },
+   "words": [],
+   "lines": [
+    {
+     "line_id": "L26",
+     "words": [
+      {
+       "text": "IF",
+       "start": 60.4,
+       "end": 60.56,
+       "conf": 0.317,
+       "line_id": "L26"
+      },
+      {
+       "text": "I",
+       "start": 60.841,
+       "end": 60.861,
+       "conf": 0.713,
+       "line_id": "L26"
+      },
+      {
+       "text": "CAN",
+       "start": 60.981,
+       "end": 61.141,
+       "conf": 0.756,
+       "line_id": "L26"
+      },
+      {
+       "text": "GIVE",
+       "start": 61.241,
+       "end": 61.442,
+       "conf": 0.419,
+       "line_id": "L26"
+      },
+      {
+       "text": "YOU",
+       "start": 61.502,
+       "end": 61.602,
+       "conf": 0.441,
+       "line_id": "L26"
+      },
+      {
+       "text": "ALL",
+       "start": 61.762,
+       "end": 61.862,
+       "conf": 0.067,
+       "line_id": "L26"
+      },
+      {
+       "text": "THE",
+       "start": 61.902,
+       "end": 61.982,
+       "conf": 0.084,
+       "line_id": "L26"
+      },
+      {
+       "text": "STIMULATIONS",
+       "start": 62.143,
+       "end": 63.064,
+       "conf": 0.247,
+       "line_id": "L26"
+      }
+     ]
+    },
+    {
+     "line_id": "L27",
+     "words": [
+      {
+       "text": "THEN",
+       "start": 63.164,
+       "end": 63.405,
+       "conf": 0.146,
+       "line_id": "L27"
+      },
+      {
+       "text": "I",
+       "start": 63.625,
+       "end": 63.645,
+       "conf": 0.089,
+       "line_id": "L27"
+      },
+      {
+       "text": "CAN",
+       "start": 63.745,
+       "end": 63.925,
+       "conf": 0.405,
+       "line_id": "L27"
+      }
+     ]
+    },
+    {
+     "line_id": "L28",
+     "words": [
+      {
+       "text": "THEN",
+       "start": 64.025,
+       "end": 64.366,
+       "conf": 0.159,
+       "line_id": "L28"
+      },
+      {
+       "text": "I",
+       "start": 64.566,
+       "end": 64.586,
+       "conf": 0.038,
+       "line_id": "L28"
+      },
+      {
+       "text": "CAN",
+       "start": 64.726,
+       "end": 64.847,
+       "conf": 0.416,
+       "line_id": "L28"
+      },
+      {
+       "text": "BE",
+       "start": 64.967,
+       "end": 65.067,
+       "conf": 0.456,
+       "line_id": "L28"
+      },
+      {
+       "text": "YOUR",
+       "start": 65.167,
+       "end": 65.327,
+       "conf": 0.214,
+       "line_id": "L28"
+      },
+      {
+       "text": "ONLY",
+       "start": 65.508,
+       "end": 65.728,
+       "conf": 0.217,
+       "line_id": "L28"
+      },
+      {
+       "text": "SATISFACTION",
+       "start": 65.868,
+       "end": 66.649,
+       "conf": 0.993,
+       "line_id": "L28"
+      }
+     ]
+    },
+    {
+     "line_id": "L29",
+     "words": [
+      {
+       "text": "IF",
+       "start": 66.89,
+       "end": 67.01,
+       "conf": 0.287,
+       "line_id": "L29"
+      },
+      {
+       "text": "I",
+       "start": 67.29,
+       "end": 67.31,
+       "conf": 0.098,
+       "line_id": "L29"
+      },
+      {
+       "text": "CAN",
+       "start": 67.43,
+       "end": 67.591,
+       "conf": 0.213,
+       "line_id": "L29"
+      },
+      {
+       "text": "MAKE",
+       "start": 67.711,
+       "end": 67.911,
+       "conf": 0.004,
+       "line_id": "L29"
+      },
+      {
+       "text": "YOU",
+       "start": 67.971,
+       "end": 68.051,
+       "conf": 0.525,
+       "line_id": "L29"
+      },
+      {
+       "text": "HAPPY",
+       "start": 68.151,
+       "end": 68.492,
+       "conf": 0.858,
+       "line_id": "L29"
+      }
+     ]
+    },
+    {
+     "line_id": "L30",
+     "words": [
+      {
+       "text": "I",
+       "start": 68.692,
+       "end": 68.712,
+       "conf": 0.01,
+       "line_id": "L30"
+      },
+      {
+       "text": "WILL",
+       "start": 68.852,
+       "end": 69.073,
+       "conf": 0.018,
+       "line_id": "L30"
+      },
+      {
+       "text": "RUN",
+       "start": 69.113,
+       "end": 69.253,
+       "conf": 0.336,
+       "line_id": "L30"
+      },
+      {
+       "text": "THE",
+       "start": 69.353,
+       "end": 69.433,
+       "conf": 0.018,
+       "line_id": "L30"
+      },
+      {
+       "text": "EXECUTION",
+       "start": 69.634,
+       "end": 70.355,
+       "conf": 0.524,
+       "line_id": "L30"
+      }
+     ]
+    },
+    {
+     "line_id": "L31",
+     "words": [
+      {
+       "text": "THOUGH",
+       "start": 70.535,
+       "end": 70.915,
+       "conf": 0.058,
+       "line_id": "L31"
+      },
+      {
+       "text": "WE",
+       "start": 70.955,
+       "end": 71.056,
+       "conf": 0.006,
+       "line_id": "L31"
+      },
+      {
+       "text": "ARE",
+       "start": 71.216,
+       "end": 71.336,
+       "conf": 0.307,
+       "line_id": "L31"
+      },
+      {
+       "text": "TRAPPED",
+       "start": 71.376,
+       "end": 71.857,
+       "conf": 0.198,
+       "line_id": "L31"
+      }
+     ]
+    },
+    {
+     "line_id": "L32",
+     "words": [
+      {
+       "text": "IN",
+       "start": 71.937,
+       "end": 72.017,
+       "conf": 0.554,
+       "line_id": "L32"
+      },
+      {
+       "text": "THIS",
+       "start": 72.097,
+       "end": 72.297,
+       "conf": 0.274,
+       "line_id": "L32"
+      },
+      {
+       "text": "STRANGE",
+       "start": 72.317,
+       "end": 72.678,
+       "conf": 0.398,
+       "line_id": "L32"
+      },
+      {
+       "text": "STRANGE",
+       "start": 72.778,
+       "end": 73.119,
+       "conf": 0.118,
+       "line_id": "L32"
+      },
+      {
+       "text": "SIMULATION",
+       "start": 73.239,
+       "end": 74.06,
+       "conf": 0.076,
+       "line_id": "L32"
+      }
+     ]
+    }
+   ],
+   "mean_conf": 0.291
+  },
+  {
+   "id": "B2",
+   "window": [
+    73.95,
+    88.99
+   ],
+   "text": "IF IM AN EGGPLANT THEN I WILL GIVE YOU MY NUTRIENTS IF IM A TOMATO THEN I WILL GIVE YOU ANTIOXIDANTS IF IM A TABBY CAT THEN I WILL PURR FOR YOUR ENJOYMENT IF IM THE ONLY GOD THEN YOURE THE PROOF OF MY EXISTENCE",
+   "label": null,
+   "meta": {
+    "frames": 751,
+    "frame_sec": 0.02003
+   },
+   "words": [],
+   "lines": [
+    {
+     "line_id": "L33",
+     "words": [
+      {
+       "text": "IF",
+       "start": 74.15,
+       "end": 74.351,
+       "conf": 0.835,
+       "line_id": "L33"
+      },
+      {
+       "text": "IM",
+       "start": 74.691,
+       "end": 74.891,
+       "conf": 0.996,
+       "line_id": "L33"
+      },
+      {
+       "text": "AN",
+       "start": 75.011,
+       "end": 75.071,
+       "conf": 0.886,
+       "line_id": "L33"
+      },
+      {
+       "text": "EGGPLANT",
+       "start": 75.172,
+       "end": 75.712,
+       "conf": 0.803,
+       "line_id": "L33"
+      }
+     ]
+    },
+    {
+     "line_id": "L34",
+     "words": [
+      {
+       "text": "THEN",
+       "start": 75.772,
+       "end": 75.953,
+       "conf": 0.267,
+       "line_id": "L34"
+      },
+      {
+       "text": "I",
+       "start": 76.113,
+       "end": 76.133,
+       "conf": 0.788,
+       "line_id": "L34"
+      },
+      {
+       "text": "WILL",
+       "start": 76.233,
+       "end": 76.413,
+       "conf": 0.558,
+       "line_id": "L34"
+      },
+      {
+       "text": "GIVE",
+       "start": 76.473,
+       "end": 76.674,
+       "conf": 0.951,
+       "line_id": "L34"
+      },
+      {
+       "text": "YOU",
+       "start": 76.734,
+       "end": 76.814,
+       "conf": 1.0,
+       "line_id": "L34"
+      },
+      {
+       "text": "MY",
+       "start": 76.934,
+       "end": 77.034,
+       "conf": 0.582,
+       "line_id": "L34"
+      },
+      {
+       "text": "NUTRIENTS",
+       "start": 77.174,
+       "end": 77.875,
+       "conf": 0.345,
+       "line_id": "L34"
+      }
+     ]
+    },
+    {
+     "line_id": "L35",
+     "words": [
+      {
+       "text": "IF",
+       "start": 77.955,
+       "end": 78.035,
+       "conf": 0.815,
+       "line_id": "L35"
+      },
+      {
+       "text": "IM",
+       "start": 78.376,
+       "end": 78.576,
+       "conf": 0.561,
+       "line_id": "L35"
+      },
+      {
+       "text": "A",
+       "start": 78.676,
+       "end": 78.696,
+       "conf": 0.037,
+       "line_id": "L35"
+      },
+      {
+       "text": "TOMATO",
+       "start": 78.776,
+       "end": 79.237,
+       "conf": 0.526,
+       "line_id": "L35"
+      }
+     ]
+    },
+    {
+     "line_id": "L36",
+     "words": [
+      {
+       "text": "THEN",
+       "start": 79.457,
+       "end": 79.638,
+       "conf": 0.795,
+       "line_id": "L36"
+      },
+      {
+       "text": "I",
+       "start": 79.798,
+       "end": 79.818,
+       "conf": 0.964,
+       "line_id": "L36"
+      },
+      {
+       "text": "WILL",
+       "start": 79.938,
+       "end": 80.118,
+       "conf": 0.782,
+       "line_id": "L36"
+      },
+      {
+       "text": "GIVE",
+       "start": 80.178,
+       "end": 80.359,
+       "conf": 0.965,
+       "line_id": "L36"
+      },
+      {
+       "text": "YOU",
+       "start": 80.419,
+       "end": 80.499,
+       "conf": 0.99,
+       "line_id": "L36"
+      },
+      {
+       "text": "ANTIOXIDANTS",
+       "start": 80.679,
+       "end": 81.58,
+       "conf": 0.413,
+       "line_id": "L36"
+      }
+     ]
+    },
+    {
+     "line_id": "L37",
+     "words": [
+      {
+       "text": "IF",
+       "start": 81.64,
+       "end": 81.72,
+       "conf": 0.554,
+       "line_id": "L37"
+      },
+      {
+       "text": "IM",
+       "start": 82.101,
+       "end": 82.281,
+       "conf": 0.999,
+       "line_id": "L37"
+      },
+      {
+       "text": "A",
+       "start": 82.381,
+       "end": 82.401,
+       "conf": 0.996,
+       "line_id": "L37"
+      },
+      {
+       "text": "TABBY",
+       "start": 82.481,
+       "end": 82.702,
+       "conf": 0.933,
+       "line_id": "L37"
+      },
+      {
+       "text": "CAT",
+       "start": 82.822,
+       "end": 83.022,
+       "conf": 0.996,
+       "line_id": "L37"
+      }
+     ]
+    },
+    {
+     "line_id": "L38",
+     "words": [
+      {
+       "text": "THEN",
+       "start": 83.162,
+       "end": 83.322,
+       "conf": 0.988,
+       "line_id": "L38"
+      },
+      {
+       "text": "I",
+       "start": 83.503,
+       "end": 83.523,
+       "conf": 0.99,
+       "line_id": "L38"
+      },
+      {
+       "text": "WILL",
+       "start": 83.643,
+       "end": 83.803,
+       "conf": 0.714,
+       "line_id": "L38"
+      },
+      {
+       "text": "PURR",
+       "start": 83.843,
+       "end": 84.003,
+       "conf": 0.427,
+       "line_id": "L38"
+      },
+      {
+       "text": "FOR",
+       "start": 84.083,
+       "end": 84.224,
+       "conf": 0.974,
+       "line_id": "L38"
+      },
+      {
+       "text": "YOUR",
+       "start": 84.344,
+       "end": 84.504,
+       "conf": 0.989,
+       "line_id": "L38"
+      },
+      {
+       "text": "ENJOYMENT",
+       "start": 84.584,
+       "end": 85.185,
+       "conf": 1.0,
+       "line_id": "L38"
+      }
+     ]
+    },
+    {
+     "line_id": "L39",
+     "words": [
+      {
+       "text": "IF",
+       "start": 85.345,
+       "end": 85.445,
+       "conf": 0.999,
+       "line_id": "L39"
+      },
+      {
+       "text": "IM",
+       "start": 85.806,
+       "end": 85.966,
+       "conf": 0.971,
+       "line_id": "L39"
+      },
+      {
+       "text": "THE",
+       "start": 86.046,
+       "end": 86.126,
+       "conf": 0.816,
+       "line_id": "L39"
+      },
+      {
+       "text": "ONLY",
+       "start": 86.186,
+       "end": 86.387,
+       "conf": 0.954,
+       "line_id": "L39"
+      },
+      {
+       "text": "GOD",
+       "start": 86.507,
+       "end": 86.767,
+       "conf": 0.562,
+       "line_id": "L39"
+      }
+     ]
+    },
+    {
+     "line_id": "L40",
+     "words": [
+      {
+       "text": "THEN",
+       "start": 86.847,
+       "end": 87.007,
+       "conf": 0.851,
+       "line_id": "L40"
+      },
+      {
+       "text": "YOURE",
+       "start": 87.087,
+       "end": 87.288,
+       "conf": 0.992,
+       "line_id": "L40"
+      },
+      {
+       "text": "THE",
+       "start": 87.348,
+       "end": 87.428,
+       "conf": 0.916,
+       "line_id": "L40"
+      },
+      {
+       "text": "PROOF",
+       "start": 87.508,
+       "end": 87.748,
+       "conf": 0.997,
+       "line_id": "L40"
+      },
+      {
+       "text": "OF",
+       "start": 87.869,
+       "end": 87.949,
+       "conf": 1.0,
+       "line_id": "L40"
+      },
+      {
+       "text": "MY",
+       "start": 88.049,
+       "end": 88.149,
+       "conf": 0.999,
+       "line_id": "L40"
+      },
+      {
+       "text": "EXISTENCE",
+       "start": 88.349,
+       "end": 88.87,
+       "conf": 0.992,
+       "line_id": "L40"
+      }
+     ]
+    }
+   ],
+   "mean_conf": 0.81
+  },
+  {
+   "id": "B3",
+   "window": [
+    88.72,
+    103.55
+   ],
+   "text": "SWITCH MY GENDER TO F TO M AND THEN DO WHATEVER FROM AM TO PM OH MY SWITCH ROLE TO S TO M SO WE CAN ENTER THE TRANCE THE TRANCE",
+   "label": null,
+   "meta": {
+    "frames": 741,
+    "frame_sec": 0.02001
+   },
+   "words": [],
+   "lines": [
+    {
+     "line_id": "L41",
+     "words": [
+      {
+       "text": "SWITCH",
+       "start": 88.9,
+       "end": 89.22,
+       "conf": 0.302,
+       "line_id": "L41"
+      },
+      {
+       "text": "MY",
+       "start": 89.4,
+       "end": 89.521,
+       "conf": 0.895,
+       "line_id": "L41"
+      },
+      {
+       "text": "GENDER",
+       "start": 89.821,
+       "end": 90.201,
+       "conf": 0.68,
+       "line_id": "L41"
+      }
+     ]
+    },
+    {
+     "line_id": "L42",
+     "words": [
+      {
+       "text": "TO",
+       "start": 90.481,
+       "end": 90.561,
+       "conf": 0.981,
+       "line_id": "L42"
+      },
+      {
+       "text": "F",
+       "start": 91.242,
+       "end": 91.262,
+       "conf": 0.197,
+       "line_id": "L42"
+      },
+      {
+       "text": "TO",
+       "start": 91.462,
+       "end": 91.542,
+       "conf": 0.966,
+       "line_id": "L42"
+      },
+      {
+       "text": "M",
+       "start": 91.962,
+       "end": 91.982,
+       "conf": 0.053,
+       "line_id": "L42"
+      }
+     ]
+    },
+    {
+     "line_id": "L43",
+     "words": [
+      {
+       "text": "AND",
+       "start": 92.202,
+       "end": 92.362,
+       "conf": 0.604,
+       "line_id": "L43"
+      },
+      {
+       "text": "THEN",
+       "start": 92.382,
+       "end": 92.523,
+       "conf": 0.137,
+       "line_id": "L43"
+      },
+      {
+       "text": "DO",
+       "start": 92.643,
+       "end": 92.743,
+       "conf": 0.624,
+       "line_id": "L43"
+      },
+      {
+       "text": "WHATEVER",
+       "start": 93.123,
+       "end": 93.883,
+       "conf": 0.881,
+       "line_id": "L43"
+      }
+     ]
+    },
+    {
+     "line_id": "L44",
+     "words": [
+      {
+       "text": "FROM",
+       "start": 94.144,
+       "end": 94.404,
+       "conf": 0.972,
+       "line_id": "L44"
+      },
+      {
+       "text": "AM",
+       "start": 94.644,
+       "end": 94.864,
+       "conf": 0.115,
+       "line_id": "L44"
+      },
+      {
+       "text": "TO",
+       "start": 95.164,
+       "end": 95.244,
+       "conf": 0.976,
+       "line_id": "L44"
+      },
+      {
+       "text": "PM",
+       "start": 95.384,
+       "end": 95.625,
+       "conf": 0.293,
+       "line_id": "L44"
+      }
+     ]
+    },
+    {
+     "line_id": "L45",
+     "words": [
+      {
+       "text": "OH",
+       "start": 95.705,
+       "end": 95.785,
+       "conf": 0.024,
+       "line_id": "L45"
+      },
+      {
+       "text": "MY",
+       "start": 95.905,
+       "end": 96.005,
+       "conf": 0.095,
+       "line_id": "L45"
+      },
+      {
+       "text": "SWITCH",
+       "start": 96.225,
+       "end": 96.665,
+       "conf": 0.29,
+       "line_id": "L45"
+      },
+      {
+       "text": "ROLE",
+       "start": 97.246,
+       "end": 97.546,
+       "conf": 0.477,
+       "line_id": "L45"
+      }
+     ]
+    },
+    {
+     "line_id": "L46",
+     "words": [
+      {
+       "text": "TO",
+       "start": 97.926,
+       "end": 98.026,
+       "conf": 0.879,
+       "line_id": "L46"
+      },
+      {
+       "text": "S",
+       "start": 98.647,
+       "end": 98.667,
+       "conf": 0.674,
+       "line_id": "L46"
+      },
+      {
+       "text": "TO",
+       "start": 98.847,
+       "end": 98.927,
+       "conf": 0.95,
+       "line_id": "L46"
+      },
+      {
+       "text": "M",
+       "start": 99.347,
+       "end": 99.367,
+       "conf": 0.582,
+       "line_id": "L46"
+      }
+     ]
+    },
+    {
+     "line_id": "L47",
+     "words": [
+      {
+       "text": "SO",
+       "start": 99.547,
+       "end": 99.667,
+       "conf": 0.473,
+       "line_id": "L47"
+      },
+      {
+       "text": "WE",
+       "start": 100.028,
+       "end": 100.428,
+       "conf": 0.085,
+       "line_id": "L47"
+      },
+      {
+       "text": "CAN",
+       "start": 100.468,
+       "end": 100.688,
+       "conf": 0.067,
+       "line_id": "L47"
+      },
+      {
+       "text": "ENTER",
+       "start": 100.968,
+       "end": 101.329,
+       "conf": 0.854,
+       "line_id": "L47"
+      }
+     ]
+    },
+    {
+     "line_id": "L48",
+     "words": [
+      {
+       "text": "THE",
+       "start": 101.589,
+       "end": 101.689,
+       "conf": 0.917,
+       "line_id": "L48"
+      },
+      {
+       "text": "TRANCE",
+       "start": 101.789,
+       "end": 102.309,
+       "conf": 0.327,
+       "line_id": "L48"
+      },
+      {
+       "text": "THE",
+       "start": 102.509,
+       "end": 102.609,
+       "conf": 0.907,
+       "line_id": "L48"
+      },
+      {
+       "text": "TRANCE",
+       "start": 102.729,
+       "end": 103.23,
+       "conf": 0.293,
+       "line_id": "L48"
+      }
+     ]
+    }
+   ],
+   "mean_conf": 0.535
+  },
+  {
+   "id": "B4",
+   "window": [
+    103.44,
+    118.42
+   ],
+   "text": "IF I CAN IF I CAN FEEL YOUR VIBRATIONS THEN I CAN THEN I CAN FINALLY BE COMPLETION THOUGH YOU HAVE LEFT YOU HAVE LEFT YOU HAVE LEFT YOU HAVE LEFT YOU HAVE LEFT YOU HAVE LEFT ME IN ISOLATION",
+   "label": null,
+   "meta": {
+    "frames": 748,
+    "frame_sec": 0.02003
+   },
+   "words": [],
+   "lines": [
+    {
+     "line_id": "L49",
+     "words": [
+      {
+       "text": "IF",
+       "start": 103.8,
+       "end": 103.941,
+       "conf": 0.664,
+       "line_id": "L49"
+      },
+      {
+       "text": "I",
+       "start": 104.221,
+       "end": 104.241,
+       "conf": 0.176,
+       "line_id": "L49"
+      },
+      {
+       "text": "CAN",
+       "start": 104.381,
+       "end": 104.541,
+       "conf": 0.283,
+       "line_id": "L49"
+      }
+     ]
+    },
+    {
+     "line_id": "L50",
+     "words": [
+      {
+       "text": "IF",
+       "start": 104.722,
+       "end": 104.842,
+       "conf": 0.227,
+       "line_id": "L50"
+      },
+      {
+       "text": "I",
+       "start": 105.122,
+       "end": 105.142,
+       "conf": 0.96,
+       "line_id": "L50"
+      },
+      {
+       "text": "CAN",
+       "start": 105.282,
+       "end": 105.423,
+       "conf": 0.884,
+       "line_id": "L50"
+      },
+      {
+       "text": "FEEL",
+       "start": 105.523,
+       "end": 105.763,
+       "conf": 0.352,
+       "line_id": "L50"
+      },
+      {
+       "text": "YOUR",
+       "start": 105.903,
+       "end": 106.284,
+       "conf": 0.018,
+       "line_id": "L50"
+      },
+      {
+       "text": "VIBRATIONS",
+       "start": 106.484,
+       "end": 107.365,
+       "conf": 0.432,
+       "line_id": "L50"
+      }
+     ]
+    },
+    {
+     "line_id": "L51",
+     "words": [
+      {
+       "text": "THEN",
+       "start": 107.405,
+       "end": 107.726,
+       "conf": 0.188,
+       "line_id": "L51"
+      },
+      {
+       "text": "I",
+       "start": 107.926,
+       "end": 107.946,
+       "conf": 0.251,
+       "line_id": "L51"
+      },
+      {
+       "text": "CAN",
+       "start": 108.066,
+       "end": 108.226,
+       "conf": 0.6,
+       "line_id": "L51"
+      }
+     ]
+    },
+    {
+     "line_id": "L52",
+     "words": [
+      {
+       "text": "THEN",
+       "start": 108.367,
+       "end": 108.647,
+       "conf": 0.178,
+       "line_id": "L52"
+      },
+      {
+       "text": "I",
+       "start": 108.867,
+       "end": 108.887,
+       "conf": 0.308,
+       "line_id": "L52"
+      },
+      {
+       "text": "CAN",
+       "start": 109.007,
+       "end": 109.128,
+       "conf": 0.522,
+       "line_id": "L52"
+      },
+      {
+       "text": "FINALLY",
+       "start": 109.228,
+       "end": 110.049,
+       "conf": 0.389,
+       "line_id": "L52"
+      },
+      {
+       "text": "BE",
+       "start": 110.189,
+       "end": 110.269,
+       "conf": 0.363,
+       "line_id": "L52"
+      },
+      {
+       "text": "COMPLETION",
+       "start": 110.389,
+       "end": 110.97,
+       "conf": 0.856,
+       "line_id": "L52"
+      }
+     ]
+    },
+    {
+     "line_id": "L53",
+     "words": [
+      {
+       "text": "THOUGH",
+       "start": 111.07,
+       "end": 111.511,
+       "conf": 0.52,
+       "line_id": "L53"
+      },
+      {
+       "text": "YOU",
+       "start": 111.571,
+       "end": 111.671,
+       "conf": 0.966,
+       "line_id": "L53"
+      },
+      {
+       "text": "HAVE",
+       "start": 111.771,
+       "end": 111.911,
+       "conf": 0.999,
+       "line_id": "L53"
+      },
+      {
+       "text": "LEFT",
+       "start": 112.031,
+       "end": 112.312,
+       "conf": 0.975,
+       "line_id": "L53"
+      }
+     ]
+    },
+    {
+     "line_id": "L54",
+     "words": [
+      {
+       "text": "YOU",
+       "start": 112.492,
+       "end": 112.592,
+       "conf": 0.973,
+       "line_id": "L54"
+      },
+      {
+       "text": "HAVE",
+       "start": 112.692,
+       "end": 112.873,
+       "conf": 0.93,
+       "line_id": "L54"
+      },
+      {
+       "text": "LEFT",
+       "start": 112.973,
+       "end": 113.233,
+       "conf": 0.724,
+       "line_id": "L54"
+      }
+     ]
+    },
+    {
+     "line_id": "L55",
+     "words": [
+      {
+       "text": "YOU",
+       "start": 113.433,
+       "end": 113.513,
+       "conf": 0.444,
+       "line_id": "L55"
+      },
+      {
+       "text": "HAVE",
+       "start": 113.594,
+       "end": 113.754,
+       "conf": 0.733,
+       "line_id": "L55"
+      },
+      {
+       "text": "LEFT",
+       "start": 113.934,
+       "end": 114.194,
+       "conf": 0.477,
+       "line_id": "L55"
+      }
+     ]
+    },
+    {
+     "line_id": "L56",
+     "words": [
+      {
+       "text": "YOU",
+       "start": 114.355,
+       "end": 114.455,
+       "conf": 0.953,
+       "line_id": "L56"
+      },
+      {
+       "text": "HAVE",
+       "start": 114.535,
+       "end": 114.715,
+       "conf": 0.946,
+       "line_id": "L56"
+      },
+      {
+       "text": "LEFT",
+       "start": 114.835,
+       "end": 115.136,
+       "conf": 0.509,
+       "line_id": "L56"
+      }
+     ]
+    },
+    {
+     "line_id": "L57",
+     "words": [
+      {
+       "text": "YOU",
+       "start": 115.256,
+       "end": 115.376,
+       "conf": 0.575,
+       "line_id": "L57"
+      },
+      {
+       "text": "HAVE",
+       "start": 115.456,
+       "end": 115.616,
+       "conf": 0.923,
+       "line_id": "L57"
+      },
+      {
+       "text": "LEFT",
+       "start": 115.756,
+       "end": 116.017,
+       "conf": 0.948,
+       "line_id": "L57"
+      }
+     ]
+    },
+    {
+     "line_id": "L58",
+     "words": [
+      {
+       "text": "YOU",
+       "start": 116.217,
+       "end": 116.317,
+       "conf": 0.907,
+       "line_id": "L58"
+      },
+      {
+       "text": "HAVE",
+       "start": 116.397,
+       "end": 116.558,
+       "conf": 0.876,
+       "line_id": "L58"
+      },
+      {
+       "text": "LEFT",
+       "start": 116.758,
+       "end": 116.958,
+       "conf": 0.144,
+       "line_id": "L58"
+      },
+      {
+       "text": "ME",
+       "start": 117.138,
+       "end": 117.178,
+       "conf": 0.04,
+       "line_id": "L58"
+      },
+      {
+       "text": "IN",
+       "start": 117.359,
+       "end": 117.559,
+       "conf": 0.211,
+       "line_id": "L58"
+      },
+      {
+       "text": "ISOLATION",
+       "start": 117.639,
+       "end": 118.34,
+       "conf": 0.386,
+       "line_id": "L58"
+      }
+     ]
+    }
+   ],
+   "mean_conf": 0.57
+  },
+  {
+   "id": "B5",
+   "window": [
+    118.34,
+    133.6
+   ],
+   "text": "IF I CAN IF I CAN ERASE ALL THE POINTLESS FRAGMENTS THEN MAYBE THEN MAYBE YOU WONT LEAVE ME SO DISHEARTENED CHALLENGING YOUR GOD YOU HAVE MADE SOME ILLEGAL ARGUMENTS",
+   "label": null,
+   "meta": {
+    "frames": 762,
+    "frame_sec": 0.02003
+   },
+   "words": [],
+   "lines": [
+    {
+     "line_id": "L59",
+     "words": [
+      {
+       "text": "IF",
+       "start": 118.56,
+       "end": 118.7,
+       "conf": 0.143,
+       "line_id": "L59"
+      },
+      {
+       "text": "I",
+       "start": 119.001,
+       "end": 119.021,
+       "conf": 0.943,
+       "line_id": "L59"
+      },
+      {
+       "text": "CAN",
+       "start": 119.161,
+       "end": 119.281,
+       "conf": 0.936,
+       "line_id": "L59"
+      }
+     ]
+    },
+    {
+     "line_id": "L60",
+     "words": [
+      {
+       "text": "IF",
+       "start": 119.502,
+       "end": 119.602,
+       "conf": 0.16,
+       "line_id": "L60"
+      },
+      {
+       "text": "I",
+       "start": 119.922,
+       "end": 119.942,
+       "conf": 0.606,
+       "line_id": "L60"
+      },
+      {
+       "text": "CAN",
+       "start": 120.082,
+       "end": 120.222,
+       "conf": 0.491,
+       "line_id": "L60"
+      },
+      {
+       "text": "ERASE",
+       "start": 120.423,
+       "end": 120.743,
+       "conf": 0.283,
+       "line_id": "L60"
+      },
+      {
+       "text": "ALL",
+       "start": 120.863,
+       "end": 120.943,
+       "conf": 0.03,
+       "line_id": "L60"
+      },
+      {
+       "text": "THE",
+       "start": 120.963,
+       "end": 121.084,
+       "conf": 0.018,
+       "line_id": "L60"
+      },
+      {
+       "text": "POINTLESS",
+       "start": 121.204,
+       "end": 121.624,
+       "conf": 0.136,
+       "line_id": "L60"
+      },
+      {
+       "text": "FRAGMENTS",
+       "start": 121.664,
+       "end": 122.145,
+       "conf": 0.457,
+       "line_id": "L60"
+      }
+     ]
+    },
+    {
+     "line_id": "L61",
+     "words": [
+      {
+       "text": "THEN",
+       "start": 122.205,
+       "end": 122.425,
+       "conf": 0.181,
+       "line_id": "L61"
+      },
+      {
+       "text": "MAYBE",
+       "start": 122.646,
+       "end": 122.926,
+       "conf": 0.558,
+       "line_id": "L61"
+      }
+     ]
+    },
+    {
+     "line_id": "L62",
+     "words": [
+      {
+       "text": "THEN",
+       "start": 123.106,
+       "end": 123.367,
+       "conf": 0.072,
+       "line_id": "L62"
+      },
+      {
+       "text": "MAYBE",
+       "start": 123.547,
+       "end": 123.887,
+       "conf": 0.338,
+       "line_id": "L62"
+      },
+      {
+       "text": "YOU",
+       "start": 124.047,
+       "end": 124.168,
+       "conf": 0.118,
+       "line_id": "L62"
+      },
+      {
+       "text": "WONT",
+       "start": 124.248,
+       "end": 124.448,
+       "conf": 0.132,
+       "line_id": "L62"
+      },
+      {
+       "text": "LEAVE",
+       "start": 124.488,
+       "end": 124.688,
+       "conf": 0.111,
+       "line_id": "L62"
+      },
+      {
+       "text": "ME",
+       "start": 124.708,
+       "end": 124.788,
+       "conf": 0.465,
+       "line_id": "L62"
+      },
+      {
+       "text": "SO",
+       "start": 124.889,
+       "end": 125.029,
+       "conf": 0.461,
+       "line_id": "L62"
+      },
+      {
+       "text": "DISHEARTENED",
+       "start": 125.149,
+       "end": 125.81,
+       "conf": 0.263,
+       "line_id": "L62"
+      }
+     ]
+    },
+    {
+     "line_id": "L63",
+     "words": [
+      {
+       "text": "CHALLENGING",
+       "start": 125.89,
+       "end": 127.192,
+       "conf": 0.259,
+       "line_id": "L63"
+      },
+      {
+       "text": "YOUR",
+       "start": 127.272,
+       "end": 127.572,
+       "conf": 0.556,
+       "line_id": "L63"
+      },
+      {
+       "text": "GOD",
+       "start": 127.732,
+       "end": 128.654,
+       "conf": 0.308,
+       "line_id": "L63"
+      }
+     ]
+    },
+    {
+     "line_id": "L64",
+     "words": [
+      {
+       "text": "YOU",
+       "start": 129.094,
+       "end": 129.214,
+       "conf": 0.999,
+       "line_id": "L64"
+      },
+      {
+       "text": "HAVE",
+       "start": 129.334,
+       "end": 129.495,
+       "conf": 1.0,
+       "line_id": "L64"
+      },
+      {
+       "text": "MADE",
+       "start": 129.615,
+       "end": 130.296,
+       "conf": 0.999,
+       "line_id": "L64"
+      },
+      {
+       "text": "SOME",
+       "start": 130.496,
+       "end": 130.856,
+       "conf": 0.948,
+       "line_id": "L64"
+      },
+      {
+       "text": "ILLEGAL",
+       "start": 131.517,
+       "end": 132.499,
+       "conf": 0.222,
+       "line_id": "L64"
+      },
+      {
+       "text": "ARGUMENTS",
+       "start": 132.639,
+       "end": 133.56,
+       "conf": 0.468,
+       "line_id": "L64"
+      }
+     ]
+    }
+   ],
+   "mean_conf": 0.422
+  },
+  {
+   "id": "B6",
+   "window": [
+    147.4,
+    162.25
+   ],
+   "text": "EXECUTION EXECUTION EXECUTION EXECUTION EXECUTION EXECUTION EXECUTION EXECUTION EXECUTION EXECUTION EXECUTION EXECUTION EIN DOS TROIS NE FEM LIU EXECUTION",
+   "label": null,
+   "meta": {
+    "frames": 742,
+    "frame_sec": 0.02001
+   },
+   "words": [],
+   "lines": [
+    {
+     "line_id": "L65",
+     "words": [
+      {
+       "text": "EXECUTION",
+       "start": 148.02,
+       "end": 148.821,
+       "conf": 0.571,
+       "line_id": "L65"
+      },
+      {
+       "text": "EXECUTION",
+       "start": 149.001,
+       "end": 149.742,
+       "conf": 0.757,
+       "line_id": "L65"
+      },
+      {
+       "text": "EXECUTION",
+       "start": 149.922,
+       "end": 150.622,
+       "conf": 0.777,
+       "line_id": "L65"
+      },
+      {
+       "text": "EXECUTION",
+       "start": 150.842,
+       "end": 151.563,
+       "conf": 0.663,
+       "line_id": "L65"
+      },
+      {
+       "text": "EXECUTION",
+       "start": 151.763,
+       "end": 152.483,
+       "conf": 0.799,
+       "line_id": "L65"
+      },
+      {
+       "text": "EXECUTION",
+       "start": 152.704,
+       "end": 153.404,
+       "conf": 0.795,
+       "line_id": "L65"
+      },
+      {
+       "text": "EXECUTION",
+       "start": 153.624,
+       "end": 154.285,
+       "conf": 0.747,
+       "line_id": "L65"
+      },
+      {
+       "text": "EXECUTION",
+       "start": 154.525,
+       "end": 155.285,
+       "conf": 0.71,
+       "line_id": "L65"
+      },
+      {
+       "text": "EXECUTION",
+       "start": 155.465,
+       "end": 156.186,
+       "conf": 0.78,
+       "line_id": "L65"
+      },
+      {
+       "text": "EXECUTION",
+       "start": 156.386,
+       "end": 157.087,
+       "conf": 0.764,
+       "line_id": "L65"
+      },
+      {
+       "text": "EXECUTION",
+       "start": 157.307,
+       "end": 158.007,
+       "conf": 0.738,
+       "line_id": "L65"
+      },
+      {
+       "text": "EXECUTION",
+       "start": 158.227,
+       "end": 158.988,
+       "conf": 0.701,
+       "line_id": "L65"
+      }
+     ]
+    },
+    {
+     "line_id": "L66",
+     "words": [
+      {
+       "text": "EIN",
+       "start": 159.108,
+       "end": 159.328,
+       "conf": 0.625,
+       "line_id": "L66"
+      },
+      {
+       "text": "DOS",
+       "start": 159.548,
+       "end": 159.808,
+       "conf": 0.274,
+       "line_id": "L66"
+      },
+      {
+       "text": "TROIS",
+       "start": 159.968,
+       "end": 160.249,
+       "conf": 0.233,
+       "line_id": "L66"
+      },
+      {
+       "text": "NE",
+       "start": 160.469,
+       "end": 160.589,
+       "conf": 0.517,
+       "line_id": "L66"
+      },
+      {
+       "text": "FEM",
+       "start": 160.889,
+       "end": 161.149,
+       "conf": 0.122,
+       "line_id": "L66"
+      },
+      {
+       "text": "LIU",
+       "start": 161.389,
+       "end": 161.51,
+       "conf": 0.116,
+       "line_id": "L66"
+      },
+      {
+       "text": "EXECUTION",
+       "start": 161.89,
+       "end": 162.25,
+       "conf": 0.013,
+       "line_id": "L66"
+      }
+     ]
+    }
+   ],
+   "mean_conf": 0.563
+  },
+  {
+   "id": "B7",
+   "window": [
+    162.3,
+    177.25
+   ],
+   "text": "IF I CAN IF I CAN GIVE THEM ALL THE EXECUTION THEN I CAN THEN I CAN BE YOUR ONLY EXECUTION IF I CAN HAVE YOU BACK I WILL RUN THE EXECUTION THOUGH WE ARE TRAPPED WE ARE TRAPPED AH",
+   "label": null,
+   "meta": {
+    "frames": 747,
+    "frame_sec": 0.02001
+   },
+   "words": [],
+   "lines": [
+    {
+     "line_id": "L67",
+     "words": [
+      {
+       "text": "IF",
+       "start": 162.86,
+       "end": 163.02,
+       "conf": 0.099,
+       "line_id": "L67"
+      },
+      {
+       "text": "I",
+       "start": 163.281,
+       "end": 163.301,
+       "conf": 0.068,
+       "line_id": "L67"
+      },
+      {
+       "text": "CAN",
+       "start": 163.461,
+       "end": 163.621,
+       "conf": 0.131,
+       "line_id": "L67"
+      },
+      {
+       "text": "IF",
+       "start": 163.781,
+       "end": 163.941,
+       "conf": 0.227,
+       "line_id": "L67"
+      },
+      {
+       "text": "I",
+       "start": 164.201,
+       "end": 164.221,
+       "conf": 0.228,
+       "line_id": "L67"
+      },
+      {
+       "text": "CAN",
+       "start": 164.361,
+       "end": 164.541,
+       "conf": 0.222,
+       "line_id": "L67"
+      },
+      {
+       "text": "GIVE",
+       "start": 164.622,
+       "end": 164.802,
+       "conf": 0.08,
+       "line_id": "L67"
+      },
+      {
+       "text": "THEM",
+       "start": 164.822,
+       "end": 164.982,
+       "conf": 0.073,
+       "line_id": "L67"
+      },
+      {
+       "text": "ALL",
+       "start": 165.162,
+       "end": 165.262,
+       "conf": 0.037,
+       "line_id": "L67"
+      },
+      {
+       "text": "THE",
+       "start": 165.322,
+       "end": 165.402,
+       "conf": 0.1,
+       "line_id": "L67"
+      },
+      {
+       "text": "EXECUTION",
+       "start": 165.602,
+       "end": 166.363,
+       "conf": 0.608,
+       "line_id": "L67"
+      }
+     ]
+    },
+    {
+     "line_id": "L68",
+     "words": [
+      {
+       "text": "THEN",
+       "start": 166.483,
+       "end": 166.863,
+       "conf": 0.045,
+       "line_id": "L68"
+      },
+      {
+       "text": "I",
+       "start": 167.003,
+       "end": 167.023,
+       "conf": 0.075,
+       "line_id": "L68"
+      },
+      {
+       "text": "CAN",
+       "start": 167.143,
+       "end": 167.303,
+       "conf": 0.244,
+       "line_id": "L68"
+      },
+      {
+       "text": "THEN",
+       "start": 167.403,
+       "end": 167.764,
+       "conf": 0.077,
+       "line_id": "L68"
+      },
+      {
+       "text": "I",
+       "start": 167.944,
+       "end": 167.964,
+       "conf": 0.042,
+       "line_id": "L68"
+      },
+      {
+       "text": "CAN",
+       "start": 168.064,
+       "end": 168.204,
+       "conf": 0.212,
+       "line_id": "L68"
+      },
+      {
+       "text": "BE",
+       "start": 168.324,
+       "end": 168.444,
+       "conf": 0.139,
+       "line_id": "L68"
+      },
+      {
+       "text": "YOUR",
+       "start": 168.624,
+       "end": 168.804,
+       "conf": 0.01,
+       "line_id": "L68"
+      },
+      {
+       "text": "ONLY",
+       "start": 168.904,
+       "end": 169.125,
+       "conf": 0.111,
+       "line_id": "L68"
+      },
+      {
+       "text": "EXECUTION",
+       "start": 169.345,
+       "end": 170.065,
+       "conf": 0.137,
+       "line_id": "L68"
+      }
+     ]
+    },
+    {
+     "line_id": "L69",
+     "words": [
+      {
+       "text": "IF",
+       "start": 170.245,
+       "end": 170.385,
+       "conf": 0.109,
+       "line_id": "L69"
+      },
+      {
+       "text": "I",
+       "start": 170.646,
+       "end": 170.666,
+       "conf": 0.014,
+       "line_id": "L69"
+      },
+      {
+       "text": "CAN",
+       "start": 170.846,
+       "end": 170.966,
+       "conf": 0.135,
+       "line_id": "L69"
+      },
+      {
+       "text": "HAVE",
+       "start": 171.086,
+       "end": 171.346,
+       "conf": 0.35,
+       "line_id": "L69"
+      },
+      {
+       "text": "YOU",
+       "start": 171.506,
+       "end": 171.666,
+       "conf": 0.084,
+       "line_id": "L69"
+      },
+      {
+       "text": "BACK",
+       "start": 171.766,
+       "end": 171.966,
+       "conf": 0.059,
+       "line_id": "L69"
+      }
+     ]
+    },
+    {
+     "line_id": "L70",
+     "words": [
+      {
+       "text": "I",
+       "start": 172.067,
+       "end": 172.087,
+       "conf": 0.072,
+       "line_id": "L70"
+      },
+      {
+       "text": "WILL",
+       "start": 172.267,
+       "end": 172.447,
+       "conf": 0.021,
+       "line_id": "L70"
+      },
+      {
+       "text": "RUN",
+       "start": 172.507,
+       "end": 172.647,
+       "conf": 0.076,
+       "line_id": "L70"
+      },
+      {
+       "text": "THE",
+       "start": 172.747,
+       "end": 172.807,
+       "conf": 0.048,
+       "line_id": "L70"
+      },
+      {
+       "text": "EXECUTION",
+       "start": 173.007,
+       "end": 173.748,
+       "conf": 0.881,
+       "line_id": "L70"
+      }
+     ]
+    },
+    {
+     "line_id": "L71",
+     "words": [
+      {
+       "text": "THOUGH",
+       "start": 173.888,
+       "end": 174.168,
+       "conf": 0.024,
+       "line_id": "L71"
+      },
+      {
+       "text": "WE",
+       "start": 174.248,
+       "end": 174.308,
+       "conf": 0.02,
+       "line_id": "L71"
+      },
+      {
+       "text": "ARE",
+       "start": 174.328,
+       "end": 174.448,
+       "conf": 0.162,
+       "line_id": "L71"
+      },
+      {
+       "text": "TRAPPED",
+       "start": 174.768,
+       "end": 175.249,
+       "conf": 0.395,
+       "line_id": "L71"
+      }
+     ]
+    },
+    {
+     "line_id": "L72",
+     "words": [
+      {
+       "text": "WE",
+       "start": 175.289,
+       "end": 175.409,
+       "conf": 0.089,
+       "line_id": "L72"
+      },
+      {
+       "text": "ARE",
+       "start": 175.549,
+       "end": 175.649,
+       "conf": 0.271,
+       "line_id": "L72"
+      },
+      {
+       "text": "TRAPPED",
+       "start": 175.689,
+       "end": 176.449,
+       "conf": 0.421,
+       "line_id": "L72"
+      },
+      {
+       "text": "AH",
+       "start": 176.75,
+       "end": 177.25,
+       "conf": 0.004,
+       "line_id": "L72"
+      }
+     ]
+    }
+   ],
+   "mean_conf": 0.155
+  },
+  {
+   "id": "B8",
+   "window": [
+    177.02,
+    192.8
+   ],
+   "text": "IVE STUDIED IVE STUDIED HOW TO PROPERLY LO-O-OVE QUESTION ME QUESTION ME I CAN ANSWER ALL LO-O-OVE I KNOW THE ALGEBRAIC EXPRESSION OF LO-O-OVE THOUGH YOU ARE FREE I AM TRAPPED TRAPPED IN LO-O-OVE",
+   "label": null,
+   "meta": {
+    "frames": 788,
+    "frame_sec": 0.02003
+   },
+   "words": [],
+   "lines": [
+    {
+     "line_id": "L73",
+     "words": [
+      {
+       "text": "IVE",
+       "start": 177.581,
+       "end": 177.821,
+       "conf": 0.412,
+       "line_id": "L73"
+      },
+      {
+       "text": "STUDIED",
+       "start": 177.961,
+       "end": 178.442,
+       "conf": 0.453,
+       "line_id": "L73"
+      },
+      {
+       "text": "IVE",
+       "start": 178.602,
+       "end": 178.742,
+       "conf": 0.155,
+       "line_id": "L73"
+      },
+      {
+       "text": "STUDIED",
+       "start": 178.922,
+       "end": 179.303,
+       "conf": 0.416,
+       "line_id": "L73"
+      },
+      {
+       "text": "HOW",
+       "start": 179.383,
+       "end": 179.543,
+       "conf": 0.532,
+       "line_id": "L73"
+      },
+      {
+       "text": "TO",
+       "start": 179.623,
+       "end": 179.683,
+       "conf": 0.898,
+       "line_id": "L73"
+      },
+      {
+       "text": "PROPERLY",
+       "start": 179.844,
+       "end": 180.324,
+       "conf": 0.206,
+       "line_id": "L73"
+      },
+      {
+       "text": "LO-O-OVE",
+       "start": 180.344,
+       "end": 181.165,
+       "conf": 0.028,
+       "line_id": "L73"
+      }
+     ]
+    },
+    {
+     "line_id": "L74",
+     "words": [
+      {
+       "text": "QUESTION",
+       "start": 181.205,
+       "end": 181.866,
+       "conf": 0.454,
+       "line_id": "L74"
+      },
+      {
+       "text": "ME",
+       "start": 181.926,
+       "end": 182.026,
+       "conf": 0.084,
+       "line_id": "L74"
+      },
+      {
+       "text": "QUESTION",
+       "start": 182.167,
+       "end": 182.767,
+       "conf": 0.579,
+       "line_id": "L74"
+      },
+      {
+       "text": "ME",
+       "start": 182.867,
+       "end": 182.968,
+       "conf": 0.536,
+       "line_id": "L74"
+      },
+      {
+       "text": "I",
+       "start": 183.108,
+       "end": 183.128,
+       "conf": 0.219,
+       "line_id": "L74"
+      },
+      {
+       "text": "CAN",
+       "start": 183.308,
+       "end": 183.528,
+       "conf": 0.155,
+       "line_id": "L74"
+      },
+      {
+       "text": "ANSWER",
+       "start": 183.648,
+       "end": 183.949,
+       "conf": 0.255,
+       "line_id": "L74"
+      },
+      {
+       "text": "ALL",
+       "start": 184.069,
+       "end": 184.209,
+       "conf": 0.09,
+       "line_id": "L74"
+      },
+      {
+       "text": "LO-O-OVE",
+       "start": 184.229,
+       "end": 185.15,
+       "conf": 0.087,
+       "line_id": "L74"
+      }
+     ]
+    },
+    {
+     "line_id": "L75",
+     "words": [
+      {
+       "text": "I",
+       "start": 185.21,
+       "end": 185.23,
+       "conf": 0.241,
+       "line_id": "L75"
+      },
+      {
+       "text": "KNOW",
+       "start": 185.371,
+       "end": 185.551,
+       "conf": 0.093,
+       "line_id": "L75"
+      },
+      {
+       "text": "THE",
+       "start": 185.611,
+       "end": 185.731,
+       "conf": 0.099,
+       "line_id": "L75"
+      },
+      {
+       "text": "ALGEBRAIC",
+       "start": 185.931,
+       "end": 186.712,
+       "conf": 0.223,
+       "line_id": "L75"
+      },
+      {
+       "text": "EXPRESSION",
+       "start": 186.913,
+       "end": 187.613,
+       "conf": 0.972,
+       "line_id": "L75"
+      },
+      {
+       "text": "OF",
+       "start": 187.794,
+       "end": 187.874,
+       "conf": 0.391,
+       "line_id": "L75"
+      },
+      {
+       "text": "LO-O-OVE",
+       "start": 187.934,
+       "end": 188.475,
+       "conf": 0.05,
+       "line_id": "L75"
+      }
+     ]
+    },
+    {
+     "line_id": "L76",
+     "words": [
+      {
+       "text": "THOUGH",
+       "start": 188.595,
+       "end": 189.015,
+       "conf": 0.086,
+       "line_id": "L76"
+      },
+      {
+       "text": "YOU",
+       "start": 189.075,
+       "end": 189.215,
+       "conf": 0.205,
+       "line_id": "L76"
+      },
+      {
+       "text": "ARE",
+       "start": 189.416,
+       "end": 189.496,
+       "conf": 0.051,
+       "line_id": "L76"
+      },
+      {
+       "text": "FREE",
+       "start": 189.536,
+       "end": 189.856,
+       "conf": 0.22,
+       "line_id": "L76"
+      }
+     ]
+    },
+    {
+     "line_id": "L77",
+     "words": [
+      {
+       "text": "I",
+       "start": 190.097,
+       "end": 190.117,
+       "conf": 0.335,
+       "line_id": "L77"
+      },
+      {
+       "text": "AM",
+       "start": 190.277,
+       "end": 190.357,
+       "conf": 0.265,
+       "line_id": "L77"
+      },
+      {
+       "text": "TRAPPED",
+       "start": 190.477,
+       "end": 190.878,
+       "conf": 0.171,
+       "line_id": "L77"
+      }
+     ]
+    },
+    {
+     "line_id": "L78",
+     "words": [
+      {
+       "text": "TRAPPED",
+       "start": 190.938,
+       "end": 191.318,
+       "conf": 0.242,
+       "line_id": "L78"
+      },
+      {
+       "text": "IN",
+       "start": 191.438,
+       "end": 191.518,
+       "conf": 0.27,
+       "line_id": "L78"
+      },
+      {
+       "text": "LO-O-OVE",
+       "start": 191.639,
+       "end": 192.379,
+       "conf": 0.127,
+       "line_id": "L78"
+      }
+     ]
+    }
+   ],
+   "mean_conf": 0.282
+  },
+  {
+   "id": "B9",
+   "window": [
+    205.7,
+    207.7
+   ],
+   "text": "EXECUTION",
+   "label": null,
+   "meta": {
+    "frames": 99,
+    "frame_sec": 0.0202
+   },
+   "words": [],
+   "lines": [
+    {
+     "line_id": "L79",
+     "words": [
+      {
+       "text": "EXECUTION",
+       "start": 206.064,
+       "end": 207.054,
+       "conf": 0.168,
+       "line_id": "L79"
+      }
+     ]
+    }
+   ],
+   "mean_conf": 0.168
+  }
+ ]
+}

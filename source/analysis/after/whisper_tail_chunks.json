@@ -1,0 +1,1179 @@
+{
+ "model": "small.en",
+ "mode": "chunked, no prompt, no_speech_threshold=None, condition_on_previous_text=False",
+ "segments": [
+  {
+   "chunk": [
+    102.0,
+    112.0
+   ],
+   "start": 103.32,
+   "end": 111.98,
+   "text": " If I can live, I can feel your vibrations and I can bend, I can finally be convinced, I know you have to",
+   "avg_logprob": -0.6227,
+   "no_speech_prob": 0.5754,
+   "words": [
+    {
+     "word": " If",
+     "start": 103.32,
+     "end": 103.88,
+     "prob": 0.113
+    },
+    {
+     "word": " I",
+     "start": 103.88,
+     "end": 104.3,
+     "prob": 0.905
+    },
+    {
+     "word": " can",
+     "start": 104.3,
+     "end": 104.54,
+     "prob": 0.969
+    },
+    {
+     "word": " live,",
+     "start": 104.54,
+     "end": 104.8,
+     "prob": 0.162
+    },
+    {
+     "word": " I",
+     "start": 105.02,
+     "end": 105.22,
+     "prob": 0.971
+    },
+    {
+     "word": " can",
+     "start": 105.22,
+     "end": 105.44,
+     "prob": 0.995
+    },
+    {
+     "word": " feel",
+     "start": 105.44,
+     "end": 105.76,
+     "prob": 0.841
+    },
+    {
+     "word": " your",
+     "start": 105.76,
+     "end": 106.28,
+     "prob": 0.97
+    },
+    {
+     "word": " vibrations",
+     "start": 106.28,
+     "end": 107.04,
+     "prob": 0.989
+    },
+    {
+     "word": " and",
+     "start": 107.04,
+     "end": 107.72,
+     "prob": 0.163
+    },
+    {
+     "word": " I",
+     "start": 107.72,
+     "end": 108.0,
+     "prob": 0.784
+    },
+    {
+     "word": " can",
+     "start": 108.0,
+     "end": 108.24,
+     "prob": 0.988
+    },
+    {
+     "word": " bend,",
+     "start": 108.24,
+     "end": 108.58,
+     "prob": 0.18
+    },
+    {
+     "word": " I",
+     "start": 108.86,
+     "end": 108.94,
+     "prob": 0.923
+    },
+    {
+     "word": " can",
+     "start": 108.94,
+     "end": 109.14,
+     "prob": 0.997
+    },
+    {
+     "word": " finally",
+     "start": 109.14,
+     "end": 109.98,
+     "prob": 0.922
+    },
+    {
+     "word": " be",
+     "start": 109.98,
+     "end": 110.34,
+     "prob": 0.686
+    },
+    {
+     "word": " convinced,",
+     "start": 110.34,
+     "end": 110.74,
+     "prob": 0.69
+    },
+    {
+     "word": " I",
+     "start": 110.94,
+     "end": 111.0,
+     "prob": 0.18
+    },
+    {
+     "word": " know",
+     "start": 111.0,
+     "end": 111.36,
+     "prob": 0.786
+    },
+    {
+     "word": " you",
+     "start": 111.36,
+     "end": 111.66,
+     "prob": 0.958
+    },
+    {
+     "word": " have",
+     "start": 111.66,
+     "end": 111.88,
+     "prob": 0.863
+    },
+    {
+     "word": " to",
+     "start": 111.88,
+     "end": 111.98,
+     "prob": 0.973
+    }
+   ]
+  },
+  {
+   "chunk": [
+    112.0,
+    122.0
+   ],
+   "start": 112.0,
+   "end": 114.0,
+   "text": " You have left, you have left, you have left",
+   "avg_logprob": -0.0993,
+   "no_speech_prob": 0.4327,
+   "words": [
+    {
+     "word": " You",
+     "start": 112.0,
+     "end": 112.14,
+     "prob": 0.146
+    },
+    {
+     "word": " have",
+     "start": 112.14,
+     "end": 112.22,
+     "prob": 0.896
+    },
+    {
+     "word": " left,",
+     "start": 112.22,
+     "end": 112.3,
+     "prob": 0.344
+    },
+    {
+     "word": " you",
+     "start": 112.3,
+     "end": 112.62,
+     "prob": 0.912
+    },
+    {
+     "word": " have",
+     "start": 112.62,
+     "end": 112.82,
+     "prob": 0.997
+    },
+    {
+     "word": " left,",
+     "start": 112.82,
+     "end": 113.1,
+     "prob": 0.989
+    },
+    {
+     "word": " you",
+     "start": 113.1,
+     "end": 113.54,
+     "prob": 0.898
+    },
+    {
+     "word": " have",
+     "start": 113.54,
+     "end": 113.74,
+     "prob": 0.997
+    },
+    {
+     "word": " left",
+     "start": 113.74,
+     "end": 114.0,
+     "prob": 0.985
+    }
+   ]
+  },
+  {
+   "chunk": [
+    112.0,
+    122.0
+   ],
+   "start": 115.0,
+   "end": 116.7,
+   "text": " You have left, you have left, you have left",
+   "avg_logprob": -0.0993,
+   "no_speech_prob": 0.4327,
+   "words": [
+    {
+     "word": " You",
+     "start": 115.0,
+     "end": 115.34,
+     "prob": 0.343
+    },
+    {
+     "word": " have",
+     "start": 115.34,
+     "end": 115.58,
+     "prob": 0.994
+    },
+    {
+     "word": " left,",
+     "start": 115.58,
+     "end": 115.86,
+     "prob": 0.968
+    },
+    {
+     "word": " you",
+     "start": 115.86,
+     "end": 116.24,
+     "prob": 0.979
+    },
+    {
+     "word": " have",
+     "start": 116.24,
+     "end": 116.24,
+     "prob": 0.997
+    },
+    {
+     "word": " left,",
+     "start": 116.24,
+     "end": 116.24,
+     "prob": 0.978
+    },
+    {
+     "word": " you",
+     "start": 116.24,
+     "end": 116.3,
+     "prob": 0.959
+    },
+    {
+     "word": " have",
+     "start": 116.3,
+     "end": 116.54,
+     "prob": 0.996
+    },
+    {
+     "word": " left",
+     "start": 116.54,
+     "end": 116.7,
+     "prob": 0.78
+    }
+   ]
+  },
+  {
+   "chunk": [
+    112.0,
+    122.0
+   ],
+   "start": 116.7,
+   "end": 117.12,
+   "text": " You have left, you have left",
+   "avg_logprob": -0.0993,
+   "no_speech_prob": 0.4327,
+   "words": [
+    {
+     "word": " You",
+     "start": 116.7,
+     "end": 116.7,
+     "prob": 0.541
+    },
+    {
+     "word": " have",
+     "start": 116.7,
+     "end": 116.78,
+     "prob": 0.915
+    },
+    {
+     "word": " left,",
+     "start": 116.78,
+     "end": 116.88,
+     "prob": 0.641
+    },
+    {
+     "word": " you",
+     "start": 117.1,
+     "end": 117.12,
+     "prob": 0.789
+    },
+    {
+     "word": " have",
+     "start": 117.12,
+     "end": 117.12,
+     "prob": 0.965
+    },
+    {
+     "word": " left",
+     "start": 117.12,
+     "end": 117.12,
+     "prob": 0.94
+    }
+   ]
+  },
+  {
+   "chunk": [
+    112.0,
+    122.0
+   ],
+   "start": 117.12,
+   "end": 117.32,
+   "text": " You have left, you have left",
+   "avg_logprob": -0.0993,
+   "no_speech_prob": 0.4327,
+   "words": [
+    {
+     "word": " You",
+     "start": 117.12,
+     "end": 117.18,
+     "prob": 0.128
+    },
+    {
+     "word": " have",
+     "start": 117.18,
+     "end": 117.32,
+     "prob": 0.875
+    },
+    {
+     "word": " left,",
+     "start": 117.32,
+     "end": 117.32,
+     "prob": 0.961
+    },
+    {
+     "word": " you",
+     "start": 117.32,
+     "end": 117.32,
+     "prob": 0.878
+    },
+    {
+     "word": " have",
+     "start": 117.32,
+     "end": 117.32,
+     "prob": 0.979
+    },
+    {
+     "word": " left",
+     "start": 117.32,
+     "end": 117.32,
+     "prob": 0.967
+    }
+   ]
+  },
+  {
+   "chunk": [
+    112.0,
+    122.0
+   ],
+   "start": 117.32,
+   "end": 117.62,
+   "text": " You have left, you have left",
+   "avg_logprob": -0.0993,
+   "no_speech_prob": 0.4327,
+   "words": [
+    {
+     "word": " You",
+     "start": 117.32,
+     "end": 117.32,
+     "prob": 0.276
+    },
+    {
+     "word": " have",
+     "start": 117.32,
+     "end": 117.4,
+     "prob": 0.926
+    },
+    {
+     "word": " left,",
+     "start": 117.4,
+     "end": 117.4,
+     "prob": 0.975
+    },
+    {
+     "word": " you",
+     "start": 117.6,
+     "end": 117.62,
+     "prob": 0.914
+    },
+    {
+     "word": " have",
+     "start": 117.62,
+     "end": 117.62,
+     "prob": 0.984
+    },
+    {
+     "word": " left",
+     "start": 117.62,
+     "end": 117.62,
+     "prob": 0.97
+    }
+   ]
+  },
+  {
+   "chunk": [
+    112.0,
+    122.0
+   ],
+   "start": 117.62,
+   "end": 117.8,
+   "text": " You have left, you have left",
+   "avg_logprob": -0.0993,
+   "no_speech_prob": 0.4327,
+   "words": [
+    {
+     "word": " You",
+     "start": 117.62,
+     "end": 117.62,
+     "prob": 0.594
+    },
+    {
+     "word": " have",
+     "start": 117.62,
+     "end": 117.62,
+     "prob": 0.932
+    },
+    {
+     "word": " left,",
+     "start": 117.62,
+     "end": 117.62,
+     "prob": 0.977
+    },
+    {
+     "word": " you",
+     "start": 117.62,
+     "end": 117.8,
+     "prob": 0.933
+    },
+    {
+     "word": " have",
+     "start": 117.8,
+     "end": 117.8,
+     "prob": 0.991
+    },
+    {
+     "word": " left",
+     "start": 117.8,
+     "end": 117.8,
+     "prob": 0.976
+    }
+   ]
+  },
+  {
+   "chunk": [
+    112.0,
+    122.0
+   ],
+   "start": 117.8,
+   "end": 118.06,
+   "text": " You have left, you have left",
+   "avg_logprob": -0.0993,
+   "no_speech_prob": 0.4327,
+   "words": [
+    {
+     "word": " You",
+     "start": 117.8,
+     "end": 117.94,
+     "prob": 0.729
+    },
+    {
+     "word": " have",
+     "start": 117.94,
+     "end": 118.06,
+     "prob": 0.96
+    },
+    {
+     "word": " left,",
+     "start": 118.06,
+     "end": 118.06,
+     "prob": 0.974
+    },
+    {
+     "word": " you",
+     "start": 118.06,
+     "end": 118.06,
+     "prob": 0.949
+    },
+    {
+     "word": " have",
+     "start": 118.06,
+     "end": 118.06,
+     "prob": 0.992
+    },
+    {
+     "word": " left",
+     "start": 118.06,
+     "end": 118.06,
+     "prob": 0.969
+    }
+   ]
+  },
+  {
+   "chunk": [
+    112.0,
+    122.0
+   ],
+   "start": 118.06,
+   "end": 118.26,
+   "text": " You have left, you have left",
+   "avg_logprob": -0.0993,
+   "no_speech_prob": 0.4327,
+   "words": [
+    {
+     "word": " You",
+     "start": 118.06,
+     "end": 118.06,
+     "prob": 0.808
+    },
+    {
+     "word": " have",
+     "start": 118.06,
+     "end": 118.16,
+     "prob": 0.971
+    },
+    {
+     "word": " left,",
+     "start": 118.16,
+     "end": 118.16,
+     "prob": 0.972
+    },
+    {
+     "word": " you",
+     "start": 118.16,
+     "end": 118.26,
+     "prob": 0.959
+    },
+    {
+     "word": " have",
+     "start": 118.26,
+     "end": 118.26,
+     "prob": 0.993
+    },
+    {
+     "word": " left",
+     "start": 118.26,
+     "end": 118.26,
+     "prob": 0.971
+    }
+   ]
+  },
+  {
+   "chunk": [
+    112.0,
+    122.0
+   ],
+   "start": 118.26,
+   "end": 118.44,
+   "text": " You have left, you have left",
+   "avg_logprob": -0.0993,
+   "no_speech_prob": 0.4327,
+   "words": [
+    {
+     "word": " You",
+     "start": 118.26,
+     "end": 118.4,
+     "prob": 0.868
+    },
+    {
+     "word": " have",
+     "start": 118.4,
+     "end": 118.44,
+     "prob": 0.982
+    },
+    {
+     "word": " left,",
+     "start": 118.44,
+     "end": 118.44,
+     "prob": 0.966
+    },
+    {
+     "word": " you",
+     "start": 118.44,
+     "end": 118.44,
+     "prob": 0.965
+    },
+    {
+     "word": " have",
+     "start": 118.44,
+     "end": 118.44,
+     "prob": 0.994
+    },
+    {
+     "word": " left",
+     "start": 118.44,
+     "end": 118.44,
+     "prob": 0.968
+    }
+   ]
+  },
+  {
+   "chunk": [
+    112.0,
+    122.0
+   ],
+   "start": 118.44,
+   "end": 118.5,
+   "text": " You have left, you have left",
+   "avg_logprob": -0.0993,
+   "no_speech_prob": 0.4327,
+   "words": [
+    {
+     "word": " You",
+     "start": 118.44,
+     "end": 118.44,
+     "prob": 0.876
+    },
+    {
+     "word": " have",
+     "start": 118.44,
+     "end": 118.5,
+     "prob": 0.988
+    },
+    {
+     "word": " left,",
+     "start": 118.5,
+     "end": 118.5,
+     "prob": 0.978
+    },
+    {
+     "word": " you",
+     "start": 118.5,
+     "end": 118.5,
+     "prob": 0.982
+    },
+    {
+     "word": " have",
+     "start": 118.5,
+     "end": 118.5,
+     "prob": 0.993
+    },
+    {
+     "word": " left",
+     "start": 118.5,
+     "end": 118.5,
+     "prob": 0.981
+    }
+   ]
+  },
+  {
+   "chunk": [
+    112.0,
+    122.0
+   ],
+   "start": 118.5,
+   "end": 119.24,
+   "text": " You have left, you have left",
+   "avg_logprob": -0.0993,
+   "no_speech_prob": 0.4327,
+   "words": [
+    {
+     "word": " You",
+     "start": 118.5,
+     "end": 119.08,
+     "prob": 0.9
+    },
+    {
+     "word": " have",
+     "start": 119.08,
+     "end": 119.24,
+     "prob": 0.99
+    },
+    {
+     "word": " left,",
+     "start": 119.24,
+     "end": 119.24,
+     "prob": 0.982
+    },
+    {
+     "word": " you",
+     "start": 119.24,
+     "end": 119.24,
+     "prob": 0.984
+    },
+    {
+     "word": " have",
+     "start": 119.24,
+     "end": 119.24,
+     "prob": 0.995
+    },
+    {
+     "word": " left",
+     "start": 119.24,
+     "end": 119.24,
+     "prob": 0.981
+    }
+   ]
+  },
+  {
+   "chunk": [
+    112.0,
+    122.0
+   ],
+   "start": 119.24,
+   "end": 119.66,
+   "text": " You have left, you have left",
+   "avg_logprob": -0.0993,
+   "no_speech_prob": 0.4327,
+   "words": [
+    {
+     "word": " You",
+     "start": 119.24,
+     "end": 119.24,
+     "prob": 0.908
+    },
+    {
+     "word": " have",
+     "start": 119.24,
+     "end": 119.24,
+     "prob": 0.992
+    },
+    {
+     "word": " left,",
+     "start": 119.24,
+     "end": 119.54,
+     "prob": 0.984
+    },
+    {
+     "word": " you",
+     "start": 119.66,
+     "end": 119.66,
+     "prob": 0.985
+    },
+    {
+     "word": " have",
+     "start": 119.66,
+     "end": 119.66,
+     "prob": 0.996
+    },
+    {
+     "word": " left",
+     "start": 119.66,
+     "end": 119.66,
+     "prob": 0.984
+    }
+   ]
+  },
+  {
+   "chunk": [
+    112.0,
+    122.0
+   ],
+   "start": 119.66,
+   "end": 121.18,
+   "text": " You have left, you have left",
+   "avg_logprob": -0.0993,
+   "no_speech_prob": 0.4327,
+   "words": [
+    {
+     "word": " You",
+     "start": 119.66,
+     "end": 119.98,
+     "prob": 0.916
+    },
+    {
+     "word": " have",
+     "start": 119.98,
+     "end": 119.98,
+     "prob": 0.992
+    },
+    {
+     "word": " left,",
+     "start": 119.98,
+     "end": 119.98,
+     "prob": 0.988
+    },
+    {
+     "word": " you",
+     "start": 119.98,
+     "end": 119.98,
+     "prob": 0.989
+    },
+    {
+     "word": " have",
+     "start": 119.98,
+     "end": 120.6,
+     "prob": 0.996
+    },
+    {
+     "word": " left",
+     "start": 120.6,
+     "end": 121.18,
+     "prob": 0.989
+    }
+   ]
+  },
+  {
+   "chunk": [
+    112.0,
+    122.0
+   ],
+   "start": 121.18,
+   "end": 121.66,
+   "text": " You have left, you have left",
+   "avg_logprob": -0.0993,
+   "no_speech_prob": 0.4327,
+   "words": [
+    {
+     "word": " You",
+     "start": 121.18,
+     "end": 121.18,
+     "prob": 0.914
+    },
+    {
+     "word": " have",
+     "start": 121.18,
+     "end": 121.42,
+     "prob": 0.992
+    },
+    {
+     "word": " left,",
+     "start": 121.42,
+     "end": 121.66,
+     "prob": 0.989
+    },
+    {
+     "word": " you",
+     "start": 121.66,
+     "end": 121.66,
+     "prob": 0.988
+    },
+    {
+     "word": " have",
+     "start": 121.66,
+     "end": 121.66,
+     "prob": 0.996
+    },
+    {
+     "word": " left",
+     "start": 121.66,
+     "end": 121.66,
+     "prob": 0.985
+    }
+   ]
+  },
+  {
+   "chunk": [
+    112.0,
+    122.0
+   ],
+   "start": 121.66,
+   "end": 121.94,
+   "text": " You have left, you have left",
+   "avg_logprob": -0.0993,
+   "no_speech_prob": 0.4327,
+   "words": [
+    {
+     "word": " You",
+     "start": 121.66,
+     "end": 121.94,
+     "prob": 0.926
+    },
+    {
+     "word": " have",
+     "start": 121.94,
+     "end": 121.94,
+     "prob": 0.993
+    },
+    {
+     "word": " left,",
+     "start": 121.94,
+     "end": 121.94,
+     "prob": 0.985
+    },
+    {
+     "word": " you",
+     "start": 121.94,
+     "end": 121.94,
+     "prob": 0.987
+    },
+    {
+     "word": " have",
+     "start": 121.94,
+     "end": 121.94,
+     "prob": 0.996
+    },
+    {
+     "word": " left",
+     "start": 121.94,
+     "end": 121.94,
+     "prob": 0.986
+    }
+   ]
+  },
+  {
+   "chunk": [
+    112.0,
+    122.0
+   ],
+   "start": 121.94,
+   "end": 121.98,
+   "text": " You have left, you have left",
+   "avg_logprob": -0.0993,
+   "no_speech_prob": 0.4327,
+   "words": [
+    {
+     "word": " You",
+     "start": 121.94,
+     "end": 121.98,
+     "prob": 0.912
+    },
+    {
+     "word": " have",
+     "start": 121.98,
+     "end": 121.98,
+     "prob": 0.993
+    },
+    {
+     "word": " left,",
+     "start": 121.98,
+     "end": 121.98,
+     "prob": 0.986
+    },
+    {
+     "word": " you",
+     "start": 121.98,
+     "end": 121.98,
+     "prob": 0.988
+    },
+    {
+     "word": " have",
+     "start": 121.98,
+     "end": 121.98,
+     "prob": 0.996
+    },
+    {
+     "word": " left",
+     "start": 121.98,
+     "end": 121.98,
+     "prob": 0.985
+    }
+   ]
+  },
+  {
+   "chunk": [
+    122.0,
+    132.0
+   ],
+   "start": 122.0,
+   "end": 125.32,
+   "text": " And maybe, maybe, maybe you will miss all this",
+   "avg_logprob": -0.7867,
+   "no_speech_prob": 0.4479,
+   "words": [
+    {
+     "word": " And",
+     "start": 122.0,
+     "end": 122.54,
+     "prob": 0.197
+    },
+    {
+     "word": " maybe,",
+     "start": 122.54,
+     "end": 122.84,
+     "prob": 0.409
+    },
+    {
+     "word": " maybe,",
+     "start": 123.08,
+     "end": 123.54,
+     "prob": 0.807
+    },
+    {
+     "word": " maybe",
+     "start": 124.02,
+     "end": 124.02,
+     "prob": 0.524
+    },
+    {
+     "word": " you",
+     "start": 124.02,
+     "end": 124.16,
+     "prob": 0.489
+    },
+    {
+     "word": " will",
+     "start": 124.16,
+     "end": 124.4,
+     "prob": 0.884
+    },
+    {
+     "word": " miss",
+     "start": 124.4,
+     "end": 124.82,
+     "prob": 0.226
+    },
+    {
+     "word": " all",
+     "start": 124.82,
+     "end": 125.1,
+     "prob": 0.819
+    },
+    {
+     "word": " this",
+     "start": 125.1,
+     "end": 125.32,
+     "prob": 0.778
+    }
+   ]
+  },
+  {
+   "chunk": [
+    122.0,
+    132.0
+   ],
+   "start": 125.32,
+   "end": 128.66,
+   "text": " All that you want in your heart",
+   "avg_logprob": -0.7867,
+   "no_speech_prob": 0.4479,
+   "words": [
+    {
+     "word": " All",
+     "start": 125.32,
+     "end": 125.58,
+     "prob": 0.08
+    },
+    {
+     "word": " that",
+     "start": 125.58,
+     "end": 125.8,
+     "prob": 0.935
+    },
+    {
+     "word": " you",
+     "start": 125.8,
+     "end": 126.24,
+     "prob": 0.985
+    },
+    {
+     "word": " want",
+     "start": 126.24,
+     "end": 126.9,
+     "prob": 0.089
+    },
+    {
+     "word": " in",
+     "start": 126.9,
+     "end": 127.18,
+     "prob": 0.783
+    },
+    {
+     "word": " your",
+     "start": 127.18,
+     "end": 127.58,
+     "prob": 0.994
+    },
+    {
+     "word": " heart",
+     "start": 127.58,
+     "end": 128.66,
+     "prob": 0.805
+    }
+   ]
+  },
+  {
+   "chunk": [
+    122.0,
+    132.0
+   ],
+   "start": 128.66,
+   "end": 131.76,
+   "text": " You have made me so, really",
+   "avg_logprob": -0.7867,
+   "no_speech_prob": 0.4479,
+   "words": [
+    {
+     "word": " You",
+     "start": 128.66,
+     "end": 129.28,
+     "prob": 0.704
+    },
+    {
+     "word": " have",
+     "start": 129.28,
+     "end": 129.48,
+     "prob": 0.338
+    },
+    {
+     "word": " made",
+     "start": 129.48,
+     "end": 130.22,
+     "prob": 0.909
+    },
+    {
+     "word": " me",
+     "start": 130.22,
+     "end": 130.32,
+     "prob": 0.403
+    },
+    {
+     "word": " so,",
+     "start": 130.32,
+     "end": 130.84,
+     "prob": 0.486
+    },
+    {
+     "word": " really",
+     "start": 131.36,
+     "end": 131.76,
+     "prob": 0.783
+    }
+   ]
+  },
+  {
+   "chunk": [
+    132.0,
+    142.0
+   ],
+   "start": 132.0,
+   "end": 133.72,
+   "text": " Who are humans?",
+   "avg_logprob": -0.9779,
+   "no_speech_prob": 0.2769,
+   "words": [
+    {
+     "word": " Who",
+     "start": 132.0,
+     "end": 132.52,
+     "prob": 0.02
+    },
+    {
+     "word": " are",
+     "start": 132.52,
+     "end": 132.72,
+     "prob": 0.945
+    },
+    {
+     "word": " humans?",
+     "start": 132.72,
+     "end": 133.72,
+     "prob": 0.263
+    }
+   ]
+  }
+ ]
+}
